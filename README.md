@@ -3,15 +3,15 @@
 [Launch Explorer](https://jaselton.github.io/citation-jenga/) · [Open the two-generation Jiang map](https://jaselton.github.io/citation-jenga/jiang.html)
 
 
-The default tower is [Jiang](https://jaselton.github.io/citation-jenga/?pmid=26338273). Pull the yellow block to see 17 claims lose a cited source. The 158 standing blocks include 52 citations without an available passage. Use the arrows beside the claim number to read each example. [Open the Attal claim](https://jaselton.github.io/citation-jenga/?pmid=26338273&claim=31735560) or [try the Neale trial](https://jaselton.github.io/citation-jenga/?pmid=35026158).
+The default tower is [Jiang](https://jaselton.github.io/citation-jenga/?pmid=26338273). Pull the yellow block to see 17 claims lose a cited source. The tower holds through the first 16 blue blocks. When the last one clears, the tower falls in slow motion. [Watch the 21-second preview](https://jaselton.github.io/citation-jenga/finale.mp4). Of the 175 citing papers, 158 had no verified loss, including 52 without an available passage. Use the arrows beside the claim number to read each example. [Open the Attal claim](https://jaselton.github.io/citation-jenga/?pmid=26338273&claim=31735560) or [try the Neale trial](https://jaselton.github.io/citation-jenga/?pmid=35026158).
 
-Share tower copies a link using the paper identifier. Use a URL-encoded DOI in `?doi=` or a PubMed ID in `?pmid=`. Share claim adds the citing paper’s PubMed ID for a selected Jiang claim. Links start before the pull and exclude user annotations, passage text and custom trial data. Live results may change. A shared identifier is public and can appear in browser history and hosting logs.
+Share tower copies a link using the paper identifier. Shuffle changes the layout, and the shared link preserves that layout. Restore rewinds the same arrangement. Use a URL-encoded DOI in `?doi=` or a PubMed ID in `?pmid=`. Share claim adds the citing paper’s PubMed ID for a selected Jiang claim. Links start before the pull and exclude user annotations, passage text and custom trial data. Live results may change. A shared identifier is public and can appear in browser history and hosting logs.
 
 Open index.html in a current browser with WebGL. No server is required. Try Neale for a quantitative removal test, Jiang for a reviewed set of claim-level losses, or Facon for a live lookup. The saved Neale and Jiang views run locally. They are snapshots, so their record counts can differ from later searches. The separate two-generation Jiang map remains at https://jaselton.github.io/citation-jenga/jiang.html.
 
 ## Reading a pull
 
-Each tower block represents one citing record shown. The yellow block is separate. A blue block stands for the specific statement in that record losing support. Its removal is not an invalidation of the paper. Mint marks an estimate that can be recomputed. Amber is a passage candidate. Unassessed records stay standing. The geometry, order, timing and animation are illustrative.
+In the Jiang demonstration, yellow represents the source, blue represents the 17 reviewed claims and clear glass provides structural support. The order of removal and the final collapse are staged to illustrate the loss of support. The evidence panel records the actual review results. A blue block stands for the specific statement in that record losing support. Its removal is not an invalidation of the paper. Mint marks an estimate that can be recomputed. Amber is a passage candidate. Unassessed records do not count as verified losses. The geometry, order, timing and animation are illustrative.
 
 ## Live research workflow
 

@@ -1,10 +1,33 @@
-# Citation Jenga
+# Citation Jenga Explorer
 
-[Pull the block](https://jaselton.github.io/citation-jenga/)
+[Launch Explorer](https://jaselton.github.io/citation-jenga/) · [Open the two-generation Jiang map](https://jaselton.github.io/citation-jenga/jiang.html)
 
-An interactive 3D case study of a retraction and two generations of citations. Open index.html in a WebGL browser. The snapshot and simulation are embedded.
 
-Citation Jenga   /   Case 01
+Open index.html in a current browser with WebGL. No server is required. Try Neale for a quantitative removal test, Jiang for a reviewed set of claim-level losses, or Facon for a live lookup. The saved Neale and Jiang views run locally. They are snapshots, so their record counts can differ from later searches. The separate two-generation Jiang map remains at https://jaselton.github.io/citation-jenga/jiang.html.
+
+## Reading a pull
+
+Each tower block represents one citing record shown. The yellow block is separate. A blue block stands for the specific statement in that record losing support. Its removal is not an invalidation of the paper. Mint marks an estimate that can be recomputed. Amber is a passage candidate. Unassessed records stay standing. The geometry, order, timing and animation are illustrative.
+
+## Live research workflow
+
+1. Paste a DOI, doi.org URL, PMID or PubMed URL. Live retrieval sends identifiers to Europe PMC and NCBI, with OpenAlex and Crossref as fallbacks. The ledger shows the index and how many records are displayed. Europe PMC returns up to 240 citing records here. OpenAlex fallback returns up to 100. Some identifiers or citation links may be absent.
+2. For PubMed-indexed sources the app tries three open citing papers first. Check open text processes six more per batch. Passages only filters the view. Click a block or row and check the source article, bibliography, range and table context. XML matching can miss citations or produce false matches. An inaccessible paper stays unresolved.
+3. Record a specific conclusion, locator and whether other evidence supplies the same premise. Mark dependent only if removal of the source leaves that statement without the support it needs. Keep standing if other support remains. Your decisions are personal annotations, not a validated assessment.
+4. Pull the block or scrub the timeline. Save audit downloads the current source, displayed citations, passage matches, decisions, counts and estimates as JSON. Keep passage exports private. Changing the source or refreshing discards session edits.
+
+## Recalculation
+
+The built-in analysis uses Figure 3 of Cheema et al. (2022), https://doi.org/10.1016/j.heliyon.2022.e11290 (CC BY 4.0). Select a trial under Trial data. A trial removal is hypothetical. The same seven aggregate rows are used for each sensitivity test. The trial report's own conclusions do not change.
+
+For another synthesis, use Add trial counts. Supply the selected trial in the FIRST row, then at least two others. No header. Each line has study label, events A, total A, events B, total B. Counts must be positive integers and events strictly below arm totals. Verify outcome, cohort independence, follow-up, comparator and study identity yourself. The app cannot infer these from a PMID. This model is unsuitable for hazard ratios, continuous outcomes, clustered trials, shared controls, zero-event arms and network meta-analysis.
+
+The two-arm random-effects model uses log risk ratios and within-trial variances, Mantel–Haenszel centering for Q, a DerSimonian–Laird between-study variance estimate and normal 95% intervals. Report both analyses. A threshold crossing does not establish fraud or a treatment recommendation.
+
+
+## Jiang case study
+
+
 
 Jiang et al., Leukemia
 https://pubmed.ncbi.nlm.nih.gov/26338273/

@@ -11,6 +11,20 @@ Paste a DOI or PubMed ID, or drop a file into the browser. The report shows what
 - **Interpretation** — Only reviewed dependencies count as lost sources. The tower is an illustration. Losing one citation can leave the main experiment intact. Gaps and screening flags require review. Image alignment, registration changes and other checks that need human choices remain in the tools directory.
 - **Privacy** — File processing happens in the browser. ID searches contact public services. Report exports can contain sensitive text. For offline use, download the repository, unzip it and open `investigate.html` in a current browser. Keep the folder intact.
 
+## Share a replay
+
+[Pull Jiang](https://jaselton.github.io/citation-jenga/replay-v1.html#case/jiang) · [KETO-CTA](https://jaselton.github.io/citation-jenga/replay-v1.html#case/keto) · [Yu](https://jaselton.github.io/citation-jenga/replay-v1.html#case/yu) · [Remove a trial](https://jaselton.github.io/citation-jenga/replay-v1.html#case/trials)
+
+Choose **Share report** beside the title. Copy the link after selecting your evidence filter, sheet, record or study and timeline position. Anyone opening it can restore the tower, pull again and compare the findings. Free-text searches, camera rotation and expanded cards are omitted.
+
+* **DOI and PubMed reports** preserve the returned findings, including gaps. Opening them makes no live literature requests. A fresh search may find different evidence. The recipient sees a sender-provided snapshot. The checksum can detect a broken link. It cannot authenticate who prepared the report.
+* **Uploaded files** default to a matching-file link. It carries a SHA-256 fingerprint, date, selection and playback settings. Someone with a suspected copy can test for a match. The filename, contents and findings stay out of that link. Supply the original file separately through an appropriate private channel. The recipient selects a byte-identical file with the same extension and reruns the checks locally.
+* **Optional sharing without the original file** requires two explicit choices. Review the full preview first. This can expose filenames, excerpts, sheet names, identifiers, trial counts and patterns. The reader refits trial estimates from arm counts and recomputes repeated-row counts from anonymous group numbers. Other checks replay their saved findings. Independent verification still requires the original evidence.
+
+The public link stores a compressed snapshot in its URL fragment. Anyone with the link can read it, including through a forwarded message or browser history. There is no expiration or revocation service. Keep the complete URL. Messaging tools can truncate long links. Above 800,000 fragment characters the app provides a link and a matching .cjr attachment. Send both. Snapshots above 12 MB uncompressed require a smaller report or matching-file mode.
+
+The v1 reader is frozen at `replay-v1.html` and runs offline. Keep this file and URL available when releasing new versions. The automated checksum test guards against accidental replacement. A link depends on its host remaining available. To archive a replay, save the URL and reader together. The part beginning with # can also be appended to the offline reader's file URL. For testing, run `python3 tests/replay.py` with Chrome and Playwright installed. The tests exercise fresh sessions, wrong-file rejection, opt-in snapshots and replay without external requests.
+
 ## Build and verify
 
 Use Node 24. Run `npm ci`, `npm run build` and `npm test`. For the integration test, install Python Playwright and Chrome, then run `python3 tests/investigate.py`. This test uses local fixtures and blocks external requests during the fallback check. The checked-in HTML files run without a server.

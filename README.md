@@ -1,7 +1,11 @@
-# Citation Jenga Explorer
+# Citation Jenga Explorer 2.0
 
 [Launch Explorer](https://jaselton.github.io/citation-jenga/) · [Open the two-generation Jiang map](https://jaselton.github.io/citation-jenga/jiang.html)
 
+
+The default tower is [Jiang](https://jaselton.github.io/citation-jenga/?pmid=26338273). Pull the yellow block to see 17 claims lose a cited source. The 158 standing blocks include 52 citations without an available passage. Use the arrows beside the claim number to read each example. [Open the Attal claim](https://jaselton.github.io/citation-jenga/?pmid=26338273&claim=31735560) or [try the Neale trial](https://jaselton.github.io/citation-jenga/?pmid=35026158).
+
+Share tower copies a link using the paper identifier. Use a URL-encoded DOI in `?doi=` or a PubMed ID in `?pmid=`. Share claim adds the citing paper’s PubMed ID for a selected Jiang claim. Links start before the pull and exclude user annotations, passage text and custom trial data. Live results may change. A shared identifier is public and can appear in browser history and hosting logs.
 
 Open index.html in a current browser with WebGL. No server is required. Try Neale for a quantitative removal test, Jiang for a reviewed set of claim-level losses, or Facon for a live lookup. The saved Neale and Jiang views run locally. They are snapshots, so their record counts can differ from later searches. The separate two-generation Jiang map remains at https://jaselton.github.io/citation-jenga/jiang.html.
 
@@ -12,7 +16,7 @@ Each tower block represents one citing record shown. The yellow block is separat
 ## Live research workflow
 
 1. Paste a DOI, doi.org URL, PMID or PubMed URL. Live retrieval sends identifiers to Europe PMC and NCBI, with OpenAlex and Crossref as fallbacks. The ledger shows the index and how many records are displayed. Europe PMC returns up to 240 citing records here. OpenAlex fallback returns up to 100. Some identifiers or citation links may be absent.
-2. For PubMed-indexed sources the app tries three open citing papers first. Check open text processes six more per batch. Passages only filters the view. Click a block or row and check the source article, bibliography, range and table context. XML matching can miss citations or produce false matches. An inaccessible paper stays unresolved.
+2. For PubMed-indexed sources the app tries three open citing papers first. Check open text processes six more per batch. With context filters the view to located passages or matches. Jiang has 123 with context and 52 without. Click a block or row and check the source article, bibliography, range and table context. XML matching can miss citations or produce false matches. An inaccessible paper stays unresolved.
 3. Record a specific conclusion, locator and whether other evidence supplies the same premise. Mark dependent only if removal of the source leaves that statement without the support it needs. Keep standing if other support remains. Your decisions are personal annotations, not a validated assessment.
 4. Pull the block or scrub the timeline. Save audit downloads the current source, displayed citations, passage matches, decisions, counts and estimates as JSON. Keep passage exports private. Changing the source or refreshing discards session edits.
 

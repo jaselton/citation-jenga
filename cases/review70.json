@@ -1,0 +1,352 @@
+[
+ {
+  "label": "Reference 1",
+  "id": "26479312",
+  "doi": "10.2217/epi.15.56"
+ },
+ {
+  "label": "Reference 2",
+  "id": "26530360",
+  "doi": "10.1007/978-94-017-7215-0_5"
+ },
+ {
+  "label": "Reference 3",
+  "id": "27229140",
+  "doi": "10.1126/science.aae0065"
+ },
+ {
+  "label": "Reference 4",
+  "id": "25942451",
+  "doi": "10.2217/epi.15.32"
+ },
+ {
+  "label": "Reference 5",
+  "id": "32231741",
+  "doi": "10.7150/jca.38391"
+ },
+ {
+  "label": "Reference 6",
+  "id": "31585917",
+  "doi": "10.2741/4834"
+ },
+ {
+  "label": "Reference 7",
+  "id": "28193767",
+  "doi": "10.1101/cshperspect.a026708"
+ },
+ {
+  "label": "Reference 8",
+  "id": "22099308",
+  "doi": "10.1016/j.molcel.2011.08.042"
+ },
+ {
+  "label": "Reference 9",
+  "id": "26787850",
+  "doi": "10.1073/pnas.1521036113"
+ },
+ {
+  "label": "Reference 10",
+  "id": "31649247",
+  "doi": "10.1038/s41467-019-12811-4"
+ },
+ {
+  "label": "Reference 11",
+  "id": "26196464",
+  "doi": "10.1038/leu.2015.169"
+ },
+ {
+  "label": "Reference 12",
+  "id": "21385930",
+  "doi": "10.1158/1078-0432.ccr-10-1302"
+ },
+ {
+  "label": "Reference 13",
+  "id": "19121287",
+  "doi": "10.1016/j.bbrc.2008.12.093"
+ },
+ {
+  "label": "Reference 14",
+  "id": "29945974",
+  "doi": "10.1074/jbc.ra118.004274"
+ },
+ {
+  "label": "Reference 15",
+  "id": "31248990",
+  "doi": "10.1074/jbc.ra118.006159"
+ },
+ {
+  "label": "Reference 16",
+  "id": "21293379",
+  "doi": "10.1038/nature09658"
+ },
+ {
+  "label": "Reference 17",
+  "id": "27183271",
+  "doi": "10.1021/jacs.6b01612"
+ },
+ {
+  "label": "Reference 18",
+  "id": "20974671",
+  "doi": "10.1182/blood-2010-07-298349"
+ },
+ {
+  "label": "Reference 19",
+  "id": "23980095",
+  "doi": "10.1158/0008-5472.can-13-1000"
+ },
+ {
+  "label": "Reference 20",
+  "id": "27368234",
+  "doi": "10.1007/s12104-016-9689-4"
+ },
+ {
+  "label": "Reference 21",
+  "id": "19483677",
+  "doi": "10.1038/nature08086"
+ },
+ {
+  "label": "Reference 22",
+  "id": "26912663",
+  "doi": "10.1074/jbc.m116.720748"
+ },
+ {
+  "label": "Reference 23",
+  "id": "31217297",
+  "doi": "10.1158/2159-8290.cd-18-0083"
+ },
+ {
+  "label": "Reference 24",
+  "id": "27109101",
+  "doi": "10.1038/onc.2016.116"
+ },
+ {
+  "label": "Reference 25",
+  "id": "23329852",
+  "doi": "10.1093/jmcb/mjs066"
+ },
+ {
+  "label": "Reference 26",
+  "id": "24396869",
+  "doi": "10.1016/j.febslet.2013.10.020"
+ },
+ {
+  "label": "Reference 27",
+  "id": "15210113",
+  "doi": "10.1016/j.cell.2004.06.006"
+ },
+ {
+  "label": "Reference 28",
+  "id": "16148886",
+  "doi": "10.1038/nrc1694"
+ },
+ {
+  "label": "Reference 29",
+  "id": "19487820",
+  "doi": "10.1172/jci38019"
+ },
+ {
+  "label": "Reference 30",
+  "id": "22797064",
+  "doi": "10.1038/onc.2012.297"
+ },
+ {
+  "label": "Reference 31",
+  "id": "15958559",
+  "doi": "10.1158/0008-5472.can-04-3785"
+ },
+ {
+  "label": "Reference 32",
+  "id": "32014459",
+  "doi": "10.1016/j.canlet.2020.01.040"
+ },
+ {
+  "label": "Reference 33",
+  "id": "32163895",
+  "doi": "10.1016/j.omtn.2020.02.006"
+ },
+ {
+  "label": "Reference 34",
+  "id": "32127003",
+  "doi": "10.1186/s12943-020-01173-x"
+ },
+ {
+  "label": "Reference 35",
+  "id": "22972034",
+  "doi": "10.1038/leu.2012.269"
+ },
+ {
+  "label": "Reference 36",
+  "id": "31332986",
+  "doi": ""
+ },
+ {
+  "label": "Reference 37",
+  "id": "31092221",
+  "doi": "10.1186/s12885-019-5638-9"
+ },
+ {
+  "label": "Reference 38",
+  "id": "25188243",
+  "doi": "10.1371/journal.pgen.1004566"
+ },
+ {
+  "label": "Reference 39",
+  "id": "23159737",
+  "doi": "10.1016/j.molcel.2012.10.008"
+ },
+ {
+  "label": "Reference 40",
+  "id": "22028615",
+  "doi": "10.1593/neo.11048"
+ },
+ {
+  "label": "Reference 41",
+  "id": "22645312",
+  "doi": "10.1128/mcb.00204-12"
+ },
+ {
+  "label": "Reference 42",
+  "id": "30013191",
+  "doi": "10.1038/s41388-018-0393-y"
+ },
+ {
+  "label": "Reference 43",
+  "id": "26771714",
+  "doi": "10.1080/15384101.2015.1121323"
+ },
+ {
+  "label": "Reference 44",
+  "id": "19059936",
+  "doi": "10.3324/haematol.13426"
+ },
+ {
+  "label": "Reference 45",
+  "id": "24076604",
+  "doi": "10.1038/ng.2777"
+ },
+ {
+  "label": "Reference 46",
+  "id": "30171259",
+  "doi": "10.1038/s41388-018-0474-y"
+ },
+ {
+  "label": "Reference 47",
+  "id": "30207593",
+  "doi": "10.3322/caac.21492"
+ },
+ {
+  "label": "Reference 48",
+  "id": "28972651",
+  "doi": "10.3322/caac.21412"
+ },
+ {
+  "label": "Reference 49",
+  "id": "30670815",
+  "doi": "10.1038/s41401-018-0199-z"
+ },
+ {
+  "label": "Reference 50",
+  "id": "30936716",
+  "doi": "10.2147/ott.s196430"
+ },
+ {
+  "label": "Reference 51",
+  "id": "27164560",
+  "doi": "10.1016/j.canlet.2016.05.004"
+ },
+ {
+  "label": "Reference 52",
+  "id": "32001260",
+  "doi": "10.1016/j.cbi.2020.108965"
+ },
+ {
+  "label": "Reference 53",
+  "id": "24874954",
+  "doi": "10.1038/cr.2014.71"
+ },
+ {
+  "label": "Reference 54",
+  "id": "31692936",
+  "doi": "10.7150/ijms.36128"
+ },
+ {
+  "label": "Reference 55",
+  "id": "30518758",
+  "doi": "10.1038/s41467-018-07511-4"
+ },
+ {
+  "label": "Reference 56",
+  "id": "28319045",
+  "doi": "10.1172/jci91144"
+ },
+ {
+  "label": "Reference 57",
+  "id": "31354300",
+  "doi": "10.2147/ott.s204701"
+ },
+ {
+  "label": "Reference 58",
+  "id": "28260054",
+  "doi": "10.3892/or.2017.5463"
+ },
+ {
+  "label": "Reference 59",
+  "id": "31526565",
+  "doi": "10.1016/j.bbrc.2019.08.020"
+ },
+ {
+  "label": "Reference 60",
+  "id": "22886632",
+  "doi": "10.1002/jso.23234"
+ },
+ {
+  "label": "Reference 61",
+  "id": "27604143",
+  "doi": "10.1038/srep32952"
+ },
+ {
+  "label": "Reference 62",
+  "id": "28338204",
+  "doi": ""
+ },
+ {
+  "label": "Reference 63",
+  "id": "30683853",
+  "doi": "10.1038/s41419-019-1300-3"
+ },
+ {
+  "label": "Reference 64",
+  "id": "23225158",
+  "doi": "10.1007/s12253-012-9583-z"
+ },
+ {
+  "label": "Reference 65",
+  "id": "29884408",
+  "doi": "10.1016/j.oraloncology.2018.04.014"
+ },
+ {
+  "label": "Reference 66",
+  "id": "25280969",
+  "doi": "10.1158/1541-7786.mcr-14-0292-t"
+ },
+ {
+  "label": "Reference 67",
+  "id": "29727714",
+  "doi": "10.1016/j.biocel.2018.04.021"
+ },
+ {
+  "label": "Reference 68",
+  "id": "21527557",
+  "doi": "10.1158/0008-5472.can-10-3810"
+ },
+ {
+  "label": "Reference 69",
+  "id": "27571355",
+  "doi": "10.1021/acschembio.6b00308"
+ },
+ {
+  "label": "Reference 70",
+  "id": "30471851",
+  "doi": "10.1016/j.bbrc.2018.11.037"
+ }
+]

@@ -1,0 +1,1927 @@
+{
+ "checked": "2026-12-31",
+ "links": [
+  {
+   "source": "27677481",
+   "target": "28116920"
+  },
+  {
+   "source": "28249894",
+   "target": "28725493",
+   "markers": [
+    "44 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC5512936"
+  },
+  {
+   "source": "28249894",
+   "target": "29118010"
+  },
+  {
+   "source": "28249894",
+   "target": "29268619",
+   "manual": "29",
+   "doi": "10.2217/fon-2017-0616",
+   "review": "Refs 29 and 36 appear together on expression. The combination rationale cites Jiang alone at 36. Feng’s marker observation is a different claim."
+  },
+  {
+   "source": "28249894",
+   "target": "29348814",
+   "markers": [
+    "5 · identifier · adjacent citation markers",
+    "5 · identifier · direct marker",
+    "5 · identifier · direct marker"
+   ],
+   "pmc": "PMC5762499"
+  },
+  {
+   "source": "28249894",
+   "target": "29702148"
+  },
+  {
+   "source": "28249894",
+   "target": "30147691",
+   "markers": [
+    "25 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC6095980"
+  },
+  {
+   "source": "27999737",
+   "target": "30147691",
+   "markers": [
+    "172 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC6095980"
+  },
+  {
+   "source": "29268619",
+   "target": "30147691",
+   "markers": [
+    "12 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC6095980"
+  },
+  {
+   "source": "28249894",
+   "target": "30231321"
+  },
+  {
+   "source": "28249894",
+   "target": "30294326",
+   "markers": [
+    "38 · identifier · direct marker",
+    "38 · identifier · direct marker"
+   ],
+   "pmc": "PMC6158369",
+   "review": "Ref 38 covers immune responses and regulatory T cells. Feng’s introductory observation about lysosomal markers plays no identifiable role here."
+  },
+  {
+   "source": "28249894",
+   "target": "30329116"
+  },
+  {
+   "source": "29268619",
+   "target": "30329116"
+  },
+  {
+   "source": "27999737",
+   "target": "30394809"
+  },
+  {
+   "source": "29268619",
+   "target": "30394809"
+  },
+  {
+   "source": "29268619",
+   "target": "30544512",
+   "markers": [
+    "25 · identifier · other citation markers in passage",
+    "25 · identifier · direct marker",
+    "25 · identifier · direct marker",
+    "25 · identifier · adjacent citation markers",
+    "25 · identifier · direct marker"
+   ],
+   "pmc": "PMC6321340"
+  },
+  {
+   "source": "28249894",
+   "target": "30546360",
+   "markers": [
+    "34 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC6279879",
+   "review": "Ref 34 concerns immune cells. The adjacent drug-resistant cell statement points directly to Jiang at 33."
+  },
+  {
+   "source": "28249894",
+   "target": "30826127"
+  },
+  {
+   "source": "28249894",
+   "target": "30862646"
+  },
+  {
+   "source": "29268619",
+   "target": "30862646"
+  },
+  {
+   "source": "28249894",
+   "target": "31548533",
+   "markers": [
+    "65 · identifier · other citation markers in passage",
+    "65 · identifier · adjacent citation markers",
+    "65 · identifier · other citation markers in passage",
+    "65 · identifier · direct marker",
+    "65 · identifier · direct marker"
+   ],
+   "pmc": "PMC6698817",
+   "review": "Ref 65 covers the marrow environment and regulatory T cells. Table 1 uses it for immune-cell effects. The same table points to 62 for direct cell death."
+  },
+  {
+   "source": "27999737",
+   "target": "31548533",
+   "markers": [
+    "46 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC6698817",
+   "review": "Ref 46 appears in a list of blood cancers in connection with acute lymphoblastic leukemia. It does not support the resistant-cell comparison."
+  },
+  {
+   "source": "27999737",
+   "target": "31735560",
+   "manual": "6",
+   "doi": "10.1016/s0140-6736(19)32556-5",
+   "review": "The introduction uses 5–7 for the target and 6, 9 and 11 for enzyme activity. Jiang at 10 separately supplies the combination comparison."
+  },
+  {
+   "source": "29268619",
+   "target": "31735560",
+   "manual": "25",
+   "doi": "10.1016/s0140-6736(19)32556-5",
+   "review": "The methods cite 25 for trial design and eligibility. The introduction cites Jiang directly at 10 for the lab comparison."
+  },
+  {
+   "source": "28249894",
+   "target": "31766279",
+   "markers": [
+    "115 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC6912619"
+  },
+  {
+   "source": "31735560",
+   "target": "31779273",
+   "markers": [
+    "43 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC6953105",
+   "review": "Refs 43 and 44 identify the clinical trial. The six-cell-line observation has a separate citation."
+  },
+  {
+   "source": "30294326",
+   "target": "31779273",
+   "markers": [
+    "7 · identifier · other citation markers in passage",
+    "7 · identifier · adjacent citation markers",
+    "7 · identifier · other citation markers in passage",
+    "7 · identifier · other citation markers in passage",
+    "7 · identifier · other citation markers in passage",
+    "7 · identifier · adjacent citation markers",
+    "7 · identifier · direct marker"
+   ],
+   "pmc": "PMC6953105",
+   "review": "Ref 7 appears with 8 and Jiang at 12 for direct cell death. The review’s ranking of drug partners is a different assertion. Other uses cover mechanisms, resistance and prognosis."
+  },
+  {
+   "source": "30546360",
+   "target": "31779273",
+   "markers": [
+    "22 · identifier · adjacent citation markers",
+    "22 · identifier · other citation markers in passage",
+    "22 · identifier · adjacent citation markers",
+    "22 · identifier · adjacent citation markers",
+    "22 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC6953105",
+   "review": "Ref 22 supplies disease background and pointers to treatment reviews. The specific drug-resistant cell finding is absent at those markers."
+  },
+  {
+   "source": "29268619",
+   "target": "31779273",
+   "markers": [
+    "44 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC6953105",
+   "review": "Ref 44 accompanies 43 for the trial design. The earlier lab rationale is distinct from the design."
+  },
+  {
+   "source": "28249894",
+   "target": "31783629"
+  },
+  {
+   "source": "28249894",
+   "target": "31847204",
+   "markers": [
+    "39 · identifier · adjacent citation markers",
+    "39 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC6952797"
+  },
+  {
+   "source": "27999737",
+   "target": "31847204",
+   "markers": [
+    "12 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC6952797"
+  },
+  {
+   "source": "31735560",
+   "target": "31861548",
+   "markers": [
+    "37 · identifier · other citation markers in passage",
+    "37 · identifier · direct marker"
+   ],
+   "pmc": "PMC7017131"
+  },
+  {
+   "source": "30294326",
+   "target": "31936617",
+   "markers": [
+    "57 · identifier · other citation markers in passage",
+    "57 · identifier · direct marker",
+    "57 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7017193"
+  },
+  {
+   "source": "29268619",
+   "target": "32050631",
+   "markers": [
+    "93 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC7072128"
+  },
+  {
+   "source": "31548533",
+   "target": "32060401",
+   "markers": [
+    "26 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7392808"
+  },
+  {
+   "source": "30294326",
+   "target": "32193289",
+   "markers": [
+    "35 · identifier · other citation markers in passage",
+    "35 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC7231653"
+  },
+  {
+   "source": "28249894",
+   "target": "32193289",
+   "markers": [
+    "51 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7231653"
+  },
+  {
+   "source": "29268619",
+   "target": "32193289",
+   "markers": [
+    "49 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7231653"
+  },
+  {
+   "source": "30294326",
+   "target": "32194826",
+   "markers": [
+    "47 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC7052896"
+  },
+  {
+   "source": "31735560",
+   "target": "32331242",
+   "markers": [
+    "31 · identifier · other citation markers in passage",
+    "31 · identifier · direct marker"
+   ],
+   "pmc": "PMC7230744"
+  },
+  {
+   "source": "28249894",
+   "target": "32331242",
+   "markers": [
+    "62 · identifier · other citation markers in passage",
+    "62 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC7230744"
+  },
+  {
+   "source": "30294326",
+   "target": "32331971"
+  },
+  {
+   "source": "28249894",
+   "target": "32331971"
+  },
+  {
+   "source": "31735560",
+   "target": "32347476"
+  },
+  {
+   "source": "28249894",
+   "target": "32347476"
+  },
+  {
+   "source": "29268619",
+   "target": "32347476"
+  },
+  {
+   "source": "31735560",
+   "target": "32444867",
+   "markers": [
+    "22 · identifier · adjacent citation markers",
+    "22 · identifier · other citation markers in passage",
+    "22 · identifier · direct marker",
+    "22 · identifier · other citation markers in passage",
+    "22 · identifier · direct marker",
+    "22 · identifier · direct marker",
+    "22 · identifier · direct marker",
+    "22 · identifier · other citation markers in passage",
+    "22 · identifier · direct marker"
+   ],
+   "pmc": "PMC7862055"
+  },
+  {
+   "source": "28249894",
+   "target": "32516895",
+   "markers": [
+    "42 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7352710"
+  },
+  {
+   "source": "30294326",
+   "target": "32531894",
+   "markers": [
+    "52 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7312896"
+  },
+  {
+   "source": "28249894",
+   "target": "32531894",
+   "markers": [
+    "43 · identifier · adjacent citation markers",
+    "43 · identifier · adjacent citation markers",
+    "43 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC7312896"
+  },
+  {
+   "source": "30546360",
+   "target": "32531894",
+   "markers": [
+    "20 · identifier · other citation markers in passage",
+    "20 · identifier · direct marker",
+    "20 · identifier · direct marker",
+    "20 · identifier · adjacent citation markers",
+    "20 · identifier · other citation markers in passage",
+    "20 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7312896"
+  },
+  {
+   "source": "31779273",
+   "target": "32531894",
+   "markers": [
+    "37 · identifier · adjacent citation markers",
+    "37 · identifier · adjacent citation markers",
+    "37 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7312896"
+  },
+  {
+   "source": "31735560",
+   "target": "32586908",
+   "markers": [
+    "9 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8018100"
+  },
+  {
+   "source": "29268619",
+   "target": "32586908",
+   "markers": [
+    "10 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8018100"
+  },
+  {
+   "source": "31735560",
+   "target": "32651110"
+  },
+  {
+   "source": "30294326",
+   "target": "32651110"
+  },
+  {
+   "source": "28249894",
+   "target": "32651110"
+  },
+  {
+   "source": "31735560",
+   "target": "32822558"
+  },
+  {
+   "source": "31779273",
+   "target": "32822558"
+  },
+  {
+   "source": "27999737",
+   "target": "32822558"
+  },
+  {
+   "source": "30294326",
+   "target": "32899714",
+   "markers": [
+    "8 · identifier · other citation markers in passage",
+    "8 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7564331",
+   "review": "Ref 8 appears for general immune mechanisms, monocytes and phagocytosis. The relative ranking of partners is absent."
+  },
+  {
+   "source": "28249894",
+   "target": "32899714",
+   "markers": [
+    "16 · identifier · other citation markers in passage",
+    "16 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC7564331",
+   "review": "Ref 16 concerns regulatory T cells and cytokines. The lysosomal marker finding is separate."
+  },
+  {
+   "source": "31735560",
+   "target": "32922390",
+   "markers": [
+    "15 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC7457083"
+  },
+  {
+   "source": "30294326",
+   "target": "32922390",
+   "markers": [
+    "37 · identifier · other citation markers in passage",
+    "37 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC7457083"
+  },
+  {
+   "source": "28249894",
+   "target": "32922390",
+   "markers": [
+    "20 · identifier · adjacent citation markers",
+    "20 · identifier · adjacent citation markers",
+    "20 · identifier · adjacent citation markers",
+    "20 · identifier · other citation markers in passage",
+    "20 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7457083"
+  },
+  {
+   "source": "31735560",
+   "target": "32958461"
+  },
+  {
+   "source": "29268619",
+   "target": "32958461"
+  },
+  {
+   "source": "31735560",
+   "target": "32975869",
+   "markers": [
+    "7 · identifier · adjacent citation markers",
+    "7 · identifier · adjacent citation markers",
+    "7 · identifier · adjacent citation markers",
+    "7 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC7734004"
+  },
+  {
+   "source": "30294326",
+   "target": "32975869",
+   "markers": [
+    "12 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC7734004"
+  },
+  {
+   "source": "28249894",
+   "target": "32975869",
+   "markers": [
+    "9 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7734004"
+  },
+  {
+   "source": "30546360",
+   "target": "32975869",
+   "markers": [
+    "25 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7734004"
+  },
+  {
+   "source": "31735560",
+   "target": "33021075",
+   "markers": [
+    "6 · identifier · other citation markers in passage",
+    "6 · identifier · other citation markers in passage",
+    "6 · identifier · adjacent citation markers",
+    "6 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC7679075"
+  },
+  {
+   "source": "27999737",
+   "target": "33021075",
+   "markers": [
+    "4 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7679075"
+  },
+  {
+   "source": "29268619",
+   "target": "33021075",
+   "markers": [
+    "12 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7679075"
+  },
+  {
+   "source": "31735560",
+   "target": "33080623"
+  },
+  {
+   "source": "31735560",
+   "target": "33111607"
+  },
+  {
+   "source": "28249894",
+   "target": "33111607"
+  },
+  {
+   "source": "31779273",
+   "target": "33111607"
+  },
+  {
+   "source": "30294326",
+   "target": "33126570",
+   "markers": [
+    "133 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7709112"
+  },
+  {
+   "source": "31735560",
+   "target": "33139668",
+   "markers": [
+    "55 · identifier · direct marker",
+    "55 · identifier · direct marker"
+   ],
+   "pmc": "PMC7662679"
+  },
+  {
+   "source": "28249894",
+   "target": "33149123",
+   "markers": [
+    "47 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7643177"
+  },
+  {
+   "source": "31735560",
+   "target": "33353443",
+   "markers": [
+    "8 · identifier · adjacent citation markers",
+    "8 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7768838"
+  },
+  {
+   "source": "30294326",
+   "target": "33353443",
+   "markers": [
+    "10 · identifier · other citation markers in passage",
+    "10 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7768838"
+  },
+  {
+   "source": "30294326",
+   "target": "33467713",
+   "markers": [
+    "185 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7830527"
+  },
+  {
+   "source": "28249894",
+   "target": "33467713",
+   "markers": [
+    "193 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7830527"
+  },
+  {
+   "source": "31779273",
+   "target": "33467713",
+   "markers": [
+    "186 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7830527"
+  },
+  {
+   "source": "31735560",
+   "target": "33585226",
+   "markers": [
+    "52 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC7873734"
+  },
+  {
+   "source": "30294326",
+   "target": "33585226",
+   "markers": [
+    "35 · identifier · inferred range",
+    "35 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC7873734"
+  },
+  {
+   "source": "28249894",
+   "target": "33585226",
+   "markers": [
+    "51 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC7873734"
+  },
+  {
+   "source": "31735560",
+   "target": "33769179"
+  },
+  {
+   "source": "30294326",
+   "target": "33769179"
+  },
+  {
+   "source": "29268619",
+   "target": "33799565",
+   "markers": [
+    "73 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8001641"
+  },
+  {
+   "source": "28249894",
+   "target": "33802806",
+   "markers": [
+    "127 · identifier · adjacent citation markers",
+    "127 · identifier · other citation markers in passage",
+    "127 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8002455"
+  },
+  {
+   "source": "31779273",
+   "target": "33802806",
+   "markers": [
+    "145 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8002455"
+  },
+  {
+   "source": "31735560",
+   "target": "33839618"
+  },
+  {
+   "source": "27999737",
+   "target": "33839618"
+  },
+  {
+   "source": "29268619",
+   "target": "33839618"
+  },
+  {
+   "source": "31779273",
+   "target": "33980831",
+   "markers": [
+    "4 · identifier · other citation markers in passage",
+    "4 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC8116334"
+  },
+  {
+   "source": "31735560",
+   "target": "34036560",
+   "markers": [
+    "17 · identifier · direct marker",
+    "17 · identifier · adjacent citation markers",
+    "17 · identifier · direct marker",
+    "17 · identifier · direct marker",
+    "17 · identifier · direct marker",
+    "17 · identifier · direct marker",
+    "17 · identifier · direct marker"
+   ],
+   "pmc": "PMC8361732"
+  },
+  {
+   "source": "31779273",
+   "target": "34036560",
+   "markers": [
+    "33 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8361732"
+  },
+  {
+   "source": "29268619",
+   "target": "34036560",
+   "markers": [
+    "11 · identifier · other citation markers in passage",
+    "11 · identifier · adjacent citation markers",
+    "11 · identifier · direct marker"
+   ],
+   "pmc": "PMC8361732"
+  },
+  {
+   "source": "31735560",
+   "target": "34050260",
+   "markers": [
+    "6 · identifier · adjacent citation markers",
+    "6 · identifier · adjacent citation markers",
+    "6 · identifier · direct marker",
+    "6 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC8632673"
+  },
+  {
+   "source": "30294326",
+   "target": "34050260",
+   "markers": [
+    "31 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC8632673"
+  },
+  {
+   "source": "28249894",
+   "target": "34050260",
+   "markers": [
+    "9 · identifier · inferred range",
+    "9 · identifier · adjacent citation markers",
+    "9 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC8632673"
+  },
+  {
+   "source": "30546360",
+   "target": "34050260",
+   "markers": [
+    "7 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8632673"
+  },
+  {
+   "source": "31779273",
+   "target": "34050260",
+   "markers": [
+    "13 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC8632673"
+  },
+  {
+   "source": "29268619",
+   "target": "34050260",
+   "markers": [
+    "28 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8632673"
+  },
+  {
+   "source": "31735560",
+   "target": "34072645",
+   "markers": [
+    "44 · identifier · adjacent citation markers",
+    "44 · identifier · adjacent citation markers",
+    "44 · identifier · adjacent citation markers",
+    "44 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC8198014"
+  },
+  {
+   "source": "28249894",
+   "target": "34097854"
+  },
+  {
+   "source": "31779273",
+   "target": "34097854"
+  },
+  {
+   "source": "31779273",
+   "target": "34177960",
+   "markers": [
+    "123 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC8226120"
+  },
+  {
+   "source": "31735560",
+   "target": "34213061",
+   "manual": "16",
+   "doi": "10.1002/onco.13892",
+   "review": "The submission section cites Attal at 16 for the phase III trial. The mouse comparison relies on a different reference. Europe PMC lists Attal at position 8, illustrating why printed labels matter."
+  },
+  {
+   "source": "31735560",
+   "target": "34272304",
+   "markers": [
+    "7 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC8287616"
+  },
+  {
+   "source": "30294326",
+   "target": "34298674",
+   "markers": [
+    "24 · identifier · adjacent citation markers",
+    "24 · identifier · adjacent citation markers",
+    "24 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8307863"
+  },
+  {
+   "source": "28249894",
+   "target": "34301753",
+   "markers": [
+    "25 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8783926"
+  },
+  {
+   "source": "31735560",
+   "target": "34307150",
+   "markers": [
+    "42 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC8297441",
+   "review": "Ref 42 supports the clinical use of the combination. The high-risk laboratory rationale is a different assertion."
+  },
+  {
+   "source": "30294326",
+   "target": "34307150",
+   "markers": [
+    "43 · identifier · direct marker",
+    "43 · identifier · adjacent citation markers",
+    "43 · identifier · other citation markers in passage",
+    "43 · identifier · direct marker"
+   ],
+   "pmc": "PMC8297441",
+   "review": "Ref 43 covers antibody mechanisms and contrasts direct killing by different antibodies. The drug-partner ranking is absent at those markers."
+  },
+  {
+   "source": "28249894",
+   "target": "34307150",
+   "markers": [
+    "59 · identifier · other citation markers in passage",
+    "59 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC8297441",
+   "review": "Ref 59 is used for changes in regulatory T cells and cytokines. This does not transfer the marker finding."
+  },
+  {
+   "source": "31735560",
+   "target": "34351561",
+   "markers": [
+    "28 · identifier · adjacent citation markers",
+    "28 · identifier · adjacent citation markers",
+    "28 · identifier · other citation markers in passage",
+    "28 · identifier · other citation markers in passage",
+    "28 · identifier · adjacent citation markers",
+    "28 · identifier · other citation markers in passage",
+    "28 · identifier · adjacent citation markers",
+    "28 · identifier · other citation markers in passage",
+    "28 · identifier · adjacent citation markers",
+    "28 · identifier · adjacent citation markers",
+    "28 · identifier · other citation markers in passage",
+    "28 · identifier · other citation markers in passage",
+    "28 · identifier · other citation markers in passage",
+    "28 · identifier · adjacent citation markers",
+    "28 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC8497289",
+   "review": "Ref 28 supplies clinical trial methods and outcomes. The comparison of two drug partners is preclinical and has separate support."
+  },
+  {
+   "source": "30294326",
+   "target": "34351561",
+   "markers": [
+    "14 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8497289",
+   "review": "Ref 14 covers CD38 function and distribution. It does not carry over the drug-partner ranking."
+  },
+  {
+   "source": "28249894",
+   "target": "34351561",
+   "markers": [
+    "24 · identifier · adjacent citation markers",
+    "24 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC8497289",
+   "review": "Ref 24 describes effects on immune cells. The cited paragraphs do not use Feng’s marker observation."
+  },
+  {
+   "source": "31779273",
+   "target": "34351561",
+   "markers": [
+    "22 · identifier · adjacent citation markers",
+    "22 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8497289",
+   "review": "Ref 22 appears in a general mechanisms range and in a discussion of the immune environment. The six-cell-line result is more specific."
+  },
+  {
+   "source": "30294326",
+   "target": "34361811",
+   "markers": [
+    "7 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC8348492"
+  },
+  {
+   "source": "31735560",
+   "target": "34376579"
+  },
+  {
+   "source": "28249894",
+   "target": "34376579"
+  },
+  {
+   "source": "31779273",
+   "target": "34376579"
+  },
+  {
+   "source": "31735560",
+   "target": "34521277"
+  },
+  {
+   "source": "30546360",
+   "target": "34521277"
+  },
+  {
+   "source": "31779273",
+   "target": "34521277"
+  },
+  {
+   "source": "29268619",
+   "target": "34521277"
+  },
+  {
+   "source": "31735560",
+   "target": "34553603"
+  },
+  {
+   "source": "28249894",
+   "target": "34553603"
+  },
+  {
+   "source": "31779273",
+   "target": "34553603"
+  },
+  {
+   "source": "30294326",
+   "target": "34625791",
+   "markers": [
+    "25 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC9153006"
+  },
+  {
+   "source": "31735560",
+   "target": "34638353",
+   "markers": [
+    "11 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8508145",
+   "review": "Ref 11 ends a group of citations introducing antibody therapies. It does not supply the drug-partner comparison."
+  },
+  {
+   "source": "31735560",
+   "target": "34885245",
+   "markers": [
+    "49 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC8657018"
+  },
+  {
+   "source": "28249894",
+   "target": "34885245",
+   "markers": [
+    "11 · identifier · adjacent citation markers",
+    "11 · identifier · adjacent citation markers",
+    "11 · identifier · adjacent citation markers",
+    "11 · identifier · adjacent citation markers",
+    "11 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8657018"
+  },
+  {
+   "source": "31548533",
+   "target": "34885245",
+   "markers": [
+    "26 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8657018"
+  },
+  {
+   "source": "31735560",
+   "target": "34996619"
+  },
+  {
+   "source": "30294326",
+   "target": "34996619"
+  },
+  {
+   "source": "30546360",
+   "target": "34996619"
+  },
+  {
+   "source": "31779273",
+   "target": "34996619"
+  },
+  {
+   "source": "28249894",
+   "target": "35106962",
+   "markers": [
+    "10 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8894690"
+  },
+  {
+   "source": "31779273",
+   "target": "35106962",
+   "markers": [
+    "12 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8894690"
+  },
+  {
+   "source": "31735560",
+   "target": "35148975"
+  },
+  {
+   "source": "31735560",
+   "target": "35151415"
+  },
+  {
+   "source": "31779273",
+   "target": "35151415"
+  },
+  {
+   "source": "29268619",
+   "target": "35151415"
+  },
+  {
+   "source": "31735560",
+   "target": "35201323"
+  },
+  {
+   "source": "30294326",
+   "target": "35201323"
+  },
+  {
+   "source": "28249894",
+   "target": "35201323"
+  },
+  {
+   "source": "31779273",
+   "target": "35201323"
+  },
+  {
+   "source": "30294326",
+   "target": "35342342",
+   "markers": [
+    "7 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC8935232"
+  },
+  {
+   "source": "28249894",
+   "target": "35342342",
+   "markers": [
+    "97 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8935232"
+  },
+  {
+   "source": "31779273",
+   "target": "35342342",
+   "markers": [
+    "72 · identifier · adjacent citation markers",
+    "72 · identifier · other citation markers in passage",
+    "85 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC8935232"
+  },
+  {
+   "source": "31735560",
+   "target": "35355430",
+   "markers": [
+    "11 · identifier · other citation markers in passage",
+    "11 · identifier · adjacent citation markers",
+    "11 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC9197531"
+  },
+  {
+   "source": "29268619",
+   "target": "35355430",
+   "markers": [
+    "16 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC9197531"
+  },
+  {
+   "source": "31735560",
+   "target": "35404740",
+   "markers": [
+    "67 · identifier · other citation markers in passage",
+    "67 · identifier · other citation markers in passage",
+    "67 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC9225612"
+  },
+  {
+   "source": "28249894",
+   "target": "35404740",
+   "markers": [
+    "56 · identifier · other citation markers in passage",
+    "56 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC9225612"
+  },
+  {
+   "source": "28249894",
+   "target": "35594559",
+   "markers": [
+    "8 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC9636327"
+  },
+  {
+   "source": "31779273",
+   "target": "35594559",
+   "markers": [
+    "10 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC9636327"
+  },
+  {
+   "source": "31735560",
+   "target": "35641409"
+  },
+  {
+   "source": "30546360",
+   "target": "35641409"
+  },
+  {
+   "source": "29268619",
+   "target": "35641409"
+  },
+  {
+   "source": "31735560",
+   "target": "35726199"
+  },
+  {
+   "source": "31779273",
+   "target": "35726199"
+  },
+  {
+   "source": "29268619",
+   "target": "35726199"
+  },
+  {
+   "source": "31779273",
+   "target": "35784366",
+   "markers": [
+    "43 · identifier · inferred range",
+    "43 · identifier · inferred range",
+    "43 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC9248769"
+  },
+  {
+   "source": "31779273",
+   "target": "35842081"
+  },
+  {
+   "source": "31779273",
+   "target": "35867844",
+   "markers": [
+    "17 · identifier · other citation markers in passage",
+    "17 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC9311320"
+  },
+  {
+   "source": "31735560",
+   "target": "35903924",
+   "markers": [
+    "18 · identifier · other citation markers in passage",
+    "18 · identifier · other citation markers in passage",
+    "18 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC9340383"
+  },
+  {
+   "source": "30294326",
+   "target": "35903924",
+   "markers": [
+    "10 · identifier · adjacent citation markers",
+    "10 · identifier · other citation markers in passage",
+    "10 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC9340383"
+  },
+  {
+   "source": "28249894",
+   "target": "35903924",
+   "markers": [
+    "6 · identifier · other citation markers in passage",
+    "6 · identifier · other citation markers in passage",
+    "6 · identifier · direct marker"
+   ],
+   "pmc": "PMC9340383"
+  },
+  {
+   "source": "31779273",
+   "target": "35903924",
+   "markers": [
+    "50 · identifier · other citation markers in passage",
+    "50 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC9340383"
+  },
+  {
+   "source": "28249894",
+   "target": "35906622",
+   "markers": [
+    "93 · identifier · other citation markers in passage",
+    "93 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC9338646",
+   "review": "Ref 93 concerns immune suppression and immune-cell effects. A nearby marker observation points to Jiang at 161."
+  },
+  {
+   "source": "31735560",
+   "target": "35943588",
+   "markers": [
+    "48 · identifier · adjacent citation markers",
+    "48 · identifier · adjacent citation markers",
+    "48 · identifier · other citation markers in passage",
+    "48 · identifier · other citation markers in passage",
+    "48 · identifier · other citation markers in passage",
+    "48 · identifier · other citation markers in passage",
+    "48 · identifier · adjacent citation markers",
+    "48 · identifier · other citation markers in passage",
+    "48 · identifier · other citation markers in passage",
+    "48 · identifier · adjacent citation markers",
+    "48 · identifier · adjacent citation markers",
+    "48 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC9463192"
+  },
+  {
+   "source": "30294326",
+   "target": "35943588",
+   "markers": [
+    "43 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC9463192"
+  },
+  {
+   "source": "28249894",
+   "target": "35943588",
+   "markers": [
+    "31 · identifier · adjacent citation markers",
+    "31 · identifier · other citation markers in passage",
+    "31 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC9463192"
+  },
+  {
+   "source": "31779273",
+   "target": "35943588",
+   "markers": [
+    "19 · identifier · adjacent citation markers",
+    "19 · identifier · adjacent citation markers",
+    "19 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC9463192"
+  },
+  {
+   "source": "30294326",
+   "target": "35989345"
+  },
+  {
+   "source": "27999737",
+   "target": "36073950",
+   "markers": [
+    "5 · identifier · inferred range"
+   ],
+   "pmc": "PMC9721457"
+  },
+  {
+   "source": "30294326",
+   "target": "36139103",
+   "markers": [
+    "118 · identifier · other citation markers in passage",
+    "118 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC9496523"
+  },
+  {
+   "source": "28249894",
+   "target": "36139103",
+   "markers": [
+    "58 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC9496523"
+  },
+  {
+   "source": "31735560",
+   "target": "36239134",
+   "markers": [
+    "13 · identifier · other citation markers in passage",
+    "13 · identifier · other citation markers in passage",
+    "13 · identifier · adjacent citation markers",
+    "13 · identifier · other citation markers in passage",
+    "13 · identifier · adjacent citation markers",
+    "13 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC9828815"
+  },
+  {
+   "source": "31779273",
+   "target": "36239134",
+   "markers": [
+    "4 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC9828815"
+  },
+  {
+   "source": "31735560",
+   "target": "36251503",
+   "markers": [
+    "21 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC10092787"
+  },
+  {
+   "source": "28249894",
+   "target": "36251503",
+   "markers": [
+    "31 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC10092787"
+  },
+  {
+   "source": "31779273",
+   "target": "36251503",
+   "markers": [
+    "20 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC10092787"
+  },
+  {
+   "source": "27999737",
+   "target": "36251503",
+   "markers": [
+    "10 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC10092787"
+  },
+  {
+   "source": "31735560",
+   "target": "36328040"
+  },
+  {
+   "source": "31735560",
+   "target": "36421358",
+   "markers": [
+    "193 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC9689284",
+   "review": "Ref 193 follows the approval discussion. The p53-mutant finding immediately before it cites Jiang at 192."
+  },
+  {
+   "source": "30294326",
+   "target": "36421358",
+   "markers": [
+    "175 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC9689284",
+   "review": "Refs 175 and 176 cover antibody mechanisms. Neither passage requires the drug-partner ranking."
+  },
+  {
+   "source": "28249894",
+   "target": "36421358",
+   "markers": [
+    "43 · identifier · adjacent citation markers",
+    "43 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC9689284",
+   "review": "Ref 43 appears in discussions of regulatory and suppressive immune cells, separate from the lysosomal marker observation."
+  },
+  {
+   "source": "31735560",
+   "target": "36433829"
+  },
+  {
+   "source": "31735560",
+   "target": "36614086",
+   "markers": [
+    "44 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC9820921"
+  },
+  {
+   "source": "30294326",
+   "target": "36726287",
+   "markers": [
+    "51 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC10134287"
+  },
+  {
+   "source": "31779273",
+   "target": "36726287",
+   "markers": [
+    "54 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC10134287"
+  },
+  {
+   "source": "31735560",
+   "target": "36826140",
+   "markers": [
+    "89 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC9954856"
+  },
+  {
+   "source": "29268619",
+   "target": "36826140",
+   "markers": [
+    "87 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC9954856"
+  },
+  {
+   "source": "31735560",
+   "target": "36834545",
+   "markers": [
+    "53 · identifier · adjacent citation markers",
+    "53 · identifier · direct marker"
+   ],
+   "pmc": "PMC9959320"
+  },
+  {
+   "source": "30294326",
+   "target": "36834545",
+   "markers": [
+    "41 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC9959320"
+  },
+  {
+   "source": "31735560",
+   "target": "36866838",
+   "markers": [
+    "2 · identifier · adjacent citation markers",
+    "2 · identifier · other citation markers in passage",
+    "2 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC10225222"
+  },
+  {
+   "source": "31735560",
+   "target": "37002644",
+   "markers": [
+    "11 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC10725271"
+  },
+  {
+   "source": "31735560",
+   "target": "37316728",
+   "markers": [
+    "28 · identifier · adjacent citation markers",
+    "28 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC10264885"
+  },
+  {
+   "source": "31735560",
+   "target": "37584290",
+   "markers": [
+    "15 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC10828790"
+  },
+  {
+   "source": "31779273",
+   "target": "37584290",
+   "markers": [
+    "9 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC10828790"
+  },
+  {
+   "source": "31735560",
+   "target": "37648670",
+   "markers": [
+    "24 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC10598487"
+  },
+  {
+   "source": "31779273",
+   "target": "37648670",
+   "markers": [
+    "7 · identifier · adjacent citation markers",
+    "7 · identifier · direct marker"
+   ],
+   "pmc": "PMC10598487"
+  },
+  {
+   "source": "30294326",
+   "target": "37729027"
+  },
+  {
+   "source": "31735560",
+   "target": "37840445",
+   "markers": [
+    "120 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC10652336"
+  },
+  {
+   "source": "30294326",
+   "target": "37840445",
+   "markers": [
+    "42 · identifier · adjacent citation markers",
+    "42 · identifier · direct marker",
+    "42 · identifier · other citation markers in passage",
+    "42 · identifier · adjacent citation markers",
+    "42 · identifier · adjacent citation markers",
+    "42 · identifier · other citation markers in passage",
+    "42 · identifier · other citation markers in passage",
+    "42 · identifier · adjacent citation markers",
+    "42 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC10652336"
+  },
+  {
+   "source": "28249894",
+   "target": "37840445",
+   "markers": [
+    "41 · identifier · adjacent citation markers",
+    "41 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC10652336"
+  },
+  {
+   "source": "31779273",
+   "target": "37840445",
+   "markers": [
+    "2 · identifier · adjacent citation markers",
+    "2 · identifier · adjacent citation markers",
+    "2 · identifier · adjacent citation markers",
+    "2 · identifier · other citation markers in passage",
+    "2 · identifier · adjacent citation markers",
+    "2 · identifier · adjacent citation markers",
+    "2 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC10652336"
+  },
+  {
+   "source": "31735560",
+   "target": "38151402"
+  },
+  {
+   "source": "28249894",
+   "target": "38151402"
+  },
+  {
+   "source": "31735560",
+   "target": "38177852",
+   "markers": [
+    "9 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC10878971"
+  },
+  {
+   "source": "31735560",
+   "target": "38299578",
+   "markers": [
+    "13 · identifier · other citation markers in passage",
+    "13 · identifier · adjacent citation markers",
+    "13 · identifier · adjacent citation markers",
+    "13 · identifier · other citation markers in passage",
+    "13 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC11215383"
+  },
+  {
+   "source": "29268619",
+   "target": "38299578",
+   "markers": [
+    "16 · identifier · adjacent citation markers",
+    "16 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC11215383"
+  },
+  {
+   "source": "30294326",
+   "target": "38646497",
+   "markers": [
+    "129 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC11027100"
+  },
+  {
+   "source": "31735560",
+   "target": "38758239",
+   "markers": [
+    "3 · identifier · inferred range",
+    "3 · identifier · adjacent citation markers",
+    "3 · identifier · adjacent citation markers",
+    "3 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC11101389"
+  },
+  {
+   "source": "28249894",
+   "target": "38758239",
+   "markers": [
+    "9 · identifier · inferred range",
+    "9 · identifier · inferred range"
+   ],
+   "pmc": "PMC11101389"
+  },
+  {
+   "source": "31779273",
+   "target": "38758239",
+   "markers": [
+    "10 · identifier · inferred range",
+    "10 · identifier · inferred range"
+   ],
+   "pmc": "PMC11101389"
+  },
+  {
+   "source": "28249894",
+   "target": "38799465",
+   "markers": [
+    "12 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC11116655"
+  },
+  {
+   "source": "31779273",
+   "target": "38961036",
+   "markers": [
+    "169 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC11222366"
+  },
+  {
+   "source": "30294326",
+   "target": "38983860",
+   "markers": [
+    "3 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC11231100"
+  },
+  {
+   "source": "28249894",
+   "target": "38983860",
+   "markers": [
+    "34 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC11231100"
+  },
+  {
+   "source": "30294326",
+   "target": "39501292",
+   "markers": [
+    "83 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC11539646"
+  },
+  {
+   "source": "28249894",
+   "target": "39501292",
+   "markers": [
+    "84 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC11539646"
+  },
+  {
+   "source": "31735560",
+   "target": "39528489",
+   "markers": [
+    "10 · identifier · inferred range",
+    "10 · identifier · adjacent citation markers",
+    "10 · identifier · adjacent citation markers",
+    "10 · identifier · adjacent citation markers"
+   ],
+   "pmc": "PMC11554793"
+  },
+  {
+   "source": "31735560",
+   "target": "39607833",
+   "markers": [
+    "21 · identifier · other citation markers in passage",
+    "21 · identifier · direct marker"
+   ],
+   "pmc": "PMC11646945"
+  },
+  {
+   "source": "30294326",
+   "target": "40755766",
+   "markers": [
+    "65 · identifier · other citation markers in passage"
+   ],
+   "pmc": "PMC12313686"
+  },
+  {
+   "source": "31779273",
+   "target": "40755766",
+   "markers": [
+    "53 · identifier · direct marker"
+   ],
+   "pmc": "PMC12313686"
+  }
+ ],
+ "preprints": [
+  {
+   "source": "28249894",
+   "id": "PPR1247327",
+   "doi": "10.64898/2026.06.04.730125",
+   "title": "Single-Cell Multi-Omics Dissection of Malignant Evolutionary Mechanisms and Construction of a Prognostic Model for Clear Cell Renal Cell Carcinoma"
+  },
+  {
+   "source": "34351561",
+   "id": "PPR1068474",
+   "doi": "10.1101/2025.08.18.670816",
+   "title": "Single-molecule localization microscopy reveals the molecular organization of endogenous membrane receptors",
+   "journal": "41637495",
+   "version": "10.1126/sciadv.aea2310",
+   "same": true
+  },
+  {
+   "source": "28249894",
+   "id": "PPR986854",
+   "doi": "10.1101/2025.03.03.641192",
+   "title": "A Single-Cell Woodchuck Liver Atlas Identifies Healthy and Disease-related Cellular Programs Conserved in Human"
+  },
+  {
+   "source": "28249894",
+   "id": "PPR929445",
+   "doi": "10.1101/2024.10.23.619479",
+   "title": "Rewired type I IFN signaling is linked to age-dependent differences in COVID-19",
+   "journal": "40834853",
+   "version": "10.1016/j.xcrm.2025.102285",
+   "same": true
+  },
+  {
+   "source": "34638353",
+   "id": "PPR909384",
+   "doi": "10.21203/rs.3.rs-4804600/v1",
+   "title": "The prognostic value of combined CBC and immune cell profiles in patients with multiple myeloma treated with PAD sequential transplantation"
+  },
+  {
+   "source": "35906622",
+   "id": "PPR851574",
+   "doi": "10.21203/rs.3.rs-4343990/v1",
+   "title": "Identification and validation of drugs for repurposing in Glioblastoma: a computational and experimental workflow"
+  },
+  {
+   "source": "31735560",
+   "id": "PPR847846",
+   "doi": "10.1101/2024.05.02.24306607",
+   "title": "Relapse prediction in multiple myeloma patients treated with isatuximab, carfilzomib, and dexamethasone"
+  },
+  {
+   "source": "35906622",
+   "id": "PPR846526",
+   "doi": "10.1101/2024.04.29.589520",
+   "title": "Identification and validation of drugs for repurposing in Glioblastoma: a computational and experimental workflow"
+  },
+  {
+   "source": "36421358",
+   "id": "PPR843196",
+   "doi": "10.1101/2024.04.24.589777",
+   "title": "Stromal and Endothelial Transcriptional Changes during Progression from MGUS to Myeloma and after Treatment Response",
+   "journal": "42336819",
+   "version": "10.1038/s41467-026-74389-y",
+   "same": true
+  },
+  {
+   "source": "31779273",
+   "id": "PPR806941",
+   "doi": "10.1101/2024.02.12.579184",
+   "title": "Disrupting CD38-driven T cell dysfunction restores sensitivity to cancer immunotherapy"
+  },
+  {
+   "source": "31779273",
+   "id": "PPR789926",
+   "doi": "10.21203/rs.3.rs-3872713/v1",
+   "title": "CD38 as a therapeutic target in pediatric Burkitt’s Lymphoma: insights from a comparative approach (Running title: Targeting CD38 in pediatric Burkitt's Lymphoma)"
+  },
+  {
+   "source": "30294326",
+   "id": "PPR768927",
+   "doi": "10.1101/2023.12.04.23299287",
+   "title": "Genomic and immune determinants of resistance to anti-CD38 monoclonal antibody-based therapy in relapsed refractory multiple myeloma"
+  },
+  {
+   "source": "31735560",
+   "id": "PPR690526",
+   "doi": "10.21203/rs.3.rs-3117230/v1",
+   "title": "Isatuximab–pomalidomide–dexamethasone vs. pomalidomide–dexamethasone in patients with relapsed and refractory multiple myeloma: final overall survival analysis"
+  },
+  {
+   "source": "30294326",
+   "id": "PPR687830",
+   "doi": "10.1101/2023.07.05.547295",
+   "title": "Single-cell transcriptomic analysis of NK cell dynamics in myeloma patients reveal persistent reduction of cytotoxic NK cells from diagnosis to relapse"
+  },
+  {
+   "source": "31735560",
+   "id": "PPR648042",
+   "doi": "10.1101/2023.04.18.537350",
+   "title": "<i>In vivo</i>  metabolomics identifies CD38 as an emergent vulnerability in  <i>LKB1</i>  -mutant lung cancer"
+  },
+  {
+   "source": "31735560",
+   "id": "PPR587731",
+   "doi": "10.21203/rs.3.rs-2373261/v1",
+   "title": "Efficacy of elotuzumab for multiple myeloma in reference to lymphocyte counts and kappa/lambda ratio or B2 microglobulin",
+   "journal": "36991096",
+   "version": "10.1038/s41598-023-32426-6",
+   "same": true
+  },
+  {
+   "source": "28249894",
+   "id": "PPR548742",
+   "doi": "10.1101/2022.09.21.508901",
+   "title": "Magnitude and kinetics of the human immune cell response associated with severe dengue progression by single-cell proteomics",
+   "journal": "36961888",
+   "version": "10.1126/sciadv.ade7702",
+   "same": true
+  },
+  {
+   "source": "31735560",
+   "id": "PPR497006",
+   "doi": "10.1101/2022.05.13.22275047",
+   "title": "Effect modification in network meta-analyses of treatments for relapsing refractory multiple myeloma (RRMM): systematic review, meta-analysis, and simulation"
+  },
+  {
+   "source": "30546360",
+   "id": "PPR256486",
+   "doi": "10.1101/2020.12.14.20238311",
+   "title": "2-mercaptoethanol (2-ME)-based IATs or polybrene method mitigates the interference of anti-CD38 immunotherapy on blood compatibility tests",
+   "journal": "33971806",
+   "version": "10.1080/16078454.2021.1918916",
+   "same": false
+  },
+  {
+   "source": "28249894",
+   "id": "PPR181564",
+   "doi": "10.1101/2020.06.29.20142455",
+   "title": "Multiple Myeloma and SARS-CoV-2 Infection: Clinical Characteristics and Prognostic Factors of Inpatient Mortality",
+   "journal": "33077708",
+   "version": "10.1038/s41408-020-00372-5",
+   "same": true
+  }
+ ]
+}

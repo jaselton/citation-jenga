@@ -1,0 +1,12 @@
+{
+ "id":"40082415",
+ "doi":"10.1038/s41408-025-01253-5",
+ "pmc":"PMC11906644",
+ "pdfHash":"5075adcdbcf665549407d405f021f2567f5d4f9d961496181c09c49921be5785",
+ "rows":[
+  {"key":"cassiopeia","name":"CASSIOPEIA","year":2024,"n":[543,542],"os":[-0.5906,0.1413],"pfs":[-0.4943,0.0814],"doi":"10.1016/S1470-2045(24)00282-1","design":"Randomized · VTD"},
+  {"key":"griffin","name":"GRIFFIN","year":2023,"n":[104,103],"os":[-0.1098,0.535],"pfs":[-0.7985,0.3792],"doi":"10.1016/S2352-3026(23)00217-X","design":"Randomized · VRD"},
+  {"key":"joseph","name":"Joseph","year":2023,"n":[326,1000],"os":[-0.6349,0.3441],"pfs":[-1.0788,0.3537],"doi":"10.1182/blood-2023-187339","design":"Observational · VRD"},
+  {"key":"perseus","name":"PERSEUS","year":2024,"n":[355,354],"os":[-0.3147,0.229],"pfs":[-0.8675,0.1717],"doi":"10.1056/NEJMoa2312054","design":"Randomized · VRD"}
+ ]
+}

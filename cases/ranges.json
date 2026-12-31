@@ -1,0 +1,140 @@
+[
+  {
+    "pmc": "PMC12343807",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12343807.1/41467_2025_62788_MOESM9_ESM.xlsx",
+    "sha256": "714cc076a40fb9bfdd0c6dc6764ce889fc6c1e601d9c7f83ac395f2c10104d99",
+    "sheet": "Figure 2",
+    "title": "Which comparison does Figure 2a describe?",
+    "note": "B through D match H through J for eight rows. The latter columns are labeled 4 Cit. The published caption names 3 Cit, in E through G. Column L reports the 4 Cit comparison. Ask which inputs and statistical contrasts produced that column before applying the finding to the caption.",
+    "pairs": [
+      {
+        "a": "B9:D16",
+        "b": "H9:J16",
+        "count": 24,
+        "matches": 24
+      },
+      {
+        "a": "B9:D16",
+        "b": "E9:G16",
+        "count": 24,
+        "matches": 0
+      }
+    ]
+  },
+  {
+    "pmc": "PMC7801686",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7801686.1/41467_2020_20351_MOESM6_ESM.xlsx",
+    "sha256": "83ec20afda750b71c95d8aceb918eb38666ceb51c16983c3cea55a73063d77cb",
+    "sheet": "Fig 8d",
+    "title": "Two control columns share 16 measurements",
+    "note": "The mesenchyme columns are labeled Ctrl CXCR1 and Ctrl Overlap. Check whether the plotted series came from this sheet and how overlap was defined.",
+    "pairs": [
+      {
+        "a": "J6:J21",
+        "b": "N6:N21",
+        "count": 16,
+        "matches": 16
+      }
+    ]
+  },
+  {
+    "pmc": "PMC9674829",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9674829.1/41467_2022_34775_MOESM3_ESM.xlsx",
+    "sha256": "792310ec886d0cdfd5bb2521d292f5cd597fe1c7748468e790b4291a1457f2aa",
+    "sheet": "Figure 1",
+    "title": "Two rows share seven nonzero values and a zero",
+    "note": "Panel A labels these rows D5Z1 and gapdh. The leading zero is shared by other rows too. Check the normalization and original plate map.",
+    "pairs": [
+      {
+        "a": "C7:J7",
+        "b": "C34:J34",
+        "count": 8,
+        "matches": 8
+      },
+      {
+        "a": "D7:J7",
+        "b": "D34:J34",
+        "count": 7,
+        "matches": 7
+      }
+    ]
+  },
+  {
+    "pmc": "PMC12399758",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12399758.1/42003_2025_8678_MOESM3_ESM.xlsx",
+    "sha256": "1031612dda767fcee4b03cbf556d56a7b1c747eb5268fe7df57be90eaf1cfc70",
+    "sheet": "Figure 1A",
+    "title": "The comparison depends on the group",
+    "note": "Days 1–20 match across the first two pairs of columns under the same heading. Days 1–10 also match days 11–20 within the first pair. Across the two control groups, four cells differ. Check the timing of group assignment and the unit of observation.",
+    "pairs": [
+      {
+        "a": "B4:C23",
+        "b": "D4:E23",
+        "count": 40,
+        "matches": 40
+      },
+      {
+        "a": "B4:C13",
+        "b": "B14:C23",
+        "count": 20,
+        "matches": 20
+      },
+      {
+        "a": "B4:C23",
+        "b": "F4:G23",
+        "count": 40,
+        "matches": 36
+      }
+    ]
+  },
+  {
+    "pmc": "PMC12375736",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12375736.1/42003_2025_8735_MOESM4_ESM.xlsx",
+    "sha256": "8613375dab4d1da207217e2efd584f29f757eb58fccc0f9b6cbbc26e9c16f34a",
+    "sheet": "Supplementary Figure 2",
+    "title": "Day 10 and day 12 match across six groups",
+    "note": "The first 25 positions cover five groups. Including the five PBS positions extends the comparison to 30. Check the measurement dates and whether earlier observations were carried forward.",
+    "pairs": [
+      {
+        "a": "D6:AB6",
+        "b": "D7:AB7",
+        "count": 25,
+        "matches": 25
+      },
+      {
+        "a": "AC6:AG6",
+        "b": "AC7:AG7",
+        "count": 5,
+        "matches": 5
+      }
+    ]
+  },
+  {
+    "pmc": "PMC9668832",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9668832.1/41467_2022_34599_MOESM3_ESM.xlsx",
+    "sha256": "8a28b109d312adf32b646086a80ec7f79b5c7ca21c315265fe51f104255c0df6",
+    "sheet": "Figure 4a",
+    "title": "The estimates and uncertainty column match",
+    "note": "The middle series has identical S2 and dS2 entries. The neighboring pairs have none. Check the fitted uncertainties and the file used to draw the error bars.",
+    "pairs": [
+      {
+        "a": "F5:F117",
+        "b": "G5:G117",
+        "count": 113,
+        "matches": 113
+      },
+      {
+        "a": "B5:B107",
+        "b": "C5:C107",
+        "count": 103,
+        "matches": 0
+      },
+      {
+        "a": "J5:J124",
+        "b": "K5:K124",
+        "count": 120,
+        "matches": 0
+      }
+    ]
+  }
+]

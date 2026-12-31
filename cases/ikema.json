@@ -1,0 +1,12 @@
+{
+ "report":"37156782","doi":"10.1038/s41408-023-00797-8",
+ "supplement":"https://pmc-oa-opendata.s3.amazonaws.com/PMC10166682.1/41408_2023_797_MOESM1_ESM.pdf",
+ "sha256":"4b916cc0855752a62cf4b741f8c9d134fe98b5bf709c2f03f9ed9f65a4d2b6fb",
+ "arms":["Isa-Kd","Kd"],
+ "n":[177,122],
+ "rows":[
+  {"label":"Anemia","lab":[[43,0],[26,0]],"events":[8,2]},
+  {"label":"Neutropenia","lab":[[32,4],[8,1]],"events":[9,0]},
+  {"label":"Thrombocytopenia","lab":[[32,21],[19,10]],"events":[4,10]}
+ ]
+}

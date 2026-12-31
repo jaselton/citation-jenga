@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Compare panels · Citation Jenga</title>
+<style>/*SHARED*/
+#display{width:100%;max-height:420px;object-fit:contain;background:#0c0d10;display:block}
+#smallViews{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+#smallViews canvas{display:block;width:100%;object-fit:contain;max-height:180px;background:#0c0d10}
+#viewer{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);padding-top:12px}
+#controls{margin-top:0}input[type=range]{accent-color:var(--gold);width:100%;padding:0;min-height:20px}
+#numbers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;font-size:14px}
+#numbers b{display:block;font-size:26px;color:var(--gold);font-variant-numeric:tabular-nums}
+#preset input,input[type=file]{width:100%}
+#files[hidden],#viewer[hidden],#controls[hidden]{display:none}
+#preset p{margin:10px 0}h1{margin-bottom:18px}
+@media(max-width:760px){#viewer{grid-template-columns:1fr}#display{max-height:280px}}
+#smallViews.picking canvas{cursor:crosshair;max-height:450px}
+#marks{padding:14px 0;border-top:1px solid var(--line)}
+#marks .flex{justify-content:flex-start;margin:10px 0}
+#marks p{font-size:14px}#marks input{width:96px}
+#markMessage{color:var(--gold)}
+@media(max-width:680px){#smallViews.picking{grid-template-columns:1fr}}
+</style>
+<main><nav><a href="./index.html"><b>≡</b> Citation Jenga</a><a href="./lab.html">Source data ↗</a><a href="./tools.html">All tools →</a></nav>
+<h1>Do the panels line up?</h1><p><a href="./plates.html">Compare six pairs across four papers ↗</a> · Original figures included.</p>
+<p>Compare the patterns and the differences. A shared control or a repeated experiment can explain similar panels. Check the labels, methods and original files before deciding what a match means.</p>
+<section><small>01 / Choose evidence</small>
+<label for="mode">Comparison</label><select id="mode"><option value="demo">Practice · synthetic panels</option><option value="local">Two local panel crops</option></select>
+<div id="preset"></div>
+<div class="grid" id="files" hidden><label>Image A<input id="a" type="file" accept="image/png,image/jpeg"></label><label id="second-file">Image B<input id="b" type="file" accept="image/png,image/jpeg"></label></div>
+<p id="privacy">This page runs offline. Use de-identified PNG or JPEG files. Only fully opaque pixels count. No images are uploaded or included in the report.</p>
+<div class="flex"><button class="go" id="start">Compare</button><button id="reset">Clear files</button></div><p id="error" role="alert"></p></section>
+<div class="grid" id="viewer" hidden>
+<div>
+<label id="channelRow" hidden>Intensity<select id="channel"><option value="-1">Grayscale</option><option value="0">Red</option><option value="1">Green</option><option value="2">Blue</option></select></label>
+<div class="flex"><h2 id="pair">Aligned region</h2><select id="view" aria-label="View mode"><option value="blend">Blend</option><option value="split">Wipe</option><option value="difference">Absolute difference</option></select></div>
+<canvas id="display" aria-label="Panel overlay. Unmatched margins appear in dark blue."></canvas>
+<label id="mixlabel" for="mix">Blend A and B</label><input type="range" id="mix" min="0" max="100" value="50">
+<details id="marks"><summary>Align by matching landmarks</summary>
+<p>Choose two distinct landmarks far apart, then a third elsewhere as a check. Mark each in A, then B below. Use Reflect horizontally first for a mirrored panel. The first two pairs set the alignment. Further points test it. A short distance alone cannot establish reuse.</p>
+<div class="flex"><button id="undoMark">Undo point</button><button id="clearMarks">Use sliders</button></div>
+<p id="markMessage" role="status"></p>
+<div class="flex"><label>X <input id="markX" type="number"></label><label>Y <input id="markY" type="number"></label><button id="addMark">Add pixel</button></div>
+<p>Coordinates start at zero in the top left. Distances use B pixels. Click a panel or enter coordinates above. Closing this guide keeps your points.</p></details>
+<div class="flex"><button id="alternate">Show aligned A</button><button id="restoreBlend">Blend equally</button></div>
+<div id="smallViews"><div>Original A<canvas id="left"></canvas></div><div id="b-label">Original B<canvas id="right"></canvas></div></div>
+<p id="guide"></p>
+</div>
+<section id="controls"><small>02 / Inspect overlap</small>
+<div id="numbers" role="status"></div><p id="warning"></p>
+<div id="adjust">
+<p id="fitLabel" hidden></p><div id="sliders"><label>Rotation <span id="angle-v"></span>°<input id="angle" type="range" min="-180" max="180" step="0.1" value="0"></label>
+<label>Sampling scale <span id="scale-v"></span>×<input id="scale" type="range" min="0.1" max="4" step="0.01" value="1"></label>
+<label>Horizontal offset <span id="dx-v"></span> px<input id="dx" type="range" value="0"></label>
+<label>Vertical offset <span id="dy-v"></span> px<input id="dy" type="range" value="0"></label>
+</div><label><input type="checkbox" id="flip"> Reflect horizontally</label>
+<button id="center">Reset alignment</button>
+</div>
+<label id="controlToggle" hidden><input type="checkbox" id="control"> Compare neighboring control instead</label>
+<hr><button id="save">Save measurement report ↓</button>
+<details><summary>What these numbers mean</summary><p>Correlation compares light and dark patterns. It can stay high even with altered brightness. Mean absolute difference reports the typical size of a grayscale change on a 0–255 scale. Overlap is measured against A. Dark blue indicates excluded or unmapped pixels.</p>
+<p>The page maps A into B with a linear transformation and translation, then samples grayscale values with bilinear interpolation. It excludes boundaries. It suppresses correlation below 100 pixels, 20% overlap or one grayscale level of standard deviation in either panel. These display safeguards are not statistical cutoffs for misconduct.</p></details>
+</section></div>
+<section><small>03 / Check the explanation</small><h2>Could the same control have been used?</h2>
+<p>Read the figure legends together. Are the panels meant to show different samples? Is reuse disclosed? Can an uncropped original or a separate observation resolve the question? Check the policy of the journal that published the work.</p><a target="_blank" href="https://journals.asm.org/image-integrity?journal=mbio" rel="noreferrer">Example journal guidance ↗</a></section><section id="liu"><small>Published example / Figure 6F</small>
+<h2>Which two panels line up?</h2>
+<p>In <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6318057/#F6" target="_blank" rel="noreferrer">Liu et al. ↗</a>, four columns illustrate different groups. We compared all six pairings in the archived image. Columns 1 and 4 show closely matching detail under different labels.</p>
+<div id="sixpairs"></div>
+<p>The two labels are Vector and TAZ4SA + PKCβ2. Column 3 is TAZ4SA alone. In a separate color region, 309 of 332 positions with strong color in either image have strong color in both. The pixels differ.</p>
+<details><summary>How the comparison works</summary><p>Each bar shows the strongest grayscale correlation over 165 translations of a 60 × 122 pixel body region. The horizontal search spans ±5 pixels and the vertical search ±7. We used the same shift for the color comparison, counting locations where the brightest and darkest color channels differ by more than 80 on a 0–255 scale. These descriptive values depend on the selected crop. They are not probabilities of misconduct.</p>
+<p>The caption identifies F as representative images. Establishing whether this affects the group data in E or survival in G requires the original files, sample labels and underlying analysis. A figure assembly error is one possible explanation.</p></details>
+<p><a href="./index.html?pmid=30082911">Explore the 62 citation records ↗</a></p><button id="replayLiu">Set up the 1 vs 4 comparison ↑</button>
+</section>
+</main>
+<script>/*FIGURES*/</script></html>

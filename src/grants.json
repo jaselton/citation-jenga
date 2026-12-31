@@ -1,0 +1,1122 @@
+{
+  "checked": "2026-12-31",
+  "links": {
+    "12609940": [],
+    "16481636": [],
+    "22112804": [],
+    "25931810": [
+      {
+        "application": 11164700,
+        "core": "R01DK087843"
+      }
+    ],
+    "26338273": [
+      {
+        "application": 8650267,
+        "core": "P01CA078378"
+      },
+      {
+        "application": 10653104,
+        "core": "P50CA100707"
+      }
+    ],
+    "26599521": [],
+    "26864107": [],
+    "26898556": [],
+    "27127303": [
+      {
+        "application": 8650267,
+        "core": "P01CA078378"
+      },
+      {
+        "application": 10653104,
+        "core": "P50CA100707"
+      },
+      {
+        "application": 9487995,
+        "core": "R01CA050947"
+      },
+      {
+        "application": 9542749,
+        "core": "R01CA178264"
+      }
+    ],
+    "27316683": [],
+    "27351375": [],
+    "27418644": [
+      {
+        "application": 8650267,
+        "core": "P01CA078378"
+      },
+      {
+        "application": 10653104,
+        "core": "P50CA100707"
+      },
+      {
+        "application": 9487995,
+        "core": "R01CA050947"
+      }
+    ],
+    "27677481": [],
+    "27696255": [],
+    "27825467": [
+      {
+        "application": 11264392,
+        "core": "P30CA008748"
+      }
+    ],
+    "27913523": [],
+    "27999737": [],
+    "28035914": [],
+    "28060563": [],
+    "28116920": [],
+    "28151713": [],
+    "28210004": [],
+    "28240316": [],
+    "28249894": [
+      {
+        "application": 8650267,
+        "core": "P01CA078378"
+      },
+      {
+        "application": 11535381,
+        "core": "P01CA155258"
+      },
+      {
+        "application": 10653104,
+        "core": "P50CA100707"
+      },
+      {
+        "application": 9487995,
+        "core": "R01CA050947"
+      },
+      {
+        "application": 9969570,
+        "core": "R01CA207237"
+      }
+    ],
+    "28259300": [],
+    "28604120": [],
+    "28725493": [
+      {
+        "application": 10653104,
+        "core": "P50CA100707"
+      },
+      {
+        "application": 9487995,
+        "core": "R01CA050947"
+      },
+      {
+        "application": 9969570,
+        "core": "R01CA207237"
+      }
+    ],
+    "28751187": [],
+    "28838937": [],
+    "28981117": [],
+    "29118010": [],
+    "29137114": [],
+    "29222300": [],
+    "29268619": [],
+    "29348814": [],
+    "29465271": [],
+    "29702148": [],
+    "30027269": [],
+    "30071644": [],
+    "30147691": [
+      {
+        "application": 9969570,
+        "core": "R01CA207237"
+      }
+    ],
+    "30180881": [
+      {
+        "application": 11415607,
+        "core": "P50CA116201"
+      },
+      {
+        "application": 7092081,
+        "core": "R01CA072836"
+      },
+      {
+        "application": 10162531,
+        "core": "R01CA214893"
+      }
+    ],
+    "30231321": [],
+    "30294326": [],
+    "30329116": [],
+    "30394809": [],
+    "30415629": [
+      {
+        "application": 10172848,
+        "core": "R01AR059086"
+      },
+      {
+        "application": 11126623,
+        "core": "R01AT011729"
+      },
+      {
+        "application": 9976649,
+        "core": "R01CA138962"
+      },
+      {
+        "application": 9718502,
+        "core": "R01MH091448"
+      },
+      {
+        "application": 8805878,
+        "core": "U01CA138962"
+      },
+      {
+        "application": 11418781,
+        "core": "U01HL145386"
+      }
+    ],
+    "30544512": [],
+    "30546360": [],
+    "30692097": [],
+    "30694859": [
+      {
+        "application": 11264864,
+        "core": "I01BX001584"
+      },
+      {
+        "application": 11535381,
+        "core": "P01CA155258"
+      }
+    ],
+    "30791598": [],
+    "30826127": [],
+    "30850581": [],
+    "30862646": [],
+    "31068339": [],
+    "31118070": [],
+    "31277554": [
+      {
+        "application": 8650267,
+        "core": "P01CA078378"
+      },
+      {
+        "application": 10653104,
+        "core": "P50CA100707"
+      },
+      {
+        "application": 9487995,
+        "core": "R01CA050947"
+      }
+    ],
+    "31409922": [],
+    "31515472": [],
+    "31548533": [
+      {
+        "application": 10653104,
+        "core": "P50CA100707"
+      },
+      {
+        "application": 9487995,
+        "core": "R01CA050947"
+      },
+      {
+        "application": 9969570,
+        "core": "R01CA207237"
+      }
+    ],
+    "31735560": [],
+    "31766279": [],
+    "31779273": [
+      {
+        "application": 11535381,
+        "core": "P01CA155258"
+      }
+    ],
+    "31783629": [],
+    "31847204": [],
+    "31861548": [],
+    "31936617": [],
+    "32050631": [],
+    "32060401": [
+      {
+        "application": 8650267,
+        "core": "P01CA078378"
+      },
+      {
+        "application": 11535381,
+        "core": "P01CA155258"
+      },
+      {
+        "application": 10653104,
+        "core": "P50CA100707"
+      },
+      {
+        "application": 9487995,
+        "core": "R01CA050947"
+      },
+      {
+        "application": 9969570,
+        "core": "R01CA207237"
+      }
+    ],
+    "32117965": [],
+    "32193289": [
+      {
+        "application": 8727494,
+        "core": "K99CA172292"
+      },
+      {
+        "application": 9327886,
+        "core": "R00CA172292"
+      },
+      {
+        "application": 9114026,
+        "core": "R25CA094186"
+      },
+      {
+        "application": 8050741,
+        "core": "S10RR031537"
+      },
+      {
+        "application": 11380826,
+        "core": "T32CA094186"
+      },
+      {
+        "application": 10400700,
+        "core": "UL1TR002548"
+      }
+    ],
+    "32194826": [],
+    "32259579": [],
+    "32331242": [],
+    "32331971": [],
+    "32347476": [],
+    "32444867": [],
+    "32516895": [
+      {
+        "application": 10653104,
+        "core": "P50CA100707"
+      }
+    ],
+    "32531894": [],
+    "32586908": [],
+    "32651110": [],
+    "32822558": [],
+    "32899714": [],
+    "32922390": [],
+    "32958461": [
+      {
+        "application": 11264392,
+        "core": "P30CA008748"
+      }
+    ],
+    "32975869": [],
+    "33021075": [],
+    "33080623": [
+      {
+        "application": 11321672,
+        "core": "P30CA014236"
+      }
+    ],
+    "33111607": [],
+    "33126570": [],
+    "33139668": [],
+    "33149123": [
+      {
+        "application": 11264864,
+        "core": "I01BX001584"
+      },
+      {
+        "application": 11535381,
+        "core": "P01CA155258"
+      },
+      {
+        "application": 10653104,
+        "core": "P50CA100707"
+      },
+      {
+        "application": 9487995,
+        "core": "R01CA050947"
+      },
+      {
+        "application": 9969570,
+        "core": "R01CA207237"
+      }
+    ],
+    "33353443": [],
+    "33440920": [],
+    "33467713": [],
+    "33585226": [
+      {
+        "application": 11535381,
+        "core": "P01CA155258"
+      },
+      {
+        "application": 10653104,
+        "core": "P50CA100707"
+      },
+      {
+        "application": 9487995,
+        "core": "R01CA050947"
+      },
+      {
+        "application": 9542749,
+        "core": "R01CA178264"
+      },
+      {
+        "application": 9969570,
+        "core": "R01CA207237"
+      }
+    ],
+    "33769179": [],
+    "33799565": [],
+    "33802806": [],
+    "33839618": [],
+    "33871818": [],
+    "33980831": [
+      {
+        "application": 11321672,
+        "core": "P30CA014236"
+      }
+    ],
+    "34036560": [],
+    "34050260": [],
+    "34072645": [],
+    "34097854": [],
+    "34177960": [
+      {
+        "application": 11331279,
+        "core": "U19AI131471"
+      }
+    ],
+    "34185964": [],
+    "34213061": [],
+    "34272304": [
+      {
+        "application": 11374757,
+        "core": "P30CA082103"
+      }
+    ],
+    "34298674": [],
+    "34301753": [
+      {
+        "application": 8650267,
+        "core": "P01CA078378"
+      },
+      {
+        "application": 11535381,
+        "core": "P01CA155258"
+      },
+      {
+        "application": 10653104,
+        "core": "P50CA100707"
+      },
+      {
+        "application": 9487995,
+        "core": "R01CA050947"
+      },
+      {
+        "application": 9969570,
+        "core": "R01CA207237"
+      }
+    ],
+    "34307150": [],
+    "34313548": [
+      {
+        "application": 11649786,
+        "core": "ZIAAI000738"
+      },
+      {
+        "application": 11649787,
+        "core": "ZIAAI000739"
+      },
+      {
+        "application": 11649925,
+        "core": "ZIAAI001272"
+      },
+      {
+        "application": 11650013,
+        "core": "ZICAI001051"
+      }
+    ],
+    "34351561": [],
+    "34361811": [
+      {
+        "application": 11361656,
+        "core": "P30CA042014"
+      },
+      {
+        "application": 11296671,
+        "core": "R01CA246716"
+      }
+    ],
+    "34376579": [],
+    "34521277": [],
+    "34553603": [],
+    "34625791": [],
+    "34638353": [],
+    "34885245": [
+      {
+        "application": 11535381,
+        "core": "P01CA155258"
+      },
+      {
+        "application": 10653104,
+        "core": "P50CA100707"
+      },
+      {
+        "application": 9969570,
+        "core": "R01CA207237"
+      }
+    ],
+    "34982819": [],
+    "34996619": [],
+    "35026158": [],
+    "35106962": [],
+    "35148975": [],
+    "35151415": [],
+    "35201323": [],
+    "35342342": [],
+    "35355430": [],
+    "35404740": [],
+    "35594559": [],
+    "35641409": [],
+    "35687485": [
+      {
+        "application": 10948935,
+        "core": "I01BX003056"
+      },
+      {
+        "application": 10473592,
+        "core": "P01HL114470"
+      },
+      {
+        "application": 10771166,
+        "core": "P42ES027723"
+      },
+      {
+        "application": 10934126,
+        "core": "R01AG050567"
+      },
+      {
+        "application": 10430125,
+        "core": "R01ES029981"
+      },
+      {
+        "application": 11118884,
+        "core": "R01HL127349"
+      },
+      {
+        "application": 10307633,
+        "core": "R01HL141852"
+      },
+      {
+        "application": 10613474,
+        "core": "R01HL152246"
+      },
+      {
+        "application": 10860994,
+        "core": "R01HL153604"
+      },
+      {
+        "application": 10221048,
+        "core": "R03HL154275"
+      },
+      {
+        "application": 10541155,
+        "core": "R35HL135830"
+      },
+      {
+        "application": 10546679,
+        "core": "U01HL145567"
+      },
+      {
+        "application": 8931051,
+        "core": "UH2HL123886"
+      },
+      {
+        "application": 9534175,
+        "core": "UH3HL123886"
+      }
+    ],
+    "35726199": [],
+    "35784366": [],
+    "35842081": [],
+    "35867844": [],
+    "35871357": [],
+    "35903924": [],
+    "35906622": [],
+    "35943588": [],
+    "35989345": [],
+    "36073950": [],
+    "36139103": [],
+    "36239134": [],
+    "36251503": [],
+    "36328040": [],
+    "36345522": [],
+    "36372355": [],
+    "36421358": [],
+    "36433829": [],
+    "36551511": [],
+    "36614086": [],
+    "36726287": [],
+    "36782078": [],
+    "36826140": [
+      {
+        "application": 10266846,
+        "core": "R21AG070502"
+      }
+    ],
+    "36834545": [],
+    "36866838": [
+      {
+        "application": 11264392,
+        "core": "P30CA008748"
+      }
+    ],
+    "36959764": [],
+    "37002644": [],
+    "37190168": [],
+    "37316728": [],
+    "37576397": [],
+    "37584290": [],
+    "37648670": [
+      {
+        "application": 10459474,
+        "core": "K08CA222704"
+      },
+      {
+        "application": 11375006,
+        "core": "T32CA190216"
+      }
+    ],
+    "37729027": [],
+    "37840445": [],
+    "38004369": [],
+    "38147137": [],
+    "38151402": [],
+    "38177852": [],
+    "38299578": [],
+    "38646497": [],
+    "38758239": [],
+    "38797505": [],
+    "38799465": [],
+    "38830994": [
+      {
+        "application": 11535381,
+        "core": "P01CA155258"
+      }
+    ],
+    "38832972": [],
+    "38961036": [],
+    "38983860": [],
+    "39384021": [],
+    "39501292": [],
+    "39528489": [],
+    "39607833": [],
+    "39887821": [],
+    "40373598": [],
+    "40755766": []
+  },
+  "projects": {
+    "10162531": {
+      "budget_end": "2022-09-30",
+      "budget_start": "2021-06-01",
+      "core_project_num": "R01CA214893",
+      "fiscal_year": 2021,
+      "project_end_date": "2022-09-30",
+      "project_num": "5R01CA214893-05",
+      "project_start_date": "2017-08-01",
+      "project_title": "Targeting Aurora-A Kinase to Overcome Endocrine Resistance in ER+ Breast Cancer"
+    },
+    "10172848": {
+      "budget_end": "2024-04-30",
+      "budget_start": "2021-05-01",
+      "core_project_num": "R01AR059086",
+      "fiscal_year": 2021,
+      "project_end_date": "2024-04-30",
+      "project_num": "5R01AR059086-09",
+      "project_start_date": "2010-05-07",
+      "project_title": "Vitamin D and Fish Oil for Autoimmune Disease and Inflammation"
+    },
+    "10221048": {
+      "budget_end": "2023-06-30",
+      "budget_start": "2021-07-01",
+      "core_project_num": "R03HL154275",
+      "fiscal_year": 2021,
+      "project_end_date": "2023-06-30",
+      "project_num": "5R03HL154275-02",
+      "project_start_date": "2020-07-21",
+      "project_title": "Regulation of Neutrophilic Airway Inflammation by miR-223-3p"
+    },
+    "10266846": {
+      "budget_end": "2023-05-31",
+      "budget_start": "2021-06-01",
+      "core_project_num": "R21AG070502",
+      "fiscal_year": 2021,
+      "project_end_date": "2023-05-31",
+      "project_num": "5R21AG070502-02",
+      "project_start_date": "2020-09-30",
+      "project_title": "Screening to Improve Survival in AL Amyloidosis"
+    },
+    "10307633": {
+      "budget_end": "2024-11-30",
+      "budget_start": "2021-12-01",
+      "core_project_num": "R01HL141852",
+      "fiscal_year": 2022,
+      "project_end_date": "2024-11-30",
+      "project_num": "5R01HL141852-04",
+      "project_start_date": "2018-12-15",
+      "project_title": "Epithelial Protective Effects of Thyroid Hormone Signaling in Fibrosis"
+    },
+    "10400700": {
+      "budget_end": "2023-09-30",
+      "budget_start": "2022-05-01",
+      "core_project_num": "UL1TR002548",
+      "fiscal_year": 2022,
+      "project_end_date": "2023-09-30",
+      "project_num": "5UL1TR002548-05",
+      "project_start_date": "2018-05-15",
+      "project_title": "Clinical and Translational Science Collaborative of Cleveland"
+    },
+    "10430125": {
+      "budget_end": "2024-06-30",
+      "budget_start": "2022-07-01",
+      "core_project_num": "R01ES029981",
+      "fiscal_year": 2022,
+      "project_end_date": "2024-06-30",
+      "project_num": "5R01ES029981-05",
+      "project_start_date": "2018-09-21",
+      "project_title": "Environmental Cadmium and COPD"
+    },
+    "10459474": {
+      "budget_end": "2023-07-31",
+      "budget_start": "2022-08-01",
+      "core_project_num": "K08CA222704",
+      "fiscal_year": 2022,
+      "project_end_date": "2023-07-31",
+      "project_num": "5K08CA222704-05",
+      "project_start_date": "2018-08-08",
+      "project_title": "Targeting Cancer Initiating Cells in Multiple Myeloma"
+    },
+    "10473592": {
+      "budget_end": "2025-07-31",
+      "budget_start": "2022-08-01",
+      "core_project_num": "P01HL114470",
+      "fiscal_year": 2022,
+      "project_end_date": "2025-07-31",
+      "project_num": "5P01HL114470-11",
+      "project_start_date": "2013-09-16",
+      "project_title": "Therapeutic Targeting of the Myofibroblast in Fibrotic Lung Disease"
+    },
+    "10541155": {
+      "budget_end": "2025-12-31",
+      "budget_start": "2023-01-01",
+      "core_project_num": "R35HL135830",
+      "fiscal_year": 2023,
+      "project_end_date": "2025-12-31",
+      "project_num": "5R35HL135830-07",
+      "project_start_date": "2017-01-03",
+      "project_title": "Program on cellular metabolism and lung fibrosis"
+    },
+    "10546679": {
+      "budget_end": "2023-12-31",
+      "budget_start": "2022-01-01",
+      "core_project_num": "U01HL145567",
+      "fiscal_year": 2022,
+      "project_end_date": "2023-12-31",
+      "project_num": "3U01HL145567-04S1",
+      "project_start_date": "2019-01-01",
+      "project_title": "Normal Aging Lung Cell Atlas (NALCA)"
+    },
+    "10613474": {
+      "budget_end": "2026-04-30",
+      "budget_start": "2023-05-01",
+      "core_project_num": "R01HL152246",
+      "fiscal_year": 2023,
+      "project_end_date": "2026-04-30",
+      "project_num": "5R01HL152246-04",
+      "project_start_date": "2020-05-15",
+      "project_title": "Metabolic Landscape of the Aging Lung"
+    },
+    "10653104": {
+      "budget_end": "2025-05-31",
+      "budget_start": "2023-06-01",
+      "core_project_num": "P50CA100707",
+      "fiscal_year": 2023,
+      "project_end_date": "2025-05-31",
+      "project_num": "5P50CA100707-20",
+      "project_start_date": "2003-09-16",
+      "project_title": "SPORE in Multiple Myeloma"
+    },
+    "10771166": {
+      "budget_end": "2027-01-31",
+      "budget_start": "2024-02-01",
+      "core_project_num": "P42ES027723",
+      "fiscal_year": 2024,
+      "project_end_date": "2027-01-31",
+      "project_num": "5P42ES027723-05",
+      "project_start_date": "2020-03-15",
+      "project_title": "Impact of Airborne Heavy Metals on Lung Disease and the Environment"
+    },
+    "10860994": {
+      "budget_end": "2026-06-30",
+      "budget_start": "2024-07-01",
+      "core_project_num": "R01HL153604",
+      "fiscal_year": 2024,
+      "project_end_date": "2026-06-30",
+      "project_num": "5R01HL153604-05",
+      "project_start_date": "2020-07-01",
+      "project_title": "Systems Biology of a MicroRNA Network in Neutrophilic Asthma"
+    },
+    "10934126": {
+      "budget_end": "2024-05-31",
+      "budget_start": "2024-05-01",
+      "core_project_num": "R01AG050567",
+      "fiscal_year": 2020,
+      "project_end_date": "2024-05-31",
+      "project_num": "7R01AG050567-06",
+      "project_start_date": "2023-09-23",
+      "project_title": "Histone H4 Lysine16 Acetylation in Aging and Lung Fibrosis"
+    },
+    "10948935": {
+      "budget_end": "2025-09-30",
+      "budget_start": "2024-10-01",
+      "core_project_num": "I01BX003056",
+      "fiscal_year": 2025,
+      "project_end_date": "2025-09-30",
+      "project_num": "5I01BX003056-09",
+      "project_start_date": "2016-01-01",
+      "project_title": "Sirtuins in Lung Aging and Fibrosis"
+    },
+    "11118884": {
+      "budget_end": "2026-06-30",
+      "budget_start": "2025-07-01",
+      "core_project_num": "R01HL127349",
+      "fiscal_year": 2025,
+      "project_end_date": "2026-06-30",
+      "project_num": "5R01HL127349-08",
+      "project_start_date": "2015-08-14",
+      "project_title": "Genomic Analysis of Tissue and Cellular Heterogeneity in IPF"
+    },
+    "11126623": {
+      "budget_end": "2026-08-14",
+      "budget_start": "2025-07-01",
+      "core_project_num": "R01AT011729",
+      "fiscal_year": 2025,
+      "project_end_date": "2026-08-14",
+      "project_num": "5R01AT011729-16",
+      "project_start_date": "2009-09-29",
+      "project_title": "The VITamin D and OmegA-3 TriaL (VITAL): Post-Intervention Follow-Up"
+    },
+    "11164700": {
+      "budget_end": "2027-06-30",
+      "budget_start": "2025-07-01",
+      "core_project_num": "R01DK087843",
+      "fiscal_year": 2025,
+      "project_end_date": "2030-06-30",
+      "project_num": "5R01DK087843-15",
+      "project_start_date": "2010-09-30",
+      "project_title": "Kidney Injury by Cisplatin and Renoprotective Strategies"
+    },
+    "11264392": {
+      "budget_end": "2026-12-31",
+      "budget_start": "2026-04-06",
+      "core_project_num": "P30CA008748",
+      "fiscal_year": 2026,
+      "project_end_date": "2030-12-31",
+      "project_num": "2P30CA008748-60",
+      "project_start_date": "1997-01-20",
+      "project_title": "Cancer Center Support Grant"
+    },
+    "11264864": {
+      "budget_end": "2026-12-31",
+      "budget_start": "2026-01-01",
+      "core_project_num": "I01BX001584",
+      "fiscal_year": 2027,
+      "project_end_date": "2026-12-31",
+      "project_num": "5I01BX001584-12",
+      "project_start_date": "2012-10-01",
+      "project_title": "Molecular Manipulation to Enhance Anti-Myeloma Response"
+    },
+    "11296671": {
+      "budget_end": "2027-03-31",
+      "budget_start": "2026-04-01",
+      "core_project_num": "R01CA246716",
+      "fiscal_year": 2026,
+      "project_end_date": "2031-03-31",
+      "project_num": "2R01CA246716-14A1",
+      "project_start_date": "2011-07-01",
+      "project_title": "Drug-Free Macromolecular Therapeutics"
+    },
+    "11321672": {
+      "budget_end": "2026-12-31",
+      "budget_start": "2026-01-01",
+      "core_project_num": "P30CA014236",
+      "fiscal_year": 2026,
+      "project_end_date": "2029-12-31",
+      "project_num": "5P30CA014236-52",
+      "project_start_date": "1997-01-01",
+      "project_title": "Cancer Center Support Grant (CCSG)"
+    },
+    "11331279": {
+      "budget_end": "2027-04-30",
+      "budget_start": "2026-05-01",
+      "core_project_num": "U19AI131471",
+      "fiscal_year": 2026,
+      "project_end_date": "2028-04-30",
+      "project_num": "5U19AI131471-10",
+      "project_start_date": "2017-08-15",
+      "project_title": "The Risks and Opportunities of Homeostatic Repopulation"
+    },
+    "11361656": {
+      "budget_end": "2027-04-30",
+      "budget_start": "2026-05-01",
+      "core_project_num": "P30CA042014",
+      "fiscal_year": 2026,
+      "project_end_date": "2027-04-30",
+      "project_num": "5P30CA042014-37",
+      "project_start_date": "1997-05-09",
+      "project_title": "Cancer Center Support Grant"
+    },
+    "11374757": {
+      "budget_end": "2027-05-31",
+      "budget_start": "2026-06-01",
+      "core_project_num": "P30CA082103",
+      "fiscal_year": 2026,
+      "project_end_date": "2028-05-31",
+      "project_num": "5P30CA082103-27",
+      "project_start_date": "1999-08-05",
+      "project_title": "Cancer Center Support Grant"
+    },
+    "11375006": {
+      "budget_end": "2027-07-31",
+      "budget_start": "2026-08-01",
+      "core_project_num": "T32CA190216",
+      "fiscal_year": 2026,
+      "project_end_date": "2027-07-31",
+      "project_num": "5T32CA190216-10",
+      "project_start_date": "2016-07-07",
+      "project_title": "Training Program in Cancer Biology"
+    },
+    "11380826": {
+      "budget_end": "2027-08-31",
+      "budget_start": "2026-09-01",
+      "core_project_num": "T32CA094186",
+      "fiscal_year": 2026,
+      "project_end_date": "2028-08-31",
+      "project_num": "5T32CA094186-24",
+      "project_start_date": "2017-08-01",
+      "project_title": "Computational Genomic Epidemiology of Cancer (CoGEC) Training Program"
+    },
+    "11415607": {
+      "budget_end": "2027-08-31",
+      "budget_start": "2026-09-01",
+      "core_project_num": "P50CA116201",
+      "fiscal_year": 2026,
+      "project_end_date": "2027-08-31",
+      "project_num": "5P50CA116201-20",
+      "project_start_date": "2005-07-01",
+      "project_title": "Mayo Clinic Breast Cancer SPORE"
+    },
+    "11418781": {
+      "budget_end": "2027-01-31",
+      "budget_start": "2025-02-01",
+      "core_project_num": "U01HL145386",
+      "fiscal_year": 2025,
+      "project_end_date": "2027-01-31",
+      "project_num": "3U01HL145386-07S1",
+      "project_start_date": "2019-02-08",
+      "project_title": "Integrating lifecourse approaches, biologic and digital phenotypes in support of heart and lung disease epidemiologic research"
+    },
+    "11535381": {
+      "budget_end": "2027-07-31",
+      "budget_start": "2026-08-01",
+      "core_project_num": "P01CA155258",
+      "fiscal_year": 2026,
+      "project_end_date": "2028-07-31",
+      "project_num": "3P01CA155258-14S1",
+      "project_start_date": "2011-12-01",
+      "project_title": "Integrative Oncogenomics of Multiple Myeloma"
+    },
+    "11649786": {
+      "budget_end": null,
+      "budget_start": null,
+      "core_project_num": "ZIAAI000738",
+      "fiscal_year": 2026,
+      "project_end_date": null,
+      "project_num": "1ZIAAI000738-31",
+      "project_start_date": null,
+      "project_title": "Control of G-protein Signaling: Role of RGSs"
+    },
+    "11649787": {
+      "budget_end": null,
+      "budget_start": null,
+      "core_project_num": "ZIAAI000739",
+      "fiscal_year": 2026,
+      "project_end_date": null,
+      "project_num": "1ZIAAI000739-31",
+      "project_start_date": null,
+      "project_title": "Signal Transduction In B Lymphocytes and Macrophages: Identification Of Key Signaling Molecules"
+    },
+    "11649925": {
+      "budget_end": null,
+      "budget_start": null,
+      "core_project_num": "ZIAAI001272",
+      "fiscal_year": 2026,
+      "project_end_date": null,
+      "project_num": "1ZIAAI001272-07",
+      "project_start_date": null,
+      "project_title": "Role of SARS-CoV-2 Spike Protein and Accessory ORFs in the immune pathogenesis of COVID-19 "
+    },
+    "11650013": {
+      "budget_end": null,
+      "budget_start": null,
+      "core_project_num": "ZICAI001051",
+      "fiscal_year": 2026,
+      "project_end_date": null,
+      "project_num": "1ZICAI001051-19",
+      "project_start_date": null,
+      "project_title": "Infectious Diseases Collaborative Technological Research Resources - Bethesda"
+    },
+    "7092081": {
+      "budget_end": "2008-06-30",
+      "budget_start": "2006-07-01",
+      "core_project_num": "R01CA072836",
+      "fiscal_year": 2006,
+      "project_end_date": "2008-06-30",
+      "project_num": "5R01CA072836-09",
+      "project_start_date": "1998-01-01",
+      "project_title": "Centrosome Amplification in Human Breast Cancer"
+    },
+    "8050741": {
+      "budget_end": "2012-03-31",
+      "budget_start": "2011-04-01",
+      "core_project_num": "S10RR031537",
+      "fiscal_year": 2011,
+      "project_end_date": "2012-03-31",
+      "project_num": "1S10RR031537-01",
+      "project_start_date": "2011-04-01",
+      "project_title": "LTQ-Orbitrap Velos instrument"
+    },
+    "8650267": {
+      "budget_end": "2016-03-31",
+      "budget_start": "2014-04-01",
+      "core_project_num": "P01CA078378",
+      "fiscal_year": 2014,
+      "project_end_date": "2016-03-31",
+      "project_num": "5P01CA078378-15",
+      "project_start_date": "1998-08-01",
+      "project_title": "Host-tumor cell interaction in myeloma: therapeutic applications"
+    },
+    "8727494": {
+      "budget_end": "2015-08-31",
+      "budget_start": "2014-09-01",
+      "core_project_num": "K99CA172292",
+      "fiscal_year": 2014,
+      "project_end_date": "2015-08-31",
+      "project_num": "5K99CA172292-02",
+      "project_start_date": "2013-09-01",
+      "project_title": "Elucidating the role of microRNAs in the initiation of multiple myeloma"
+    },
+    "8805878": {
+      "budget_end": "2014-06-30",
+      "budget_start": "2013-09-12",
+      "core_project_num": "U01CA138962",
+      "fiscal_year": 2014,
+      "project_end_date": "2014-12-31",
+      "project_num": "3U01CA138962-05S2",
+      "project_start_date": "2009-09-29",
+      "project_title": "VITamin D and omegA-3 triaL (VITAL)"
+    },
+    "8931051": {
+      "budget_end": "2016-08-18",
+      "budget_start": "2015-07-01",
+      "core_project_num": "UH2HL123886",
+      "fiscal_year": 2015,
+      "project_end_date": "2016-08-18",
+      "project_num": "5UH2HL123886-02",
+      "project_start_date": "2014-09-22",
+      "project_title": "Mir-29 mimicry as a therapy for pulmonary fibrosis"
+    },
+    "9114026": {
+      "budget_end": "2017-07-31",
+      "budget_start": "2016-08-01",
+      "core_project_num": "R25CA094186",
+      "fiscal_year": 2016,
+      "project_end_date": "2017-07-31",
+      "project_num": "4R25CA094186-15",
+      "project_start_date": "2002-09-09",
+      "project_title": "Computational Genomic Epidemiology of Cancer (CoGEC) Training Program"
+    },
+    "9327886": {
+      "budget_end": "2019-08-31",
+      "budget_start": "2017-09-01",
+      "core_project_num": "R00CA172292",
+      "fiscal_year": 2017,
+      "project_end_date": "2019-08-31",
+      "project_num": "5R00CA172292-05",
+      "project_start_date": "2015-09-01",
+      "project_title": "Elucidating the role of microRNAs in the initiation of multiple myeloma"
+    },
+    "9487995": {
+      "budget_end": "2021-05-31",
+      "budget_start": "2018-06-01",
+      "core_project_num": "R01CA050947",
+      "fiscal_year": 2018,
+      "project_end_date": "2021-05-31",
+      "project_num": "5R01CA050947-26",
+      "project_start_date": "1990-12-01",
+      "project_title": "Molecular Sequelae of Myeloma-Bone Marrow Interactions: Therapeutic Applications"
+    },
+    "9534175": {
+      "budget_end": "2021-06-30",
+      "budget_start": "2018-09-01",
+      "core_project_num": "UH3HL123886",
+      "fiscal_year": 2018,
+      "project_end_date": "2021-06-30",
+      "project_num": "5UH3HL123886-05",
+      "project_start_date": "2014-09-22",
+      "project_title": "Mir-29 mimicry as a therapy for pulmonary fibrosis"
+    },
+    "9542749": {
+      "budget_end": "2020-08-31",
+      "budget_start": "2018-09-01",
+      "core_project_num": "R01CA178264",
+      "fiscal_year": 2018,
+      "project_end_date": "2020-08-31",
+      "project_num": "5R01CA178264-05",
+      "project_start_date": "2014-09-01",
+      "project_title": "Functional and biologic significance of deacetylase3 inhibition in myeloma"
+    },
+    "9718502": {
+      "budget_end": "2019-08-31",
+      "budget_start": "2018-09-01",
+      "core_project_num": "R01MH091448",
+      "fiscal_year": 2018,
+      "project_end_date": "2019-08-31",
+      "project_num": "3R01MH091448-09S1",
+      "project_start_date": "2010-09-29",
+      "project_title": "Neuropsychiatric symptoms, cognitive aging and DNA methylation age in the VITAL-DEP cohort"
+    },
+    "9969570": {
+      "budget_end": "2022-06-30",
+      "budget_start": "2020-07-01",
+      "core_project_num": "R01CA207237",
+      "fiscal_year": 2020,
+      "project_end_date": "2022-06-30",
+      "project_num": "5R01CA207237-05",
+      "project_start_date": "2016-07-15",
+      "project_title": "Therapeutically Targeting Plasmacytoid Dendritic Cells in Multiple Myeloma"
+    },
+    "9976649": {
+      "budget_end": "2021-05-31",
+      "budget_start": "2019-06-01",
+      "core_project_num": "R01CA138962",
+      "fiscal_year": 2019,
+      "project_end_date": "2021-05-31",
+      "project_num": "3R01CA138962-11S1",
+      "project_start_date": "2009-09-29",
+      "project_title": "The VITamin D and OmegA-3 TriaL (VITAL)"
+    }
+  },
+  "source": "https://api.reporter.nih.gov/v2/publications/search"
+}

@@ -1,0 +1,344 @@
+{
+  "source": "https://api.reporter.nih.gov/v2/projects/search",
+  "checked": "2026-12-31",
+  "criteria": {
+    "project_num_split": {
+      "activity_code": "P01",
+      "ic_code": "AG",
+      "serial_num": "051449"
+    },
+    "fiscal_years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "meta": {
+    "total": 40,
+    "offset": 0
+  },
+  "results": [
+    {
+      "appl_id": 10333657,
+      "subproject_id": null,
+      "fiscal_year": 2022,
+      "project_num": "2P01AG051449-06",
+      "award_amount": 3310151,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10333658,
+      "subproject_id": "8110",
+      "fiscal_year": 2022,
+      "project_num": "2P01AG051449-06",
+      "award_amount": 41412,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10333659,
+      "subproject_id": "8111",
+      "fiscal_year": 2022,
+      "project_num": "2P01AG051449-06",
+      "award_amount": 506770,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10333660,
+      "subproject_id": "8112",
+      "fiscal_year": 2022,
+      "project_num": "2P01AG051449-06",
+      "award_amount": 408994,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10333661,
+      "subproject_id": "8113",
+      "fiscal_year": 2022,
+      "project_num": "2P01AG051449-06",
+      "award_amount": 579747,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10333662,
+      "subproject_id": "8114",
+      "fiscal_year": 2022,
+      "project_num": "2P01AG051449-06",
+      "award_amount": 579746,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10333663,
+      "subproject_id": "8115",
+      "fiscal_year": 2022,
+      "project_num": "2P01AG051449-06",
+      "award_amount": 572590,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10333664,
+      "subproject_id": "8116",
+      "fiscal_year": 2022,
+      "project_num": "2P01AG051449-06",
+      "award_amount": 620892,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10581509,
+      "subproject_id": null,
+      "fiscal_year": 2023,
+      "project_num": "5P01AG051449-07",
+      "award_amount": 3239892,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10581510,
+      "subproject_id": "8110",
+      "fiscal_year": 2023,
+      "project_num": "5P01AG051449-07",
+      "award_amount": 41603,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10581511,
+      "subproject_id": "8111",
+      "fiscal_year": 2023,
+      "project_num": "5P01AG051449-07",
+      "award_amount": 497354,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10581515,
+      "subproject_id": "8112",
+      "fiscal_year": 2023,
+      "project_num": "5P01AG051449-07",
+      "award_amount": 397978,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10581521,
+      "subproject_id": "8113",
+      "fiscal_year": 2023,
+      "project_num": "5P01AG051449-07",
+      "award_amount": 570503,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10581529,
+      "subproject_id": "8114",
+      "fiscal_year": 2023,
+      "project_num": "5P01AG051449-07",
+      "award_amount": 570502,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10581540,
+      "subproject_id": "8115",
+      "fiscal_year": 2023,
+      "project_num": "5P01AG051449-07",
+      "award_amount": 555275,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10581545,
+      "subproject_id": "8116",
+      "fiscal_year": 2023,
+      "project_num": "5P01AG051449-07",
+      "award_amount": 606677,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10759419,
+      "subproject_id": null,
+      "fiscal_year": 2024,
+      "project_num": "5P01AG051449-08",
+      "award_amount": 3226541,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10759430,
+      "subproject_id": "8110",
+      "fiscal_year": 2024,
+      "project_num": "5P01AG051449-08",
+      "award_amount": 41611,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10759433,
+      "subproject_id": "8111",
+      "fiscal_year": 2024,
+      "project_num": "5P01AG051449-08",
+      "award_amount": 497469,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10759434,
+      "subproject_id": "8112",
+      "fiscal_year": 2024,
+      "project_num": "5P01AG051449-08",
+      "award_amount": 393012,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10759436,
+      "subproject_id": "8113",
+      "fiscal_year": 2024,
+      "project_num": "5P01AG051449-08",
+      "award_amount": 570590,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10759439,
+      "subproject_id": "8114",
+      "fiscal_year": 2024,
+      "project_num": "5P01AG051449-08",
+      "award_amount": 570588,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10759443,
+      "subproject_id": "8115",
+      "fiscal_year": 2024,
+      "project_num": "5P01AG051449-08",
+      "award_amount": 546375,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 10759446,
+      "subproject_id": "8116",
+      "fiscal_year": 2024,
+      "project_num": "5P01AG051449-08",
+      "award_amount": 606896,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 11001569,
+      "subproject_id": null,
+      "fiscal_year": 2025,
+      "project_num": "5P01AG051449-09",
+      "award_amount": 3148529,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 11001571,
+      "subproject_id": "8110",
+      "fiscal_year": 2025,
+      "project_num": "5P01AG051449-09",
+      "award_amount": 41245,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 11001573,
+      "subproject_id": "8111",
+      "fiscal_year": 2025,
+      "project_num": "5P01AG051449-09",
+      "award_amount": 483024,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 11001578,
+      "subproject_id": "8112",
+      "fiscal_year": 2025,
+      "project_num": "5P01AG051449-09",
+      "award_amount": 388906,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 11001582,
+      "subproject_id": "8113",
+      "fiscal_year": 2025,
+      "project_num": "5P01AG051449-09",
+      "award_amount": 565581,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 11001591,
+      "subproject_id": "8114",
+      "fiscal_year": 2025,
+      "project_num": "5P01AG051449-09",
+      "award_amount": 565581,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 11001597,
+      "subproject_id": "8115",
+      "fiscal_year": 2025,
+      "project_num": "5P01AG051449-09",
+      "award_amount": 538611,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 11001601,
+      "subproject_id": "8116",
+      "fiscal_year": 2025,
+      "project_num": "5P01AG051449-09",
+      "award_amount": 565581,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 11242048,
+      "subproject_id": null,
+      "fiscal_year": 2026,
+      "project_num": "5P01AG051449-10",
+      "award_amount": 3197786,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 11242049,
+      "subproject_id": "8110",
+      "fiscal_year": 2026,
+      "project_num": "5P01AG051449-10",
+      "award_amount": 456829,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 11242050,
+      "subproject_id": "8111",
+      "fiscal_year": 2026,
+      "project_num": "5P01AG051449-10",
+      "award_amount": 456829,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 11242053,
+      "subproject_id": "8112",
+      "fiscal_year": 2026,
+      "project_num": "5P01AG051449-10",
+      "award_amount": 456829,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 11242054,
+      "subproject_id": "8113",
+      "fiscal_year": 2026,
+      "project_num": "5P01AG051449-10",
+      "award_amount": 456827,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 11242056,
+      "subproject_id": "8114",
+      "fiscal_year": 2026,
+      "project_num": "5P01AG051449-10",
+      "award_amount": 456824,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 11242060,
+      "subproject_id": "8115",
+      "fiscal_year": 2026,
+      "project_num": "5P01AG051449-10",
+      "award_amount": 456824,
+      "core_project_num": "P01AG051449"
+    },
+    {
+      "appl_id": 11242062,
+      "subproject_id": "8116",
+      "fiscal_year": 2026,
+      "project_num": "5P01AG051449-10",
+      "award_amount": 456824,
+      "core_project_num": "P01AG051449"
+    }
+  ]
+}

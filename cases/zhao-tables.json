@@ -1,0 +1,246 @@
+{
+ "sha256": {
+  "pdf": "e95beba5e4ce53a1dfca33a69364f7464d4e9e5ed424cbfa7700422ef3484e93",
+  "xml": "61956ad314349a56d3af9f00c9f6ebaf83120f61bd8de4e23e749b9e9c8eaba2"
+ },
+ "comparisons": [
+  {
+   "name": "Age (years)",
+   "reported": "0.109",
+   "labels": [
+    "≥47",
+    "<47"
+   ],
+   "counts": [
+    [
+     45,
+     40
+    ],
+    [
+     40,
+     38
+    ]
+   ]
+  },
+  {
+   "name": "Clinical stage",
+   "reported": "0.000",
+   "labels": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "counts": [
+    [
+     15,
+     12
+    ],
+    [
+     38,
+     36
+    ],
+    [
+     30,
+     26
+    ],
+    [
+     2,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "T classification",
+   "reported": "0.000",
+   "labels": [
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+   ],
+   "counts": [
+    [
+     25,
+     22
+    ],
+    [
+     43,
+     35
+    ],
+    [
+     12,
+     16
+    ],
+    [
+     5,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "N classification",
+   "reported": "0.000",
+   "labels": [
+    "N0",
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "counts": [
+    [
+     38,
+     31
+    ],
+    [
+     22,
+     24
+    ],
+    [
+     18,
+     11
+    ],
+    [
+     7,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "M classification",
+   "reported": "0.000",
+   "labels": [
+    "No",
+    "Yes"
+   ],
+   "counts": [
+    [
+     83,
+     74
+    ],
+    [
+     2,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "ER",
+   "reported": "0.003",
+   "labels": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "counts": [
+    [
+     49,
+     36
+    ],
+    [
+     13,
+     17
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     15,
+     18
+    ]
+   ]
+  },
+  {
+   "name": "PR",
+   "reported": "0.524",
+   "labels": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "counts": [
+    [
+     47,
+     34
+    ],
+    [
+     12,
+     17
+    ],
+    [
+     21,
+     5
+    ],
+    [
+     5,
+     22
+    ]
+   ]
+  },
+  {
+   "name": "HER2",
+   "reported": "0.001",
+   "labels": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "counts": [
+    [
+     37,
+     48
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     30,
+     14
+    ]
+   ]
+  }
+ ],
+ "regressions": [
+  {
+   "name": "Clinical stage",
+   "beta": "1.739",
+   "se": "0.349",
+   "reported": "0.005",
+   "ratio": "3.233",
+   "ci": "1.416–7.385"
+  },
+  {
+   "name": "T classification",
+   "beta": "1.768",
+   "se": "0.332",
+   "reported": "0.004",
+   "ratio": "3.129",
+   "ci": "1.446–6.767"
+  },
+  {
+   "name": "M classification",
+   "beta": "1.963",
+   "se": "0.483",
+   "reported": "0.001",
+   "ratio": "6.511",
+   "ci": "2.228–19.022"
+  },
+  {
+   "name": "Expression of MMSET",
+   "beta": "1.478",
+   "se": "0.383",
+   "reported": "0.000",
+   "ratio": "4.852",
+   "ci": "2.248–10.474"
+  }
+ ]
+}

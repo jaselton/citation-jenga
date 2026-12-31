@@ -1,0 +1,40 @@
+{
+  "sha256": "86cfee4e51d28c0824d43a987f74b39d89770a3c891d03881c68c20cae9741c2",
+  "hits": [
+    {
+      "search": "62 63",
+      "printed": "62 63",
+      "named": [
+        "e01849f0-613c-4cb0-be9f-2a3bae00fcf4.indd:R62:2111"
+      ],
+      "page": 9,
+      "rect": [
+        196.97,
+        559.07,
+        212.51,
+        566.88
+      ],
+      "destinations": [
+        14
+      ]
+    },
+    {
+      "search": "62 63",
+      "printed": "62 63",
+      "named": [
+        "e01849f0-613c-4cb0-be9f-2a3bae00fcf4.indd:R62:2111"
+      ],
+      "page": 12,
+      "rect": [
+        352.59,
+        312.55,
+        369.45,
+        320.36
+      ],
+      "destinations": [
+        14
+      ]
+    }
+  ],
+  "caution": "Check every rectangle against the PDF. Substrings, split lines and alternate encodings may give extra or missing hits. Destinations are overlapping local page links. A shared page is insufficient to verify the linked panel."
+}

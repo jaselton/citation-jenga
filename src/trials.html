@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://clinicaltrials.gov; base-uri 'none'; form-action 'none'">
+<title>Trials &amp; funding · Citation Jenga</title>
+<style>/*SHARED*/
+input{width:100%;min-width:0}
+h1{font-size:clamp(36px,6vw,68px);line-height:1.04}
+#records{margin:18px 0}
+#records>article{margin:0}
+#records>article:only-child{grid-column:1/-1}
+dt{color:var(--muted);font-size:.92em}dd{margin:0 0 12px}
+#awards details,#records details{padding-top:10px;border-top:1px solid var(--line)}
+#rawInputs input{display:block;width:100%;margin:6px 0 12px}#rawReport{margin:16px 0}#records{overflow-wrap:anywhere}</style>
+<main><nav><a href="./index.html">← Citation Jenga</a><a href="./lab.html#scaling">Source data</a><a href="#funding">Check funding ↓</a><a href="./tools.html">All tools →</a></nav>
+<h1>Is it the same trial?</h1>
+<p>Two trials can share a paper and still ask different questions. Check the registration number, design and participants before connecting their results.</p>
+<section>
+<div class="grid"><label>ClinicalTrials.gov ID<input id="one" maxlength="11" placeholder="NCT04500847"></label>
+<label>Compare with another ID (optional)<input id="two" maxlength="11" placeholder="NCT04552795"></label></div>
+<div class="flex"><button id="fetch" class="go">Look up online</button><button id="demo">Offline example</button><button id="cancer">GRIFFIN and PERSEUS</button></div>
+<p>Only the online button sends these IDs to ClinicalTrials.gov. The example uses saved records.</p>
+<output id="status" role="status"></output>
+</section>
+<section id="enrollment" hidden>
+<small>Two survival studies · ClinicalTrials.gov</small>
+<h2>Why are there five different headcounts?</h2>
+<p>GRIFFIN reports 224 in the enrollment field. Its recruitment notes explain that one person was randomized twice. The flow has 223 starts across three groups.</p>
+<div class="grid" id="stages"></div>
+<p>GRIFFIN counts one person in different arms depending on the analysis. The randomized groups list 100 and 101 treated. Safety groups count 99 and 102 according to treatment received. Each comparison totals 201.</p>
+<p>The <a href="https://pubmed.ncbi.nlm.nih.gov/33606004/">16-person run-in</a> has its own report. Adding those 16 to the survival comparison would mix phases. <a href="survival.html?remove=griffin">Pull GRIFFIN from the survival analysis →</a></p>
+<details id="decision"><summary>Why did p = 0.068 meet the study’s rule?</summary>
+<p><a href="https://cdn.clinicaltrials.gov/large-docs/42/NCT02874742/Prot_000.pdf#page=99">Protocol amendment 3 · January 10, 2019</a> uses a one-sided 10% level for sample sizing and describes the comparison method. The registry lists primary completion on January 25. The <a href="https://cdn.clinicaltrials.gov/large-docs/42/NCT02874742/SAP_001.pdf#page=22">analysis plan · February 27, 2019</a> specifies the primary test at one-sided 10% and secondary and exploratory tests at two-sided 5%. Both documents were uploaded in January 2020. These dates alone cannot establish when analysts saw the results.</p>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7441167/">The article</a> reports 42 of 99 responses versus 31 of 97 by the end of consolidation. The reported one-sided p = 0.068 clears 0.10. The two-sided 95% odds ratio interval of 0.87–2.82 includes 1. These use different decision rules.</p>
+<p>The primary test accounts for disease stage and kidney function. The group totals below cannot reproduce that stratified test. The exercise checks raw percentages only.</p>
+</details>
+<p><a href="#response">Test the 11 people outside the response analysis ↓</a></p><h2>Does “completed” mean follow-up ended?</h2>
+<p>In PERSEUS, both arms count people still on study as completed in this snapshot. The registry shows 44 and 34 deaths among reasons for not completing. These counts agree with the <a href="https://doi.org/10.1056/NEJMoa2312054">trial report</a>. Overall survival is marked as unposted in the registry’s outcome table. Death counts alone cannot recover a time-to-event hazard ratio.</p>
+<p>Expand each participant flow below to see the counts and explanations. The saved examples summarize registry notes. Online lookups display the current notes.</p>
+</section>
+<div id="example" hidden><h2>Two studies behind one headline</h2>
+<p><a href="https://www.brown.edu/news/2019-12-10/alzgrant" target="_blank" rel="noreferrer">Brown’s $750,000 announcement ↗</a> describes a placebo-controlled emtricitabine trial. The <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11917871/" target="_blank" rel="noreferrer">12-person report ↗</a> identifies a different trial at UT Health San Antonio. The study ID in its methods matches the second record.</p></div>
+<div id="content" hidden>
+<div class="grid" id="records"></div>
+<section>
+<h2>Do the linked papers report the results?</h2>
+<p>Registry links describe a relationship. A paper can mention a trial in passing. Look for the study ID in the methods, a matching cohort and outcome data. A results flag describes the registry itself. It does not establish whether a journal article exists.</p>
+<div id="refs"></div>
+<p id="report" hidden>The Texas report <a href="https://pubmed.ncbi.nlm.nih.gov/40104524/" rel="noreferrer" target="_blank">PMID 40104524 ↗</a> describes its 12 participants and outcomes. It was absent from that trial’s publication list in this snapshot. Searching by trial ID recovered it. <a href="./lab.html#family">Explore the 53 printed tests in Table 4 ↗</a></p>
+<details id="mentions"><summary>Follow 63 trial-ID matches through 42 records</summary>
+<p>Europe PMC returned 31 records for the Texas trial and 32 for Butler, with 21 shared. The Texas preprint, journal article and conference abstract describe one trial. An ID in the discussion or a table can refer to other work.</p>
+<p>Locations come from article XML or an indexed abstract. The search checks separate tables and registry footnotes. Seven records have review notes. Other markers still require interpretation.</p>
+<div class="grid"><label>Filter<select id="mentionMode"><option value="notes">Review notes</option><option value="both">Both IDs</option><option value="NCT04552795">Texas</option><option value="NCT04500847">Butler</option><option value="detached">Separately stored tables</option><option value="all">All records</option></select></label><label>Search records<input type="search" id="mentionQuery" placeholder="Title, identifier or note"></label></div>
+<p id="mentionTotal" role="status"></p><div id="mentionResults"></div>
+<button id="mentionSave">Save matching records ↓</button></details>
+<button id="export">Save trial evidence ↓</button></section>
+</div>
+<section id="response">
+<small>Binary outcome · Sensitivity</small>
+<h2>Could the excluded participants reverse the gap?</h2>
+<p>Enter two groups from the same outcome and time point. Each group needs the number with a response, the number evaluated and the total originally assigned. Start with the <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7441167/">GRIFFIN primary analysis</a>.</p>
+<div id="rawInputs" class="grid"></div>
+<div class="flex"><button id="rawRun" class="go">Check the range</button><button id="rawDemo">Restore GRIFFIN</button><button id="rawSave" hidden>Save arithmetic ↓</button></div>
+<div id="rawReport" role="status"></div>
+<p>This stress test assigns the most extreme possible responses to everyone outside the evaluated set. It assumes each evaluable person belongs to the assigned group and that a binary outcome is meaningful for every person. It can overstate the range when exclusions include ineligible people. These limits describe missing outcomes only. They do not quantify sampling uncertainty or give treatment advice.</p>
+</section>
+<section id="funding"><small>NIH RePORTER / Award check</small>
+<h2>Count the grant once.</h2>
+<p>Parent awards and their components can describe the same money. Compare them by full project number and fiscal year. Only parent amounts count toward the displayed total.</p>
+<div class="flex"><label>Local RePORTER JSON<input type="file" id="awardFile" accept=".json,application/json"></label><button id="original">Load Brown example</button></div>
+<details><summary>How to prepare a file</summary><p>Use a complete RePORTER v2 projects response, including application, subproject, project, core number, fiscal year and award amount. The repository includes a public-data helper. For example, run <code>python3 scripts/award_rows.py P01AG051449 2022 2026 &gt; awards.json</code>. Local files stay on this device.</p></details>
+<div id="awards" role="status"></div>
+<p id="grantNote">The <a href="https://www.brown.edu/news/2022-03-10/retrotransposon" rel="noreferrer" target="_blank">2022 renewal announcement ↗</a> cites two papers and names P01AG051449. The program began in 2016. Neither the award amount nor the renewal decision can be attributed to a specific figure. This NIH program is separate from the Alzheimer’s Association trial grant.</p>
+<button id="saveGrant">Save award check ↓</button>
+</section></main><script>/*TRIALS*/</script></html>

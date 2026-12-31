@@ -1,0 +1,182 @@
+{
+  "before": {
+    "blue": -0.20208,
+    "green": -0.02352,
+    "red": -0.00795,
+    "gray": 0.0001
+  },
+  "translation": [
+    -0.5,
+    2.0
+  ],
+  "files": {
+    "5": {
+      "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fnature25744/MediaObjects/41586_2018_Article_BFnature25744_Fig5_ESM.jpg",
+      "sha256": "65ae1ebec7cd178bc8eb05b5042160c5928b9589de0cba50dab358d9fb92a9b6"
+    },
+    "10": {
+      "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fnature25744/MediaObjects/41586_2018_Article_BFnature25744_Fig10_ESM.jpg",
+      "sha256": "6e4664d1f038953143b8a8a0f313b94f64f010df09484af54f66203e9b53c9f1"
+    },
+    "m05": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6101000.1/nihms-934734-f0005.jpg",
+      "sha256": "e9a39b6b6d50b33cd6c6210a29209ff38281876f0d08e012dbb7c88c458ed9eb"
+    },
+    "m10": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6101000.1/nihms-934734-f0010.jpg",
+      "sha256": "fb8cbcb08a32f96c564108b9130fbce07e46366a625067de951716b135c822b7"
+    }
+  },
+  "inliers": 655,
+  "pairs": 668,
+  "results": [
+    {
+      "label": "He et al. \u00b7 ED 1h and 6e \u00b7 journal",
+      "inputs": [
+        "5",
+        [
+          1105,
+          355,
+          358,
+          195
+        ],
+        [
+          373,
+          867,
+          283,
+          388
+        ],
+        [
+          65,
+          867,
+          283,
+          388
+        ],
+        1575,
+        2100,
+        "10"
+      ],
+      "matrix": [
+        [
+          0.03754893612973212,
+          -1.180061190992898,
+          249.54261527266328
+        ],
+        [
+          -1.0849075779855424,
+          -0.042043001072423994,
+          424.9836452187687
+        ]
+      ],
+      "angle": "reflected affine",
+      "channels": [
+        {
+          "blue": 0.03176,
+          "green": 0.04136,
+          "red": 0.0479,
+          "gray": 0.03724
+        },
+        {
+          "blue": 0.92866,
+          "green": 0.86151,
+          "red": 0.34177,
+          "gray": 0.7891
+        },
+        {
+          "blue": 0.0258,
+          "green": -0.00489,
+          "red": -0.02495,
+          "gray": -0.00343
+        },
+        {
+          "blue": 0.03649,
+          "green": 0.01747,
+          "red": -0.03372,
+          "gray": 0.00813
+        }
+      ],
+      "columns": [
+        65,
+        373,
+        683,
+        993
+      ],
+      "pixel_r": 0.7891,
+      "control_r": 0.03724
+    },
+    {
+      "label": "He et al. \u00b7 ED 1h and 6e \u00b7 manuscript",
+      "inputs": [
+        "m05",
+        [
+          421,
+          135,
+          136,
+          74
+        ],
+        [
+          106,
+          246,
+          81,
+          110
+        ],
+        [
+          19,
+          246,
+          81,
+          110
+        ],
+        600,
+        600,
+        "m10"
+      ],
+      "matrix": [
+        [
+          0.02816170209729909,
+          -0.8855839150642751,
+          70.8861140225793
+        ],
+        [
+          -0.8080736418923528,
+          -0.031333999755698796,
+          121.94292640236014
+        ]
+      ],
+      "angle": "reflected affine",
+      "channels": [
+        {
+          "blue": -0.02461,
+          "green": 0.00256,
+          "red": -0.01811,
+          "gray": -0.02164
+        },
+        {
+          "blue": 0.89052,
+          "green": 0.85781,
+          "red": 0.16612,
+          "gray": 0.80019
+        },
+        {
+          "blue": 0.01232,
+          "green": -0.0042,
+          "red": -0.02483,
+          "gray": -0.00256
+        },
+        {
+          "blue": 0.02241,
+          "green": 0.01323,
+          "red": -0.04058,
+          "gray": -0.00209
+        }
+      ],
+      "columns": [
+        19,
+        106,
+        195,
+        284
+      ],
+      "pixel_r": 0.80019,
+      "control_r": -0.02164
+    }
+  ]
+}

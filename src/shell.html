@@ -1,0 +1,148 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Citation Jenga 2.0 · Pull a paper</title>
+<meta name="referrer" content="no-referrer"><meta name="description" content="A cancer paper was retracted. Pull it from the tower to see which claims lost a source, or explore a DOI or PubMed ID.">
+<meta property="og:title" content="Citation Jenga 2.0 · Pull a paper"><meta property="og:description" content="What changes when a study comes out? Explore the evidence in 3D.">
+<meta property="og:image" content="https://jaselton.github.io/citation-jenga/tower2.jpg"><meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:26px 4vw 50px;max-width:1560px;background:radial-gradient(ellipse at top right,#28353c,transparent 50%),#090f13;color:#fff5ee;font:15px/1.46 -apple-system,BlinkMacSystemFont,Arial,sans-serif;--gold:#ffff18;--line:#35454c;--blue:#80c9ff;--mint:#8fecc3;color-scheme:dark}
+header,.row,form,.bar,.flex{display:flex;align-items:center;gap:12px}header,.row,.bar{justify-content:space-between}header{border-bottom:1px solid var(--line);padding-bottom:18px}b.logo{font-size:24px;letter-spacing:-1.4px}em{color:var(--gold);font-style:normal}small,.mono{font:12px/1.5 ui-monospace,Menlo,monospace;letter-spacing:.05em;text-transform:uppercase;color:#acc1c9}
+button,input,textarea,select{font:inherit;color:inherit;border-radius:10px;padding:11px 15px;background:#19252b;border:1px solid #41515a;min-width:0}button,select{cursor:pointer;font-weight:550}button:hover,button:focus-visible{border-color:#fff}button:disabled{opacity:.55}button.gold{background:var(--gold);border-color:transparent;color:#111;white-space:nowrap}form{margin-top:22px}input{flex:1;background:#0b1418}form input{padding:15px 17px;font-size:17px}form button{padding:16px 24px}a{color:var(--blue)}p{margin:8px 0;color:#c4d4da}#quick{flex-wrap:wrap;margin:9px 0 26px;gap:6px}#quick button,.link{background:none;border:0;padding:4px 7px;color:#e2dbd0;text-decoration:underline;text-underline-offset:4px;font-size:14px}
+h1,h2,h3{margin:0;line-height:1.12;letter-spacing:-.035em}h1{font-size:clamp(24px,2.5vw,36px);max-width:1100px;margin:8px 0 19px}h2{font-size:23px}h3{font-size:18px;margin-bottom:8px}
+.grid{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(310px,1fr);gap:18px}.panel,dialog{min-width:0;background:#101c21ea;border:1px solid var(--line);border-radius:18px;overflow:hidden}.pad{padding:20px}.bar{padding:13px 17px;flex-wrap:wrap}.dot{background:radial-gradient(#48636f 1px,transparent 1.1px) 0 0/7px 7px;width:67px;height:23px}canvas{display:block;width:100%;aspect-ratio:1.76;touch-action:none;background:#162730}#rail{padding:0;width:100%;accent-color:var(--gold)}#stage{display:flex;flex-direction:column}#stage canvas{flex:auto;min-height:325px;max-height:610px}#caption{min-height:55px;margin:0;padding:0 18px 14px;font-size:14px}.bar button{padding:9px 14px}.metric{font-size:44px;letter-spacing:-2px;font-weight:550;line-height:1.15;font-variant-numeric:tabular-nums}.mint{color:var(--mint)}.blue{color:var(--blue)}hr{border:0;border-top:1px solid var(--line);margin:16px 0}.chart{position:relative;height:13px;margin:14px 0;background:linear-gradient(to right,transparent 49.7%,#9aa 49.7% 50.3%,transparent 50.3%)}.chart i{position:absolute;height:3px;top:5px;background:currentColor}.chart b{position:absolute;background:currentColor;transform:translateX(-50%) rotate(45deg);width:11px;height:11px}.sub{font-size:13px;color:#b1c6ce}#papers{max-height:440px;overflow:auto}#papers button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);font-weight:400;border-radius:0;padding:13px 9px}#papers button.active,#papers button:hover{background:#243b46}#papers span{display:block;padding-top:4px}#review{margin-top:18px;grid-template-columns:1fr 1.1fr}#detail{overflow-wrap:anywhere}.flex{flex-wrap:wrap}.tight{gap:6px}#filter{width:100%;margin:16px 0 4px}#message:not(:empty){padding:12px 0;color:#ffe598}#status{color:var(--mint)}dialog{width:min(620px,96%);color:inherit;padding:23px;overflow:auto}dialog::backdrop{background:#03080acc}textarea{width:100%;margin:8px 0}#stage .bar:first-child{background:linear-gradient(125deg,#233741,#111c20)}.callout{padding:13px;border-left:2px solid var(--gold);background:#1d2c31;margin:14px 0}#rows{font:13px/1.6 monospace}#rows button{padding:5px 9px;font-size:12px}#rows .row{margin:6px 0}summary{cursor:pointer}footer{margin-top:22px}button.active{border-color:var(--gold)}#model{margin-top:14px}#model button{font-size:13px}#model input{width:100%}#source{overflow-wrap:anywhere}
+@media(max-width:800px){body{padding:16px 12px}.grid,#review{grid-template-columns:1fr;gap:12px}header small,.dot{display:none}header a{font-size:13px}form{gap:6px}form input,form button{font-size:14px;padding:13px 9px}#quick{margin-bottom:18px}#stage canvas{min-height:0;aspect-ratio:1.35}.pad{padding:16px}#papers{max-height:260px}.bar{padding:11px;gap:7px}.bar button{font-size:14px}.metric{font-size:38px}}
+body{--line:#39393b;--blue:#aed5f2;--mint:#b6dbc6;--paper:#fff5ee;--soft:#bbb9b6;--serif:Georgia,'Times New Roman',serif;background:#121214;max-width:1480px;padding:0 4vw 46px;font:15px/1.48 'Helvetica Neue',Arial,sans-serif}
+.skip{position:absolute;top:-60px}.skip:focus{top:0;background:#161618;padding:12px;z-index:3}
+a,.link,#quick button{color:var(--paper);text-underline-offset:4px;text-decoration-color:#85817b}
+p,small,.sub{color:var(--soft)}small{font-size:11px;letter-spacing:.08em}
+p{max-width:64ch;text-wrap:pretty}
+button,input,textarea,dialog,select{background:#222225;border:1px solid #49484b;border-radius:5px;font-weight:500}
+input,textarea{background:#171719;font-weight:400;font-size:16px}
+button,a{transition:color .2s,background-color .2s,border-color .2s,transform .2s}
+button:active{transform:translateY(1px)}button:hover:not(:disabled){background-color:#363538;color:var(--paper)}
+button.gold:hover:not(:disabled){background:#ffff8f;color:#141416}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+header{min-height:78px;padding:12px 0;gap:20px}
+header .logo{display:flex;align-items:center;gap:9px;letter-spacing:-1.2px;font-size:23px;white-space:nowrap}
+.logo small{color:#c7c3bb;align-self:flex-start;margin-top:5px}
+#share{display:flex;align-items:center;gap:8px;padding:10px 14px;background:transparent;font-size:14px}
+#share:hover{color:var(--gold)}#how{font-size:14px;text-decoration:none;padding:10px 12px}
+#search{margin:0;flex:1;max-width:448px;gap:0;border:1px solid #474748;border-radius:5px;background:#1b1b1e;overflow:hidden}
+#query,#load{border:0;border-radius:0;background:none;padding:11px 14px}
+#query{font-size:16px;width:100%}#query:focus{outline-offset:-2px}#load{font-size:14px;color:var(--paper);border-left:1px solid #454548}
+#load:hover{background:#39393b}#quick{gap:26px;margin:0 0 23px}
+#quick button{border-radius:0;background:none;padding:13px 0 10px;text-decoration:none;color:#aaa9a5;font-size:14px;border-bottom:2px solid transparent}
+#quick button[aria-pressed=true],#matches.active{color:var(--gold);border-color:var(--gold)}
+#quick button:hover{color:white;background:none}
+#source{margin-bottom:22px}
+h1{font:normal clamp(37px,4.15vw,65px)/1.03 var(--serif);letter-spacing:-.047em;text-wrap:balance;margin:0 0 12px;max-width:none}
+h1 i{font-weight:400;color:#e7c7a0}
+body[data-mode=live] h1{font-size:clamp(24px,2.9vw,42px)}
+#source summary{color:var(--soft);font-size:14px}#source details[open]{padding-bottom:10px}
+#loaded .grid{gap:clamp(24px,3.4vw,58px)}
+.panel{background:none;border:0;border-radius:0;overflow-wrap:anywhere;align-self:start}
+.pad{padding:0}.grid{grid-template-columns:minmax(0,2fr) minmax(290px,1fr)}
+#stage{display:grid;grid-template-columns:1fr;min-width:0}
+#stage canvas{grid-row:1;min-height:0;max-height:54svh;aspect-ratio:1.78;touch-action:pan-y pinch-zoom;border-radius:4px 4px 0 0;background:#1e1e20}
+#stage .bar{padding:0;flex-wrap:nowrap;gap:12px}
+#stage .bar:first-child{background:none}
+#stage .controls{grid-row:2;display:grid;grid-template-columns:auto 1fr auto;align-items:center;padding-top:12px}
+#stage .controls .tight{justify-self:end}
+.bar button{min-height:42px;border:0;border-radius:4px}
+#sound,#reset,#pause{font-size:14px;padding:8px 6px;color:#d4d0cc;background:none}#pause{width:36px}
+#sound:hover,#reset:hover,#pause:hover{color:white}
+#pull{font-weight:650;padding:11px 23px;font-size:16px;overflow:hidden;text-overflow:ellipsis;max-width:44vw}
+#pull:before{content:'←';margin-right:12px;font-size:18px;line-height:1}
+#rail{min-height:36px;border:0;accent-color:#ece4dc;background:none}
+#stage .time{grid-row:3}#timer{font-variant-numeric:tabular-nums}
+#story{grid-row:4;background:none;padding:15px 0 4px;border-top:1px solid var(--line);font-size:17px;text-wrap:pretty}
+#story b{display:block;font-size:clamp(23px,2vw,30px);line-height:1.15;font-weight:550;letter-spacing:-.04em;margin-bottom:6px}
+#story.changed b{color:var(--gold)}
+#story span{color:#d3d0cd}#story:empty{display:none}
+#caption{min-height:0;padding:6px 0;font-size:14px}
+.legend{display:flex;gap:6px 16px;flex-wrap:wrap;margin-top:10px}
+#status{color:var(--paper)}#numbers>.row:first-child{justify-content:start;gap:15%;margin:12px 0 22px;color:#d6d2cd}
+.metric{font-size:clamp(46px,4.3vw,68px);font-weight:400;letter-spacing:-.065em;color:var(--paper)}
+.metric.blue{color:var(--blue)}.metric.mint{color:var(--mint)}
+h3{font-weight:550;font-size:19px;letter-spacing:-.025em}h2{font:normal 32px var(--serif)}
+hr{margin:19px 0}
+#example{border-top:1px solid var(--line);padding-top:18px;margin-top:20px}
+#example h3{margin:10px 0}#example .link{padding:5px 0;margin:2px 0;color:var(--paper)}
+#example a{font-size:14px}#countsPanel hr{display:none}#countsPanel{margin-top:12px}
+#review{border-top:1px solid var(--line);padding-top:26px;margin-top:34px;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+#papers button.active,#papers button:hover,.callout{background:#252526}#papers .active{box-shadow:inset 2px 0 var(--gold)}
+#papers button{padding-left:14px}#detail h3{margin-top:12px;font-size:21px}
+#detail p{color:#d5d1ca;line-height:1.6}#permalink{width:100%;margin:6px 0 16px}#shareTitle{overflow-wrap:anywhere}
+#sharebox{background:#181819}#stage canvas[hidden],#model[hidden]{display:none}
+footer{border-top:1px solid var(--line);padding-top:15px}
+@media(max-width:900px){
+header{gap:10px}.logo small{display:none}#how{padding:8px}
+#numbers>.row:first-child{gap:9%}#quick{margin-bottom:18px}
+}
+@media(max-width:800px){
+body{padding:0 15px 30px}header{display:grid;grid-template-columns:1fr auto;border:0;padding:10px 0 0;gap:8px}
+header .logo{font-size:20px;gap:7px}.logo svg{width:23px}
+#share{border:0;padding:9px 0;font-size:14px}#how{font-size:13px}
+#search{grid-row:2;grid-column:1/-1;max-width:none}#query,#load{padding:9px 12px}
+#quick{gap:18px;margin-bottom:17px}#quick button{font-size:13px;padding:10px 0}
+#source{margin-bottom:14px}#source summary{font-size:13px}
+h1{font-size:clamp(29px,7.8vw,43px);margin-bottom:8px;line-height:1.04;text-wrap:pretty}
+#loaded .grid,#review{grid-template-columns:minmax(0,1fr);gap:26px}
+#stage canvas{max-height:35svh;aspect-ratio:1.58}
+#stage .controls{padding-top:9px}#stage .bar{gap:7px}#pull{padding:10px 13px}
+#stage .time{grid-row:4}#story{grid-row:3;font-size:15px;padding-top:12px;border:0}#story b{font-size:23px}
+#caption{display:none}.legend{margin:2px 0;gap:7px 12px}
+#loaded main>.pad{border-top:1px solid var(--line);padding-top:19px}
+#detail{border-top:1px solid var(--line);padding-top:20px}#numbers>.row:first-child{gap:18%}
+}
+@media(max-width:445px){#quick{justify-content:space-between;gap:5px}#quick button{font-size:12px}#quick button span{display:inline}}
+@media(max-width:365px){#quick button span,#share svg{display:none}header .logo{font-size:18px}#share,#how{font-size:12px}#pull:before{margin-right:5px}#pull{font-size:14px}}
+#example strong{display:block;color:#fff5ee;font-weight:600}#example strong.blue{color:var(--blue)}
+.caseArrows button{border:0;background:none;color:var(--paper);padding:0;width:42px;height:40px;font-size:20px}
+#example .row{margin-top:-12px}#example h3{margin-top:4px}
+#caseLink{margin-left:auto}
+@media(min-width:801px){#stage .time{grid-row:4}#story{grid-row:3;border-top:0}#stage canvas{max-height:min(49svh,510px)}}
+@media(min-width:801px) and (max-height:800px){#quick{margin-bottom:14px}#source{margin-bottom:14px}#stage canvas{max-height:44svh}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+#cases{margin-bottom:14px}#cases select{padding:10px 8px;max-width:100%;color:var(--paper);background:#1c1d1e;border:1px solid var(--line)}
+#cases button{font-size:14px;padding:10px 12px}#cases [aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
+#numbers .auditrow{display:block;text-align:left;border:0;border-top:1px solid var(--line);padding:12px 0;background:none;width:100%;font-size:14px;line-height:1.45}
+.auditrow:hover{text-decoration:underline}
+@media(max-width:540px){#quick button span{display:none}#cases select{width:100%}#cases .flex{gap:8px}#cases button{flex:1}#cases{margin-bottom:10px}}
+#notices,#projects{font-size:14px;line-height:1.55;margin:10px 0;overflow-wrap:anywhere}#notices summary,#projects summary{color:var(--gold);cursor:pointer}#notices div{margin-top:8px}.influence{margin:14px 0;overflow-wrap:anywhere}.influence summary{color:var(--gold);cursor:pointer}.comparison{border-top:1px solid #ffffff30;padding:12px 0;font-variant-numeric:tabular-nums}.comparison .chart{margin:8px 6px}#extension{margin-top:14px;font-size:15px}#extension summary{cursor:pointer;color:var(--gold)}.branchRecords{max-height:390px;overflow:auto;overscroll-behavior:contain}.branchRecords article{padding:14px 4px;border-bottom:1px solid #ffffff30}.branchRecords small{line-height:1.45}.branchRecords p{margin:6px 0}
+#notebook,.reviewNote{margin:15px 0;overflow-wrap:anywhere}
+#notebook summary,.reviewNote summary{cursor:pointer;color:#ffdf37}
+#notebook label,.reviewNote label{display:block;margin:12px 0;font-size:14px}
+#notebook input,.reviewNote textarea,.reviewNote select{display:block;width:100%;max-width:100%;margin-top:6px;padding:8px;border-radius:6px;background:#1d1e21;color:#fff5eb;border:1px solid #ffffff40;font:inherit}
+#notebook button{max-width:100%;white-space:normal}
+
+#chronology{font-size:14px;line-height:1.55;margin:10px 0;overflow-wrap:anywhere}
+#chronology summary{color:var(--gold);cursor:pointer}
+.yearline{display:grid;grid-template-columns:42px 1fr 58px;align-items:center;gap:8px;font-variant-numeric:tabular-nums}
+.yearline div{display:flex}.yearline i{background:#989ca4;height:8px}.yearline i:last-child{background:#ffdf37}
+.datecard{padding:10px 0;border-top:1px solid #ffffff30}
+.datecard button{white-space:normal;text-align:left}
+.directory{font-size:14px;text-decoration:none}@media(max-width:460px){header .tight{gap:7px}header #how{padding:6px 1px}.directory{font-size:13px}}@media(max-width:370px){header .logo{font-size:16px;gap:3px}header .logo svg{width:17px}}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23141415'/%3E%3Cpath stroke='%23ffff18' stroke-width='5' d='M6 9h20M2 16h20M6 23h20'/%3E%3C/svg%3E">
+<a class="skip" href="#pull">Skip to tower</a>
+<header><b class="logo"><svg width="29" height="26" viewBox="0 0 29 26" aria-hidden="true"><path stroke="var(--gold)" stroke-width="5" d="M6 5H28 M1 13H23 M6 21H28"/></svg>Citation Jenga<small>2.0</small></b><form id="search"><input autocomplete="off" spellcheck="false" id="query" aria-label="DOI or PubMed ID" placeholder="Paste a DOI or PubMed ID" required><button id="load">Build</button></form><div class="flex tight"><a href="./investigate.html">Investigate</a><a class="directory" href="./tools.html">Tools</a><button id="how" class="link">Guide</button><button id="share" disabled>Share tower <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M10 13V2M5 7l5-5 5 5M3 10v8h14v-8"/></svg></button></div></header>
+<div id="tools"><nav id="quick" class="flex"><button data-id="26338273">Jiang <span>retraction</span></button><button data-id="30580676">Weng <span>markers</span></button><button data-id="30936716">Zhao <span>counts</span></button><button data-id="35026158">Neale <span>trial</span></button><button data-id="40082415">Survival <span>4 studies</span></button><button data-id="38832972">Facon <span>live</span></button><button data-id="30180881" id="auditTab">Image audits</button></nav>
+</div>
+<dialog id="sharebox"><div class="row"><h2>Share this tower</h2><button onclick="this.closest('dialog').close()">Close</button></div><p id="shareTitle"></p><input id="permalink" readonly aria-label="Tower link"><div class="flex"><button class="gold" id="copy">Copy link</button><button id="native">Share…</button><span role="status" id="feedback"></span></div><p class="sub">Opens before the pull. Your notes, decisions and custom data stay private. Live citations can change.</p></dialog>
+<div id="message" role="status"></div>
+<div id="cases" hidden></div><div id="source"></div><div id="loaded" hidden>
+<main class="grid">
+<section id="stage" class="panel"><div class="bar controls"><button id="pull" class="gold">▶ Pull source</button><div class="flex tight"><button id="sound">Muted</button></div><button id="reset">Restore</button></div>
+<canvas id="view" aria-label="3D citation towers. Drag the yellow source or use Pull source."></canvas>
+<div id="story" role="status" aria-atomic="true"></div><div class="bar time"><button id="pause" aria-label="Play or pause">▶</button><input type="range" id="rail" min="0" max="1000" value="0" aria-label="Animation position"><small id="timer"></small></div>
+<button id="shuffle" class="link" style="justify-self:start;align-self:center">Shuffle blocks ↻</button><p id="caption"></p><div id="legend" class="legend sub"><em>■ Source</em> &nbsp; <span class="blue">■ Claim at risk</span> &nbsp; <span class="mint">■ Pooled data</span> &nbsp; <span style="color:#ffc583">■ Passage found</span> &nbsp; □ Other citations</div></section>
+<section class="panel pad"><div class="row"><small>Evidence check</small><small id="status"></small></div><details id="notices"></details><details id="chronology" hidden></details><details id="projects"></details><a id="lab" href="./lab.html">Check source data ↗</a> · <a href="./trials.html">Trials and grants ↗</a><div id="numbers"></div><div id="model"></div><div id="countsPanel"></div><div id="example"></div><div id="branch"></div></section></main>
+<div id="review" class="grid"><section class="panel pad"><div class="row"><h2>Evidence</h2><button class="link" id="export">Save audit ↓</button></div><details id="notebook"></details><p id="coverage" class="sub"></p><div id="paging" hidden></div><div class="flex tight"><button id="scan">Check open text</button><button id="matches" class="link">With context</button></div><p class="sub" id="scanInfo" role="status"></p><input type="search" id="filter" placeholder="Filter by author, title or ID" aria-label="Filter papers"><div id="papers"></div></section><section id="detail" class="panel pad"></section></div>
+</div><footer class="sub"><a href="./jiang.html">Original 17-claim map ↗</a> · Exploratory sensitivity analysis · The physical collapse is illustrative. Only verified citation losses count. Citation counts reflect the selected index and snapshot. <a target="_blank" href="https://europepmc.org/">Europe PMC</a> · <a target="_blank" href="https://openalex.org/">OpenAlex</a></footer>
+<dialog id="about"><div class="row"><h2>Reading the towers</h2><button onclick="this.closest('dialog').close()">Close</button></div>
+<p>Pull the yellow block to weaken the stack. Shuffle changes the layout. In the Jiang demonstration the stack stays upright until the last blue block clears. Then gravity takes over. Restore keeps the same layout. Physical falls never determine which statements lose evidence. A light trail means citation. Blue blocks represent statements losing their documented source. A mint block marks a pooled estimate that can be recalculated. Transparent blocks have no confirmed dependency here.</p>
+<p>Live searches send identifiers to Europe PMC and NCBI for open text and, when needed, OpenAlex or Crossref. Up to 240 direct citations are displayed. Some records have no indexed citations. New PubMed lookups automatically check up to three open articles. Check open text searches up to six more available PMC articles per batch, prioritizing reviews. Linked and numbered range citations are leads. Matches can be incomplete or incorrect. Open-text matches are leads. Check the passage, other citations and original results before marking a dependency. Your assessments are local to the current view. Save them before changing papers.</p>
+<p>Removing a source does not disprove a finding. In the Jiang scene, the clear blocks are structural. The motion is illustrative. A different pooled result can arise by chance, especially with repeated exclusions.</p>
+<p>Use Share tower to copy a link to the current paper, or Share claim for a specific reviewed Jiang statement. The link opens before the pull. Local edits and trial counts are excluded.</p><p>The Neale network uses a saved Europe PMC citation set. A linked trial is a quantitative input. Removing it changes the pooled estimate without invalidating the review. The other six trials use live citation indexes plus the curated review link.</p><p>Risk ratios use event counts for two independent arms. The random-effects calculation uses log risk ratios, a Mantel–Haenszel center for Q, a DerSimonian–Laird variance estimate and a two-sided normal interval. No corrections for zero cells, clustering or overlapping trials. Use comparable outcomes only.</p>
+<p>Seven example trials adapted from <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9636470/" target="_blank">Cheema et al., Figure 3</a> under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">CC BY 4.0</a>. Trial removal is hypothetical. Jiang uses a fixed, previously reviewed 175-paper snapshot.</p></dialog>
+<dialog id="edit"><div class="row"><h2>Recalculate a risk ratio</h2><button onclick="this.closest('dialog').close()">Close</button></div><p>Paste 3–100 independent trial rows, one per line. Put the selected source trial first. Use only trials with the same outcome and arm order. The first row is removed on pull.</p><label>Outcome and evidence source<input style="width:100%" id="outcome" placeholder="Outcome · paper and table"></label><p class="sub">Study name, events A, total A, events B, total B</p><textarea rows="7" id="counts" placeholder="One study per row, comma or tab separated"></textarea><p id="bad"></p><button class="gold" id="apply">Use my data</button></dialog>
+<script>/*CODE*/</script></html>

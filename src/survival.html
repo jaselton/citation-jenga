@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Pull one study · Citation Jenga</title>
+<style>/*SHARED*/
+main{max-width:1250px}
+nav{margin-bottom:22px}
+h1{font-size:clamp(32px,5vw,55px);max-width:100%;margin:6px 0 14px}
+#play{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(16px,4vw,54px)}
+#play>div{min-width:0}
+#stage{position:relative;border-radius:18px;overflow:hidden;background:#0b151b}
+canvas{display:block;width:100%;height:clamp(392px,55vh,580px);touch-action:none}
+#badge{position:absolute;left:16px;top:14px;font:12px ui-monospace,monospace;color:var(--gold);pointer-events:none}
+#rail{width:100%;accent-color:var(--gold);margin:0}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#pull{flex:1;background:var(--gold);color:#141313;font-weight:650}
+#choice{width:100%;margin-bottom:8px}
+#sentence{min-height:4em;font-size:17px;line-height:1.36;margin:8px 0}
+#headline{letter-spacing:-.04em;font-size:27px;line-height:1.15;margin:10px 0}
+#chart{margin:12px 0}
+.result{padding:13px 0 7px;border-top:1px solid var(--line)}
+.result b{font-weight:550;display:block;font-size:16px}
+.result span{display:block;color:#ddd;font-size:14px;font-variant-numeric:tabular-nums}
+.result.changed span,.result.changed b{color:#abdffa}
+.track{height:26px;position:relative;margin:2px 0;background:linear-gradient(90deg,#c0e6ff08 0 80%,transparent 80%)}
+.track:after{position:absolute;content:"";left:80%;height:100%;border-left:1px dashed #fff9}
+.track i{display:block;position:absolute;height:2px;background:#e7c7a0;top:14px}
+.track i.old{top:6px;opacity:.53;background:#aaa}
+.track i:after{width:9px;height:9px;position:absolute;content:"";border-radius:50%;top:-3.5px;background:inherit;left:var(--point);transform:translateX(-50%)}
+.changed i:not(.old){background:#abdffa}
+#axis{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+#axis span{width:0;text-align:center;display:flex;justify-content:center}
+#axis span:first-child{justify-content:start}
+#axis span:last-child{justify-content:end}
+#evidence{margin-top:20px}
+#evidence a{display:inline-block;margin:5px 10px 5px 0}
+#evidence p{overflow-wrap:anywhere}#evidence p a{display:inline;margin:0}#endpoints{max-width:800px}
+#inputs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#inputs article{margin:0;overflow-wrap:anywhere}
+#inputs p{font-variant-numeric:tabular-nums}
+.sub{font-size:14px;color:var(--muted);margin:8px 0}
+@media(max-width:750px){
+ main{padding-top:12px}nav{margin-bottom:12px}#play,#inputs{grid-template-columns:1fr}
+ #play{gap:6px}canvas{height:clamp(218px,31svh,330px)}
+ #play>div:first-child{display:contents}
+ #legend{grid-row:5}#stage{grid-row:1}#play .bar{grid-row:2;margin-top:0}#rail{grid-row:3;height:18px;min-height:18px}
+ #play>div:last-child{grid-row:4;display:flex;flex-direction:column}
+ #play label,#choice{order:3}#choice{margin:0}
+ #play label{margin-top:14px}
+ #chart{margin:2px 0}#sentence{margin:3px 0}
+ #headline{margin:2px 0}#intro{margin-bottom:8px}
+ #choice{max-width:100%}#play .bar button{padding:8px 10px}
+ #headline{font-size:22px}#sentence{font-size:15px;min-height:0}
+ h1{font-size:32px}#intro{font-size:14px}#badge{font-size:10px;left:10px}
+ .result{padding:9px 0 5px}
+}
+#epFields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#epFields label{display:flex;flex-direction:column;justify-content:end;font-size:14px}
+#epFields input,#epFields select{margin-top:5px;min-width:0;width:100%;font-size:16px;padding:10px;background:#161c20;border:1px solid var(--line);color:#fff;border-radius:8px;box-sizing:border-box}
+#verdict h3{color:var(--gold);margin:20px 0 8px}
+.epRow{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;border-top:1px solid var(--line);padding:10px 0;font-variant-numeric:tabular-nums}
+</style>
+<main>
+<nav><a href="./index.html">◩ Citation Jenga</a><a href="./tools.html">All tools →</a></nav>
+<small>Myeloma · Four studies · 3,327 patients</small>
+<h1>Does the survival result hold?</h1>
+<p id="intro">Pull one study to test the evidence for adding daratumumab to treatment.</p>
+<div id="play">
+<div>
+<div id="stage"><canvas id="view" aria-label="Glass tower. Drag the yellow study out or use the pull button."></canvas><span id="badge"></span></div>
+<div class="bar"><button id="pull" disabled>Loading tower…</button><button id="reset">Restore</button><button id="pause" aria-label="Pause or resume">Pause</button></div>
+<input type="range" id="rail" aria-label="Replay timeline" min="0" max="1000" value="0">
+<p class="sub" id="legend">Yellow is the study. A blue block comes out only if a 95% interval starts including 1. Clear glass is structural. A collapse illustrates one result.</p>
+</div>
+<div>
+<label for="choice">Choose the study to remove</label><select id="choice"></select>
+<div aria-live="polite"><h2 id="headline"></h2><p id="sentence"></p></div>
+<a id="setting" href="#intervals"></a><div id="chart"></div>
+<div id="axis"><span>0</span><span>0.25</span><span>0.5</span><span>0.75</span><span>1</span><span>1.25</span></div>
+<p class="sub">Hazard ratio with 95% confidence interval. The dashed line at 1 means equal hazards. Gray shows the original estimate after a pull.</p>
+</div>
+</div>
+<div class="bar"><button id="share">Link to this pull</button><button id="save">Save calculations ↓</button></div>
+<input id="address" hidden readonly style="width:100%" aria-label="Link to current comparison">
+<div id="evidence">
+<details><summary>Which result is at stake?</summary>
+<p>Overall survival counts death from any cause. Progression-free survival counts progression or death. The narrower comparison uses three studies with a VRD backbone of bortezomib, lenalidomide and dexamethasone. CASSIOPEIA used thalidomide instead of lenalidomide. The two analyses overlap.</p>
+<p>The Joseph comparison is observational. GRIFFIN, PERSEUS and CASSIOPEIA are randomized. A hazard ratio below 1 favors the group receiving the additional treatment. If the interval includes 1, the conventional 95% test can no longer rule out equal hazards. That leaves uncertainty about the size and direction of the effect. The point estimate can still favor treatment.</p>
+<p>The authors reported the four-study leave-one-out results. Here you can also test a second exclusion within the narrower comparison. This sensitivity exercise does not establish misconduct, invalidate a study or determine treatment.</p>
+</details>
+<details id="endpoints"><summary>Did the discussion mix up two outcomes?</summary>
+<p>At 48 months, how many people were alive? How many were alive without progression? Those are different questions.</p>
+<p>The Canadian review of PERSEUS assigns a 16.6 percentage point difference to overall survival in the <a href="https://canjhealthtechnol.ca/index.php/cjht/article/download/PC0388r/PC0388r#page=114">discussion on p. 114</a>. Check that label against <a href="https://canjhealthtechnol.ca/index.php/cjht/article/download/PC0388r/PC0388r#page=76">Table 18, pp. 76–77</a>. Both use the August 1, 2023 cutoff. The <a href="https://doi.org/10.1056/NEJMoa2312054">trial report</a> also gives the progression-free figures.</p>
+<div id="epFields">
+<label>Outcome in text<select id="label"><option value="os">Overall</option><option value="pfs">Progression-free</option></select></label>
+<label>Gap in points<input id="claim" value="16.6"></label>
+<label>Overall · A (%)<input id="osA" value="89.4"></label>
+<label>Overall · B (%)<input id="osB" value="87.5"></label>
+<label>Progression-free · A (%)<input id="pfsA" value="84.3"></label>
+<label>Progression-free · B (%)<input id="pfsB" value="67.7"></label>
+</div>
+<div aria-live="polite" id="verdict"></div>
+<div class="bar"><button id="backToTrial">Restore PERSEUS</button><button id="exportGap">Save comparison ↓</button></div>
+<p>In this example, A is DVRd and B is VRd. We subtract the two displayed percentages, A minus B. The difference cells are redacted. These calculations use the visible arm values only. Ranges allow half a unit in each last printed digit, including the reported gap. Keep trailing zeros. These are rounding ranges, separate from statistical confidence intervals.</p>
+<p>Use the same time, analysis population, cutoff and group order for each comparison. Adjusted differences or relative changes require a separate check. A matching number suggests a label to check. It cannot establish intent.</p>
+<p>Table 18 also gives both hazard ratios used above, 0.73 for overall survival and 0.42 for progression-free survival. The discussion label leaves the tower unchanged.</p>
+</details>
+<details id="intervals"><summary>Did the slides really say 91%?</summary>
+<p>Yes. Three slide decks show the same limits and the same unusual confidence level for the Joseph cohort. They repeat one comparison. A slide label alone cannot establish which method produced the limits. The review reports converting them to 95%.</p>
+<div id="decks"></div>
+<label for="assumption">Change how Joseph’s standard errors are calculated</label>
+<select id="assumption" style="max-width:100%;width:100%">
+<option value="published">Published forest plots</option>
+<option value="91">Recalculate from the printed 91% limits</option>
+<option value="95">What if the same limits meant 95%?</option>
+</select>
+<div id="conversion" aria-live="polite"></div>
+<p>Recalculation keeps the published log hazard ratio. Divide the log of the upper-to-lower limit ratio by twice the normal critical value for that level. The limits are rounded, so this need not recover the original standard error exactly. All output intervals remain at 95%.</p>
+<p>The 95% setting is hypothetical. In that setting, removing PERSEUS yields an upper bound near 1. Even small changes consistent with rounding can change which side of 1 it falls on.</p>
+<button id="tryCase">Test PERSEUS with this setting ↑</button>
+</details>
+<details id="cohorts"><summary>Which patients appear twice in the reports?</summary>
+<p>Joseph describes a historical comparison in the <a href="https://www.youtube.com/watch?v=sSAQkVuKz4E&amp;t=40s">conference interview around 0:40</a>. The interview provides context. The paper provides the counts.</p>
+<p>The <a href="https://pubmed.ncbi.nlm.nih.gov/32298201/">2020 series</a> includes 1,000 people treated from January 2007 to August 2016. The <a href="https://doi.org/10.1182/blood-2023-187339">2023 abstract</a> and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11399152/">2024 journal report</a> compare that cohort with 326 patients treated in 2018–2022. The paper reports unequal follow-up of 90 and 19.1 months respectively. Other changes between treatment eras could also affect outcomes.</p>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11399152/#Fig5">Figure 5</a> reuses the newer group and selects the last 326 patients in the earlier group. Its estimate is for a subset. We count just the full comparison once. Patient identities were not available to check individually.</p>
+</details>
+<details id="source"><summary>Reproduce the four estimates</summary>
+<p>We used the log hazard ratios and standard errors in Figures 1 and 3 of <a href="https://doi.org/10.1038/s41408-025-01253-5">Souto Filho et al.</a> Each pull re-estimates between-study variance using DerSimonian–Laird, weights each log ratio by the inverse of its variance plus that between-study term, and exponentiates the pooled log estimate and its bounds at ±1.96 standard errors.</p>
+<p>The published per-study inputs below list log hazard ratio followed by standard error. The small number of studies, differences in design, rounded inputs and reconstructed intervals limit interpretation. Patient counts do not set the weights directly.</p>
+<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11906644/pdf/#page=4">Figure 1 · all studies ↗</a>
+<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11906644/pdf/#page=6">Figure 3 · VRD ↗</a>
+<a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC11906644.1/41408_2025_1253_MOESM1_ESM.pdf#page=2">Authors’ sensitivity checks ↗</a>
+<a href="trials.html#enrollment">Why GRIFFIN has 224 enrollment entries but 207 in this comparison →</a><div id="inputs"></div>
+</details>
+<p><a href="./index.html?pmid=40082415&amp;view=citations">Look up papers citing this review online →</a></p>
+</div></main>
+<script>/*SURVIVAL*/</script>

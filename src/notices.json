@@ -1,0 +1,535 @@
+[
+  {
+    "id": "25931810",
+    "source": "MED",
+    "doi": "10.2147/dddt.s81390",
+    "pubTypeList": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "26379422",
+          "reference": "Drug Des Devel Ther. 2015 Sep 07;9:4869-71. doi: 10.2147/DDDT.S87771",
+          "type": "Comment in",
+          "orderIn": 1
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "26338273",
+    "source": "MED",
+    "doi": "10.1038/leu.2015.240",
+    "pubTypeList": {
+      "pubType": [
+        "Retracted Publication",
+        "Research Support, Non-U.S. Gov't",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "39438590",
+          "reference": "Leukemia. 2024 Dec;38(12):2739. doi: 10.1038/s41375-024-02443-z.",
+          "type": "Retraction in",
+          "orderIn": 1
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "28240316",
+    "source": "MED",
+    "doi": "10.1038/srep43409",
+    "pubTypeList": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "28981117",
+    "source": "MED",
+    "doi": "10.1038/cddis.2017.453",
+    "pubTypeList": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "30180881",
+    "source": "MED",
+    "doi": "10.1186/s13058-018-1020-0",
+    "pubTypeList": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Research Support, U.S. Gov't, Non-P.H.S.",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "31515472",
+    "source": "MED",
+    "doi": "10.1038/s41419-019-1899-0",
+    "pubTypeList": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "35026158",
+    "source": "MED",
+    "doi": "10.1016/s2213-8587(21)00345-4",
+    "pubTypeList": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "35026160",
+          "reference": "Lancet Diabetes Endocrinol. 2022 Feb;10(2):88-90. doi: 10.1016/S2213-8587(22)00002-X",
+          "type": "Comment in",
+          "orderIn": 1
+        },
+        {
+          "source": "MED",
+          "id": "35325597",
+          "reference": "Lancet Diabetes Endocrinol. 2022 Apr;10(4):e7. doi: 10.1016/S2213-8587(22)00083-3",
+          "type": "Erratum in",
+          "orderIn": 2
+        },
+        {
+          "source": "MED",
+          "id": "35461531",
+          "reference": "Lancet Diabetes Endocrinol. 2022 May;10(5):307-308. doi: 10.1016/S2213-8587(22)00107-3",
+          "type": "Comment in",
+          "orderIn": 3
+        },
+        {
+          "source": "MED",
+          "id": "35461532",
+          "reference": "Lancet Diabetes Endocrinol. 2022 May;10(5):307. doi: 10.1016/S2213-8587(22)00109-7",
+          "type": "Comment in",
+          "orderIn": 4
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "35325597",
+    "source": "MED",
+    "doi": "10.1016/s2213-8587(22)00083-3",
+    "pubTypeList": {
+      "pubType": [
+        "Published Erratum"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "35026158",
+          "reference": "Lancet Diabetes Endocrinol. 2022 Feb;10(2):120-128. doi: 10.1016/S2213-8587(21)00345-4",
+          "type": "Erratum for",
+          "orderIn": 1
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "39438590",
+    "source": "MED",
+    "doi": "10.1038/s41375-024-02443-z",
+    "pubTypeList": {
+      "pubType": [
+        "Retraction Notice"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "26338273",
+          "reference": "Leukemia. 2016 Feb;30(2):399-408. doi: 10.1038/leu.2015.240",
+          "type": "Retraction of",
+          "orderIn": 1
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "40779730",
+    "source": "MED",
+    "doi": "10.1200/jco-25-01767",
+    "pubTypeList": {
+      "pubType": [
+        "Published Erratum",
+        "Journal Article"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "40459178",
+          "reference": "J Clin Oncol. 2025 Aug;43(22):2527-2537. doi: 10.1200/JCO-25-00744.",
+          "type": "Erratum for",
+          "orderIn": 1
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "37278383",
+    "source": "MED",
+    "doi": "10.1080/10428194.2023.2215574",
+    "pubTypeList": {
+      "pubType": [
+        "Published Erratum"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "37170589",
+          "reference": "Leuk Lymphoma. 2023 Jul-Aug;64(7):1340-1343. doi: 10.1080/10428194.2023.2209682",
+          "type": "Erratum for",
+          "orderIn": 1
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "33227124",
+    "source": "MED",
+    "doi": "10.1182/bloodadvances.2020003740",
+    "pubTypeList": {
+      "pubType": [
+        "Published Erratum",
+        "correction",
+        "Journal Article"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "32898244",
+          "reference": "Blood Adv. 2020 Sep 8;4(17):4195-4207. doi: 10.1182/bloodadvances.2020002524",
+          "type": "Erratum for",
+          "orderIn": 1
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "33464646",
+    "source": "MED",
+    "doi": "10.1002/ajh.25876",
+    "pubTypeList": {
+      "pubType": [
+        "Published Erratum"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "32212178",
+          "reference": "Am J Hematol. 2020 May;95(5):548-567. doi: 10.1002/ajh.25791",
+          "type": "Erratum for",
+          "orderIn": 1
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "40459178",
+    "source": "MED",
+    "doi": "10.1200/jco-25-00744",
+    "pubTypeList": {
+      "pubType": [
+        "Clinical Trial, Phase III",
+        "Comparative Study",
+        "Research Support, Non-U.S. Gov't",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "40779730",
+          "reference": "J Clin Oncol. 2025 Sep 20;43(27):3056. doi: 10.1200/JCO-25-01767.",
+          "type": "Erratum in",
+          "orderIn": 1
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "37170589",
+    "source": "MED",
+    "doi": "10.1080/10428194.2023.2209682",
+    "pubTypeList": {
+      "pubType": [
+        "Systematic Review",
+        "Journal Article"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "37278383",
+          "reference": "Leuk Lymphoma. 2023 Jul-Aug;64(7):1358. doi: 10.1080/10428194.2023.2215574",
+          "type": "Erratum in",
+          "orderIn": 1
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "32898244",
+    "source": "MED",
+    "doi": "10.1182/bloodadvances.2020002524",
+    "pubTypeList": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "33227124",
+          "reference": "Blood Adv. 2020 Nov 24;4(22):5772. doi: 10.1182/bloodadvances.2020003740",
+          "type": "Erratum in",
+          "orderIn": 1
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "32212178",
+    "source": "MED",
+    "doi": "10.1002/ajh.25791",
+    "pubTypeList": {
+      "pubType": [
+        "Historical Article",
+        "Review",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "33464646",
+          "reference": "Am J Hematol. 2020 Nov;95(11):1444. doi: 10.1002/ajh.25876",
+          "type": "Erratum in",
+          "orderIn": 1
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "43247231",
+    "source": "MED",
+    "doi": "10.3389/fnume.2026.2083326",
+    "pubTypeList": {
+      "pubType": [
+        "Retraction of Publication",
+        "Journal Article",
+        "Retraction Notice"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "41938734",
+          "reference": "Front Nucl Med. 2026 Mar 19;6:1784215. doi: 10.3389/fnume.2026.1784215.",
+          "type": "Retraction of",
+          "orderIn": 1
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "41938734",
+    "source": "MED",
+    "doi": "10.3389/fnume.2026.1784215",
+    "pubTypeList": {
+      "pubType": [
+        "Retracted Publication",
+        "systematic-review",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "43247231",
+          "reference": "Front Nucl Med. 2026 Dec 11;6:2083326. doi: 10.3389/fnume.2026.2083326.",
+          "type": "Retraction in",
+          "orderIn": 1
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "30082911",
+    "source": "MED",
+    "doi": "10.1038/s41388-018-0425-7",
+    "pubTypeList": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "38919548",
+    "doi": "10.2147/ott.s483240",
+    "source": "MED",
+    "pubTypeList": {
+      "pubType": [
+        "Retraction of Publication",
+        "Retraction Notice"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "30936716",
+          "type": "Retraction of"
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "30936716",
+    "doi": "10.2147/ott.s196430",
+    "source": "MED",
+    "pubTypeList": {
+      "pubType": [
+        "Retracted Publication",
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "38919548",
+          "type": "Retraction in"
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "30580676",
+    "doi": "10.1080/15384047.2018.1529110",
+    "source": "MED",
+    "pubTypeList": {
+      "pubType": [
+        "Retracted Publication",
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "42808424",
+          "type": "Retraction in"
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "42808424",
+    "doi": "10.1080/15384047.2026.2740282",
+    "source": "MED",
+    "pubTypeList": {
+      "pubType": [
+        "Retraction of Publication",
+        "Journal Article",
+        "Retraction Notice"
+      ]
+    },
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "30580676",
+          "type": "Retraction of"
+        }
+      ]
+    },
+    "checked": "2026-12-31"
+  }
+]

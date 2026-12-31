@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Which reports count? · Citation Jenga</title>
+<style>/*SHARED*/
+nav{margin-bottom:25px}h1{margin:10px 0 18px}
+#deck{display:grid;grid-template-columns:1fr 1fr;gap:35px;margin:28px 0}
+#deck>div{min-width:0}
+#list{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:13px 0}
+#list button{min-width:0;display:flex;align-items:center;justify-content:space-between;font-size:14px;gap:5px;text-align:left;padding:7px 10px;background:linear-gradient(90deg,#ffdf372c var(--weight),#ffffff06 var(--weight));border-color:#fff3;transition:opacity .25s}
+#list button[aria-pressed=false]{text-decoration:line-through;color:var(--muted);background:#111115}
+#list span{font:12px ui-monospace,monospace;color:var(--gold);white-space:nowrap}
+#buttons{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+#buttons button{font-size:14px}
+#numbers{font-variant-numeric:tabular-nums}
+.estimate{font-size:clamp(32px,3.7vw,48px);letter-spacing:-.055em;line-height:1.25}
+.estimate strong{color:var(--gold);font-weight:550}
+.track{height:45px;background:repeating-linear-gradient(90deg,#ffffff30 0 1px,transparent 1px 20%);border-right:1px solid var(--line);position:relative;margin-top:12px}
+.track i{position:absolute;top:10px;background:#b9b6af;height:2px}
+.track i:last-child{top:32px;background:var(--gold)}
+.track b{height:10px;width:10px;position:absolute;top:-4px;transform:translateX(-50%);background:inherit;border-radius:50%}
+.detail{margin:8px 0 19px;font-size:14px}
+#note{border-left:2px solid var(--gold);padding-left:14px}
+#correction{font-size:15px}
+@media(max-width:790px){#deck{grid-template-columns:1fr;gap:15px}#numbers{grid-row:1}#list button{font-size:13px;padding:6px}#list span{font-size:11px}}
+</style>
+<main><nav><a href="./tools.html"><b>///</b> Citation Jenga</a><a href="./lab.html#combine">Check the group sizes →</a></nav>
+<small>Kidney research / Angeletti et al. / 16 reports</small>
+<h1>Who counted toward the result?</h1>
+<p>One report treated 12 people. Only 11 had follow-up. Pull a report to see how both estimates change, or compare two definitions of a case report.</p>
+<div id="buttons"><button class="go" id="pull">Pull Leon</button><button id="single">Remove single patients</button><button id="series">Keep series in Table S2</button><button id="reset">Restore all</button></div>
+<div id="deck">
+<div><small>Included reports / responses per group</small><div id="list"></div>
+<p class="detail">Select any report to remove or restore it. Fractions include partial and complete responses. Gold shading shows the report’s weight in that model.</p></div>
+<div id="numbers" aria-live="polite"></div>
+</div>
+<label>Correction for rows with all or zero events
+<select id="correction"><option value="0.5">0.5 · reconstructed</option><option value="0.25">0.25 · alternative</option><option value="1">1 · alternative</option></select></label>
+<button id="save">Save comparison</button>
+<section><small>Primary source check</small>
+<h2>One missing follow-up and one reported death</h2>
+<p><a href="https://www.amjtransplant.org/article/S1600-6135%2826%2900380-1/pdf#page=1">Pedapati et al., page S213</a> explain why the 12 people in the supplementary table become 11 in the forest plots. Of those 11, eight responded. The abstract also describes one death among the three nonresponders and attributes it to a cause unrelated to treatment.</p>
+<p>The review’s <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13841283/pdf/#page=11">death paragraph</a> says no deaths were reported. The methods refer to treatment-related events as well as death more broadly. Clarify whether the authors intended that narrower meaning. This wording issue leaves the response counts unchanged.</p>
+<h2>Two versions of the counts</h2>
+<p><a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC13841283.1/mmc1.pdf#page=4">Table S2</a> lists five complete responses for Angeletti and one for Aleš Rigler. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13841283/pdf/#page=6">Figure 2</a> uses four and two. Both give 43 overall, but weights differ. The methods allow reclassification. Ask for the row-level criteria before choosing between them.</p>
+<button id="swap">Try the two Table S2 counts</button><p id="mode"></p>
+</section>
+<section><h2>How much could we reproduce?</h2>
+<p>With the forest plot counts and a 0.5 correction, all 32 study weights and both pooled estimates agree at printed precision. <a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC13841283.1/mmc1.pdf#page=13">Figures S4 and S5</a> give 32 estimates and 64 interval endpoints after dropping one report at a time. We matched 95 of 96 numbers. Omitting Pedapati gives 78.52% overall response here. Figure S5 prints 78%. The difference remains unresolved.</p>
+<p>Figures S6 and S7 remove five single-patient reports. Table S2 calls four additional two-person studies case reports. Try both rules above. These uncontrolled reports describe best observed responses at varying follow-up. Table S3 rates certainty very low. No comparison group establishes a treatment effect.</p>
+<details><summary>Recalculation assumptions</summary>
+<p>Each outcome uses log odds with variance 1/events + 1/nonevents. If either count is zero, add the selected correction to both counts in that report. The 0.5 choice is inferred from the plots. Refit the between-study variance by restricted maximum likelihood for each selection, then back-transform the weighted mean and normal 95% limits. The gray baseline always uses the published plot counts and 0.5. These intervals omit uncertainty in the variance estimate. A pooled percentage can differ from dividing total responses by total people.</p></details></section>
+</main><script>/*REMISSION*/</script></html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://api.crossref.org; base-uri 'none'; form-action 'none'">
+<title>Compare references · Citation Jenga</title>
+<style>/*SHARED*/
+h1{font-size:clamp(32px,5vw,64px);line-height:1.04;margin-bottom:12px}
+input{width:100%;min-width:0}article{margin:0}
+#groups details{margin:15px 0;border-top:1px solid var(--line);padding:15px 0}
+#groups p{overflow-wrap:anywhere;margin:8px 0}
+#groups span{display:block;color:var(--muted);font-size:13px}
+#strip{display:flex;height:14px;gap:3px}#strip i{background:#ffdf37}#strip i+i{background:#9fcbdc}#strip i+i+i{background:#cfb6ff}
+</style>
+<main>
+<nav><a href="./index.html">← Citation Jenga</a><a href="./network.html">Jiang network</a><a href="./tools.html">All tools →</a></nav>
+<h1>What changed between versions?</h1>
+<p>Compare the references behind two papers. Crossref sometimes has only part of a bibliography. A missing DOI alone can’t tell you whether an author dropped a citation.</p>
+<section>
+<div class="grid"><label>Paper A<input id="a" spellcheck="false" maxlength="500" placeholder="DOI or doi.org link"></label>
+<label>Paper B<input id="b" spellcheck="false" maxlength="500" placeholder="DOI or doi.org link"></label></div>
+<div class="flex"><button id="go">Compare online</button><button id="demo">Offline example</button></div>
+<p>Compare online sends both DOIs to Crossref. The example runs on your device.</p>
+<div id="status" role="status"></div>
+</section>
+<section id="result" hidden>
+<small id="stamp"></small>
+<h2 id="relationship"></h2>
+<div class="grid" id="papers"></div>
+<p id="example" hidden>Follow <b>Morandi</b> in the Jiang network. The preprint lists Morandi’s review in entry 3. Its DOI is missing from the journal deposit. The three journal entries without DOIs describe other works. Check the published text before interpreting that difference.</p>
+<h2 id="counts"></h2><div id="strip" aria-hidden="true"></div>
+<p>Counts use unique reference DOIs. Numbers below show deposit positions, which can differ from printed reference numbers. A shared reference may support different claims in each paper.</p>
+<label>Find a reference DOI<input type="search" id="filter" placeholder="Search both sets"></label>
+<div id="groups"></div>
+<button id="save">Save full comparison ↓</button>
+</section>
+</main><script>/*VERSIONS*/</script></html>

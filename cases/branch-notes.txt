@@ -1,0 +1,43 @@
+43004751 35747817 parallel Reference 53 supports calling LINC01133 an oncogenic RNA in pancreatic cancer. Jiang’s Table 2 also cites Huang (11) and Liu (34) for that broader label. The later KRAS association comes from its own analysis in Figure 1.
+36332600 34178644 partial Reference 173 covers eight RNAs and four pathways. Farooqi’s LINC01133 example points back to Weng. The later list omits the mouse result about spread to liver and lungs. Recheck the list entry separately.
+35873495 33054325 parallel Zhai appears in a group of six papers. The surrounding sentence includes pancreatic proliferation and EMT. Huang and Liu address pancreatic cancer directly. Zhai’s own experiments concern kidney cancer.
+39744510 33054325 other Reference 17 is attached to kidney cancer. Pancreatic cancer has a separate citation to Huang at 20.
+39744510 35747817 broad References 10 and 34 address different effects across tissues and interaction partners.
+39744510 36042493 broad Reference 10 discusses effects that vary across cancers. The pancreas example cites Huang at 20.
+33824474 31480221 other Reference 44 supports general Wnt effects. Liu investigates AXIN2 in the paper’s own experiments. Weng’s DKK1 result is a different claim.
+40863724 33054325 other Reference 100 discusses kidney cancer and Rab3D. The pancreatic example cites Weng directly.
+40863724 35747817 broad References 32–34 cover broad RNA functions. The pancreatic dataset comparison cites Weng directly.
+40863724 36042493 broad The citation group discusses RNA functions across tumors. The specific pancreatic comparison has its own citation to Weng.
+40863724 37173624 broad Reference 85 appears in a ten-source pancreas row. It does not isolate Zhang’s specific Wnt statement.
+36732762 33054325 other Table entry 99 describes renal cells and Rab3D.
+36042493 33054325 other Reference 27 covers renal cells and mice. The pancreatic result uses Weng directly at 18.
+35747817 33054325 other Reference 3 supports renal cancer findings. The pancreatic pathway cites Weng directly at 32.
+35017464 33054325 other Reference 6 concerns renal cancer in a paper about gastric cancer.
+33855028 33054325 broad Zhai is one of several references associated with LINC01133 in a larger list of prognostic markers.
+42730016 35747817 broad The range 23–25 addresses multiple tumors and behaviors, with no pancreatic mechanism stated.
+42730016 36042493 broad The range 23–25 covers cell behavior across tumors. The next example concerns lung cancer.
+40211224 35747817 broad Reference 40 covers a dual role in digestive tumors. The following example is colorectal.
+36626426 35747817 broad Reference 46 covers several organ systems. The following pancreatic example concerns a different molecular interaction.
+41751167 36042493 broad References 22–24 discuss different RNA forms across tumor types.
+41751167 40863724 broad The passages address RNA forms and binding partners. Neither repeats the pancreatic dataset comparison.
+41321626 36042493 broad References 17 and 18 cover RNA functions. The following gastric example uses separate sources.
+40836105 36042493 other Reference 48 concerns miR-576-5p binding.
+39889882 36042493 other Reference 46 concerns dysregulation across cancers. The following example names Liu and a separate mechanism.
+38987572 36042493 other Reference 12 covers lung, liver and gynecological cancers. Weng is cited elsewhere.
+39357465 31480221 broad The citation group covers general Wnt biology including growth and embryogenesis.
+38725864 31480221 other The review cites Ram Makena on general Wnt biology. Its pancreatic DKK1 table row cites Weng directly at 39.
+35883598 31480221 broad References 89 and 90 cover Wnt in the pancreatic tumor environment.
+34545072 31480221 other Reference 8 concerns degradation of β-catenin in the absence of a Wnt ligand.
+42278595 33054325 other Reference 94 describes cell movement through a remodeled matrix in the renal example.
+39280246 36533073 broad Reference 11 discusses DNA methylation machinery in general.
+39218950 38725864 other Reference 56 concerns Wnt ligands and receptors. LINC01133 occurs in separate gastric cancer entries.
+40481573 36660936 other The 49–95 range introduces prognostic models. The table lists nine RNAs in a panel. It does not carry over Li’s explanation involving Wnt.
+39051512 35355709 other Reference 89 covers classes of inhibitors. Its authors, title, year and article number match despite missing structured identifiers.
+42782195 34178644 other Reference 23 discusses signaling in liver tumors. The DOI includes an extra /FULL suffix. Title and PMID match Farooqi.
+35567709 31480221 broad Reference 99 accompanies WNT in a list of pathways from a co-expression analysis. The DKK1 explanation uses Weng directly at 86. The next clause uses Liu at 87 for another finding.
+43004751 35567709 reuse Reference 24 supplies expression data from 14 paired samples and previous results on LINC00941. Those data came from Paixão’s group. Weng supplied a background explanation for LINC01133. Withdrawing that explanation leaves this data source in place.
+39830983 35567709 broad The citation introduces possible pancreatic biomarkers. The next example concerns HOXA10-AS and has a separate source.
+38483604 35567709 other Reference 3 accompanies a general treatment rationale for pancreatic cancer.
+38173505 35567709 broad Reference 54 introduces a group of possible pancreatic markers and targets.
+37810862 35567709 other Reference 68 is attached to a twofold expression difference for LINC02577, a different RNA.
+36741256 35567709 other Reference 38 is inside two UCA1 groups, 31–39 on expression and 35–39 on migration and invasion. Neither discusses LINC01133.

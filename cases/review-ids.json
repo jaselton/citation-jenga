@@ -1,0 +1,1465 @@
+{
+ "sha256": "4cf2e86bf58c1b6fe9a9c2014d53f528f42ba0d65fc30279a60d21f5c0f36193",
+ "rows": [
+  {
+   "number": 1,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "",
+   "xml": "",
+   "med": "",
+   "title": ""
+  },
+  {
+   "number": 2,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "33734139",
+   "xml": "10.1097/cm9.0000000000001474",
+   "med": "10.1097/cm9.0000000000001474",
+   "title": "Changing profiles of cancer burden worldwide and in China: a secondary analysis of the global cancer statistics 2020."
+  },
+  {
+   "number": 3,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1016/j.bbcan.2020.188491",
+   "pmid": "33316377",
+   "xml": "10.1016/j.bbcan.2020.188491",
+   "med": "10.1016/j.bbcan.2020.188491",
+   "title": "Non-coding RNAs and potential therapeutic targeting in cancer."
+  },
+  {
+   "number": 4,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1038/s41392-022-00975-3",
+   "pmid": "35418578",
+   "xml": "10.1038/s41392-022-00975-3",
+   "med": "10.1038/s41392-022-00975-3",
+   "title": "Targeting non-coding RNAs to overcome cancer therapy resistance."
+  },
+  {
+   "number": 5,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1093/ije/30.1.145",
+   "pmid": "11759845",
+   "xml": "10.1093/ije/30.suppl_1.s11",
+   "med": "10.1093/ije/30.suppl_1.s11",
+   "title": "Surveillance of stroke: a global perspective."
+  },
+  {
+   "number": 6,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1007/s11427-020-1700-9",
+   "pmid": "32930921",
+   "xml": "10.1007/s11427-020-1700-9",
+   "med": "10.1007/s11427-020-1700-9",
+   "title": "Non-coding RNAs: the new central dogma of cancer biology."
+  },
+  {
+   "number": 7,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "12434020",
+   "xml": "10.1073/pnas.242606799",
+   "med": "10.1073/pnas.242606799",
+   "title": "Frequent deletions and down-regulation of micro- RNA genes miR15 and miR16 at 13q14 in chronic lymphocytic leukemia."
+  },
+  {
+   "number": 8,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1016/s0960-9822(02)00809-6",
+   "pmid": "12007417",
+   "xml": "10.1016/s0960-9822(02)00809-6",
+   "med": "10.1016/s0960-9822(02)00809-6",
+   "title": "Identification of tissue-specific microRNAs from mouse."
+  },
+  {
+   "number": 9,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1038/nrd.2016.246",
+   "pmid": "28209991",
+   "xml": "10.1038/nrd.2016.246",
+   "med": "10.1038/nrd.2016.246",
+   "title": "MicroRNA therapeutics: towards a new era for the management of cancer and other diseases."
+  },
+  {
+   "number": 10,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1101/gr.098046.109",
+   "pmid": "20439436",
+   "xml": "10.1101/gr.098046.109",
+   "med": "10.1101/gr.098046.109",
+   "title": "Reprogramming of miRNA networks in cancer and leukemia."
+  },
+  {
+   "number": 11,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.2478/raon-2021-0042",
+   "pmid": "34821131",
+   "xml": "10.2478/raon-2021-0042",
+   "med": "10.2478/raon-2021-0042",
+   "title": "MitomiRs: their roles in mitochondria and importance in cancer cell metabolism."
+  },
+  {
+   "number": 12,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1016/j.canlet.2017.09.044",
+   "pmid": "28987387",
+   "xml": "10.1016/j.canlet.2017.09.044",
+   "med": "10.1016/j.canlet.2017.09.044",
+   "title": "MiR-17-5p enhances pancreatic cancer proliferation by altering cell cycle profiles via disruption of RBL2/E2F4-repressing complexes."
+  },
+  {
+   "number": 13,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "28264488",
+   "xml": "10.3390/nu9030215",
+   "med": "10.3390/nu9030215",
+   "title": "Enantioselective Modulatory Effects of Naringenin  Enantiomers on the Expression Levels of miR-17-3p  Involved in Endogenous Antioxidant Defenses."
+  },
+  {
+   "number": 14,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "14508493",
+   "xml": "10.1038/nature01957",
+   "med": "10.1038/nature01957",
+   "title": "The nuclear RNase III Drosha initiates microRNA processing."
+  },
+  {
+   "number": 15,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1101/gad.1158803",
+   "pmid": "14681208",
+   "xml": "10.1101/gad.1158803",
+   "med": "10.1101/gad.1158803",
+   "title": "Exportin-5 mediates the nuclear export of pre-microRNAs and short hairpin RNAs."
+  },
+  {
+   "number": 16,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1038/nrm2321",
+   "pmid": "18073770",
+   "xml": "10.1038/nrm2321",
+   "med": "10.1038/nrm2321",
+   "title": "Argonaute proteins: key players in RNA silencing."
+  },
+  {
+   "number": 17,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "39495672",
+   "xml": "10.1093/plcell/koae293",
+   "med": "10.1093/plcell/koae293",
+   "title": "ALTERED MERISTEM PROGRAM1 impairs RNA silencing by repressing the biogenesis of a subset of inverted repeat-derived siRNAs."
+  },
+  {
+   "number": 18,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "32946669",
+   "xml": "10.1002/2211-5463.12979",
+   "med": "10.1002/2211-5463.12979",
+   "title": "MiR-17-3p inhibits osteoblast differentiation by downregulating Sox6 expression."
+  },
+  {
+   "number": 19,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "32765678",
+   "xml": "10.3892/etm.2020.8887",
+   "med": "10.3892/etm.2020.8887",
+   "title": "miR-17-5p and miR-19b-3p prevent osteoarthritis progression by targeting EZH2."
+  },
+  {
+   "number": 20,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "40801449",
+   "xml": "10.4274/balkanmedj.galenos.2025.2025-6-25",
+   "med": "10.4274/balkanmedj.galenos.2025.2025-6-25",
+   "title": "miR-17-5p Inhibits BNIP3-Mediated Mitochondrial Autophagy to Attenuate Pathological Cardiac Fibrosis"
+  },
+  {
+   "number": 21,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "39446286",
+   "xml": "10.1007/s11596-024-2940-9",
+   "med": "10.1007/s11596-024-2940-9",
+   "title": "Suppression of miR-17 Alleviates Acute Respiratory Distress-associated Lung Fibrosis by Regulating Mfn2."
+  },
+  {
+   "number": 22,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1038/nature03552",
+   "pmid": "15944707",
+   "xml": "10.1038/nature03552",
+   "med": "10.1038/nature03552",
+   "title": "A microRNA polycistron as a potential human oncogene."
+  },
+  {
+   "number": 23,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "14744438",
+   "xml": "10.1016/s0092-8674(04)00045-5",
+   "med": "10.1016/s0092-8674(04)00045-5",
+   "title": "MicroRNAs: genomics, biogenesis, mechanism, and function."
+  },
+  {
+   "number": 24,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1186/s13046-018-0698-2",
+   "pmid": "29523159",
+   "xml": "10.1186/s13046-018-0698-2",
+   "med": "10.1186/s13046-018-0698-2",
+   "title": "C-Myc-dependent repression of two oncogenic miRNA clusters contributes to triptolide-induced cell death in hepatocellular carcinoma cells."
+  },
+  {
+   "number": 25,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "34348604",
+   "xml": "10.2174/0929867328666210804090224",
+   "med": "10.2174/0929867328666210804090224",
+   "title": "Recent Development of Bioinformatics Tools for microRNA Target Prediction."
+  },
+  {
+   "number": 26,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1038/nrg.2016.20",
+   "pmid": "27040487",
+   "xml": "10.1038/nrg.2016.20",
+   "med": "10.1038/nrg.2016.20",
+   "title": "Endogenous microRNA sponges: evidence and controversy."
+  },
+  {
+   "number": 27,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "39430842",
+   "xml": "10.21037/tcr-24-450",
+   "med": "10.21037/tcr-24-450",
+   "title": "The LINC00957/miR-17-5p axis regulates the cell cycle and migration in glioblastoma via the cuproptosis-related gene nephronectin."
+  },
+  {
+   "number": 28,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "",
+   "xml": "",
+   "med": "",
+   "title": ""
+  },
+  {
+   "number": 29,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "27093644",
+   "xml": "10.1111/febs.13741",
+   "med": "10.1111/febs.13741",
+   "title": "Long noncoding RNA H19 competitively binds miR-17-5p to regulate YES1 expression in thyroid cancer."
+  },
+  {
+   "number": 30,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1038/s41419-019-1344-4",
+   "pmid": "30683847",
+   "xml": "10.1038/s41419-019-1344-4",
+   "med": "10.1038/s41419-019-1344-4",
+   "title": "LINC01939 inhibits the metastasis of gastric cancer by acting as a molecular sponge of miR-17-5p to regulate EGR2 expression."
+  },
+  {
+   "number": 31,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.3389/fonc.2022.765163",
+   "pmid": "35574307",
+   "xml": "10.3389/fonc.2022.765163",
+   "med": "10.3389/fonc.2022.765163",
+   "title": "DNMBP-AS1 Regulates NHLRC3 Expression by Sponging miR-93-5p/17-5p to Inhibit Colon Cancer Progression."
+  },
+  {
+   "number": 32,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "29180330",
+   "xml": "10.3969/j.issn.1673-4254.2017.11.11",
+   "med": "10.3969/j.issn.1673-4254.2017.11.11",
+   "title": "[Role of lncRNA PTENP1 in tumorigenesis and progression of bladder cancer and the molecular mechanism]."
+  },
+  {
+   "number": 33,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "29693721",
+   "xml": "10.1002/jcp.26530",
+   "med": "10.1002/jcp.26530",
+   "title": "H19 promotes non-small-cell lung cancer (NSCLC) development through STAT3 signaling via sponging miR-17."
+  },
+  {
+   "number": 34,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.3389/fonc.2024.1341056",
+   "pmid": "39525623",
+   "xml": "10.3389/fonc.2024.1341056",
+   "med": "10.3389/fonc.2024.1341056",
+   "title": "Identification of lncRNA dual targeting PD-L1 and PD-L2 as a novel prognostic predictor for gastric cancer."
+  },
+  {
+   "number": 35,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1080/14737140.2024.2305352",
+   "pmid": "38230690",
+   "xml": "10.1080/14737140.2024.2305352",
+   "med": "10.1080/14737140.2024.2305352",
+   "title": "LncRNA &lt;i&gt;HCG11&lt;/i&gt; enhances the chemosensitivity of non-small cell lung cancer cells to Gemcitabine via miR-17-5p/p21 axis."
+  },
+  {
+   "number": 36,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1016/j.biopha.2019.109171",
+   "pmid": "31261026",
+   "xml": "10.1016/j.biopha.2019.109171",
+   "med": "10.1016/j.biopha.2019.109171",
+   "title": "The long non-coding RNA HOTAIRM1 suppresses cell progression via sponging endogenous miR-17-5p/ B-cell translocation gene 3 (BTG3) axis in 5-fluorouracil resistant colorectal cancer cells."
+  },
+  {
+   "number": 37,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1016/j.canlet.2024.217230",
+   "pmid": "39276917",
+   "xml": "10.1016/j.canlet.2024.217230",
+   "med": "10.1016/j.canlet.2024.217230",
+   "title": "A tumor-promotional molecular axis CircMAPKBP1/miR-17-3p/TGFβ2 activates autophagy pathway to drive tongue squamous cell carcinoma cisplatin chemoresistance."
+  },
+  {
+   "number": 38,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1186/s12943-018-0771-7",
+   "pmid": "29386015",
+   "xml": "10.1186/s12943-018-0771-7",
+   "med": "10.1186/s12943-018-0771-7",
+   "title": "Circular RNA circ-ITCH inhibits bladder cancer progression by sponging miR-17/miR-224 and regulating p21, PTEN expression."
+  },
+  {
+   "number": 39,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "33519139",
+   "xml": "10.3748/wjg.v27.i3.240",
+   "med": "10.3748/wjg.v27.i3.240",
+   "title": "Circular RNA AKT3 governs malignant behaviors of esophageal cancer cells by sponging miR-17-5p."
+  },
+  {
+   "number": 40,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "30302813",
+   "xml": "10.1002/jcb.27832",
+   "med": "10.1002/jcb.27832",
+   "title": "miR-17-5p promotes proliferation and epithelial-mesenchymal transition in human osteosarcoma cells by targeting SRC kinase signaling inhibitor 1."
+  },
+  {
+   "number": 41,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "29285218",
+   "xml": "10.18632/oncotarget.20418",
+   "med": "10.18632/oncotarget.20418",
+   "title": "Doxycycline inhibits breast cancer EMT and metastasis through PAR-1/NF-κB/miR-17/E-cadherin pathway."
+  },
+  {
+   "number": 42,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.7150/jca.47553",
+   "pmid": "33391404",
+   "xml": "10.7150/jca.47553",
+   "med": "10.7150/jca.47553",
+   "title": "Shikonin inhibits migration and invasion of triple-negative breast cancer cells by suppressing epithelial-mesenchymal transition via miR-17-5p/PTEN/Akt pathway."
+  },
+  {
+   "number": 43,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "32546833",
+   "xml": "10.1038/s41416-020-0940-5",
+   "med": "10.1038/s41416-020-0940-5",
+   "title": "MicroRNA-17-5p regulates EMT by targeting vimentin in colorectal cancer."
+  },
+  {
+   "number": 44,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "37024636",
+   "xml": "10.1007/s12094-023-03164-y",
+   "med": "10.1007/s12094-023-03164-y",
+   "title": "miR-17-5p slows progression of hepatocellular carcinoma by downregulating TGFβR2."
+  },
+  {
+   "number": 45,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "29953965",
+   "xml": "10.1016/j.biocel.2018.06.007",
+   "med": "10.1016/j.biocel.2018.06.007",
+   "title": "MicroRNA-17 inhibition overcomes chemoresistance and suppresses epithelial-mesenchymal transition through a DEDD-dependent mechanism in gastric cancer."
+  },
+  {
+   "number": 46,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "",
+   "xml": "",
+   "med": "",
+   "title": ""
+  },
+  {
+   "number": 47,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.3389/fonc.2021.605894",
+   "pmid": "34778021",
+   "xml": "10.3389/fonc.2021.605894",
+   "med": "10.3389/fonc.2021.605894",
+   "title": "miR-17-5p and miR-4443 Promote Esophageal Squamous Cell Carcinoma Development by Targeting TIMP2."
+  },
+  {
+   "number": 48,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.32604/or.2025.067182",
+   "pmid": "41425712",
+   "xml": "10.32604/or.2025.067182",
+   "med": "10.32604/or.2025.067182",
+   "title": "Exosomal miR-17 Drives Thyroid Cancer Lung Metastasis via NF-&lt;b&gt;κ&lt;/b&gt;B Activation."
+  },
+  {
+   "number": 49,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.3389/fonc.2020.00526",
+   "pmid": "32426273",
+   "xml": "10.3389/fonc.2020.00526",
+   "med": "10.3389/fonc.2020.00526",
+   "title": "miR-93, miR-373, and miR-17-5p Negatively Regulate the Expression of TBP2 in Lung Cancer."
+  },
+  {
+   "number": 50,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1007/s12672-025-02564-6",
+   "pmid": "40468088",
+   "xml": "10.1007/s12672-025-02564-6",
+   "med": "10.1007/s12672-025-02564-6",
+   "title": "miR-17-5p is highly expressed in patients with lung cancer and promoted lung cancer by targeting SIK1."
+  },
+  {
+   "number": 51,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "31777597",
+   "xml": "10.7150/jca.30757",
+   "med": "10.7150/jca.30757",
+   "title": "Exosomal miR-17-5p promotes angiogenesis in nasopharyngeal carcinoma via targeting BAMBI."
+  },
+  {
+   "number": 52,
+   "page": 13,
+   "origin": "publisher",
+   "crossref": "10.1093/annonc/mdx279",
+   "pmid": "31938022",
+   "xml": "10.1093/annonc/mdx279",
+   "med": "10.1186/s12935-020-1096-3",
+   "title": "Silencing of miR-17-5p suppresses cell proliferation and promotes cell apoptosis by directly targeting PIK3R1 in laryngeal squamous cell carcinoma."
+  },
+  {
+   "number": 53,
+   "page": 13,
+   "origin": "publisher",
+   "crossref": "10.1093/ndtplus/4.s2.52",
+   "pmid": "31934030",
+   "xml": "10.1093/ndtplus/4.s2.52",
+   "med": "",
+   "title": "miR-17-5p promotes proliferation and migration of CAL-27 human tongue squamous cell carcinoma cells involved in autophagy inhibition under hypoxia."
+  },
+  {
+   "number": 54,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "29687841",
+   "xml": "10.26355/eurrev_201804_14712",
+   "med": "10.26355/eurrev_201804_14712",
+   "title": "MiR-17-5p promotes cervical cancer cell proliferation and metastasis by targeting transforming growth factor-β receptor 2."
+  },
+  {
+   "number": 55,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "",
+   "xml": "",
+   "med": "",
+   "title": ""
+  },
+  {
+   "number": 56,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "",
+   "xml": "",
+   "med": "",
+   "title": ""
+  },
+  {
+   "number": 57,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "",
+   "xml": "",
+   "med": "",
+   "title": ""
+  },
+  {
+   "number": 58,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "24586173",
+   "xml": "10.1371/journal.ppat.1003974",
+   "med": "10.1371/journal.ppat.1003974",
+   "title": "The Epstein-Barr virus-encoded microRNA MiR-BART9 promotes tumor metastasis by targeting E-cadherin in nasopharyngeal carcinoma."
+  },
+  {
+   "number": 59,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "20591150",
+   "xml": "10.1186/1471-2407-10-341",
+   "med": "10.1186/1471-2407-10-341",
+   "title": "Insulin-like growth factor II mRNA binding protein 3 (IMP3) is overexpressed in prostate cancer and correlates with higher Gleason scores."
+  },
+  {
+   "number": 60,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "",
+   "xml": "",
+   "med": "",
+   "title": ""
+  },
+  {
+   "number": 61,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "",
+   "xml": "",
+   "med": "",
+   "title": ""
+  },
+  {
+   "number": 62,
+   "page": 13,
+   "origin": "publisher",
+   "crossref": "10.3390/medsci7030041",
+   "pmid": "27774777",
+   "xml": "10.3390/medsci7030041",
+   "med": "10.1002/cam4.863",
+   "title": "MiR-17-5p promotes cancer cell proliferation and tumorigenesis in nasopharyngeal carcinoma by targeting p21."
+  },
+  {
+   "number": 63,
+   "page": 13,
+   "origin": "publisher",
+   "crossref": "10.1002/9780471740360.ebs0209",
+   "pmid": "35154459",
+   "xml": "10.1002/9780471740360.ebs0209",
+   "med": "10.7150/jca.65614",
+   "title": "miR-17-5p promotes the invasion and migration of colorectal cancer by regulating HSPB2."
+  },
+  {
+   "number": 64,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "29367070",
+   "xml": "10.1016/j.tranon.2017.12.012",
+   "med": "10.1016/j.tranon.2017.12.012",
+   "title": "Circulating Exosomal miR-17-5p and miR-92a-3p Predict Pathologic Stage and Grade of Colorectal Cancer."
+  },
+  {
+   "number": 65,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1093/carcin/bgv112",
+   "pmid": "26233958",
+   "xml": "10.1093/carcin/bgv112",
+   "med": "10.1093/carcin/bgv112",
+   "title": "MiR-17-92 cluster promotes hepatocarcinogenesis."
+  },
+  {
+   "number": 66,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "27307751",
+   "xml": "10.2147/ott.s96561",
+   "med": "10.2147/ott.s96561",
+   "title": "MicroRNA-200b acts as a tumor suppressor in osteosarcoma via targeting ZEB1."
+  },
+  {
+   "number": 67,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "15944709",
+   "xml": "10.1038/nature03677",
+   "med": "10.1038/nature03677",
+   "title": "c-Myc-regulated microRNAs modulate E2F1 expression."
+  },
+  {
+   "number": 68,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "22267003",
+   "xml": "10.1590/s0100-879x2012007500007",
+   "med": "10.1590/s0100-879x2012007500007",
+   "title": "The miR-17-92 cluster regulates FOG-2 expression and inhibits proliferation of mouse embryonic cardiomyocytes."
+  },
+  {
+   "number": 69,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1016/j.cell.2008.04.001",
+   "pmid": "18423194",
+   "xml": "10.1016/j.cell.2008.04.001",
+   "med": "10.1016/j.cell.2008.04.001",
+   "title": "miRiad roles for the miR-17-92 cluster in development and disease."
+  },
+  {
+   "number": 70,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1056/nejmra072067",
+   "pmid": "18337604",
+   "xml": "10.1056/nejmra072067",
+   "med": "10.1056/nejmra072067",
+   "title": "Epigenetics in cancer."
+  },
+  {
+   "number": 71,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "26637808",
+   "xml": "10.18632/oncotarget.6446",
+   "med": "10.18632/oncotarget.6446",
+   "title": "Long non-coding RNAs in colorectal cancer."
+  },
+  {
+   "number": 72,
+   "page": 13,
+   "origin": "crossref",
+   "crossref": "10.1126/scitranslmed.aax7533",
+   "pmid": "31894106",
+   "xml": "10.1126/scitranslmed.aax7533",
+   "med": "10.1126/scitranslmed.aax7533",
+   "title": "Circulating tumor DNA methylation profiles enable early diagnosis, prognosis prediction, and screening for colorectal cancer."
+  },
+  {
+   "number": 73,
+   "page": 13,
+   "origin": "",
+   "crossref": "",
+   "pmid": "21755477",
+   "xml": "10.1007/978-1-4419-7823-3_10",
+   "med": "10.1007/978-1-4419-7823-3_10",
+   "title": "Properties of the Regulatory RNA-Binding Protein HuR and its Role in Controlling miRNA Repression."
+  },
+  {
+   "number": 74,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "28560387",
+   "xml": "10.3892/or.2017.5664",
+   "med": "10.3892/or.2017.5664",
+   "title": "Reciprocal antagonistic regulation of N-myc mRNA by miR‑17 and the neuronal-specific RNA-binding protein HuD."
+  },
+  {
+   "number": 75,
+   "page": 14,
+   "origin": "publisher",
+   "crossref": "10.1158/diag-10-pl4-2",
+   "pmid": "20406979",
+   "xml": "10.1158/diag-10-pl4-2",
+   "med": "10.1158/0008-5472.can-09-3268",
+   "title": "The miR-17-92 microRNA polycistron regulates MLL leukemia stem cell potential by modulating p21 expression."
+  },
+  {
+   "number": 76,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "35352515",
+   "xml": "10.33594/000000507",
+   "med": "10.33594/000000507",
+   "title": "Human Antigen R (HuR) Facilitates miR-19 Synthesis and Affects Cellular Kinetics in Papillary Thyroid Cancer."
+  },
+  {
+   "number": 77,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "24989082",
+   "xml": "10.1111/cas.12479",
+   "med": "10.1111/cas.12479",
+   "title": "SS18-SSX-regulated miR-17 promotes tumor growth of synovial sarcoma by inhibiting p21WAF1/CIP1."
+  },
+  {
+   "number": 78,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "23333058",
+   "xml": "10.1016/j.ejca.2012.12.017",
+   "med": "10.1016/j.ejca.2012.12.017",
+   "title": "miR-17-5p/20a are important markers for gastric cancer and murine double minute 2 participates in their functional regulation."
+  },
+  {
+   "number": 79,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1016/j.prp.2024.155638",
+   "pmid": "39388743",
+   "xml": "10.1016/j.prp.2024.155638",
+   "med": "10.1016/j.prp.2024.155638",
+   "title": "miR-17-5p/STAT3/H19: A novel regulatory axis tuning ULBP2 expression in young breast cancer patients."
+  },
+  {
+   "number": 80,
+   "page": 14,
+   "origin": "publisher",
+   "crossref": "10.3389/fonc.2022.1059513",
+   "pmid": "29455644",
+   "xml": "10.3389/fonc.2022.1059513",
+   "med": "10.1186/s12943-018-0781-5",
+   "title": "miR-19b enhances proliferation and apoptosis resistance via the EGFR signaling pathway by targeting PP2A and BIM in non-small cell lung cancer."
+  },
+  {
+   "number": 81,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "30038670",
+   "xml": "10.1177/1758835918786451",
+   "med": "10.1177/1758835918786451",
+   "title": "CDK4/6 inhibition in breast cancer: current practice and future directions."
+  },
+  {
+   "number": 82,
+   "page": 14,
+   "origin": "publisher",
+   "crossref": "10.1134/s1990747809010012",
+   "pmid": "18695042",
+   "xml": "10.1134/s1990747809010012",
+   "med": "10.1083/jcb.200801079",
+   "title": "A cyclin D1/microRNA 17/20 regulatory feedback loop in control of breast cancer cell proliferation."
+  },
+  {
+   "number": 83,
+   "page": 14,
+   "origin": "publisher",
+   "crossref": "10.1111/tbj.13718",
+   "pmid": "33654431",
+   "xml": "10.1111/tbj.13718",
+   "med": "10.2147/cmar.s298236",
+   "title": "Silencing of LncRNA SNHG16 Downregulates Cyclin D1 (CCND1) to Abrogate Malignant Phenotypes in Oral Squamous Cell Carcinoma (OSCC) Through Upregulating miR-17-5p."
+  },
+  {
+   "number": 84,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1186/s12885-021-08812-6",
+   "pmid": "34598688",
+   "xml": "10.1186/s12885-021-08812-6",
+   "med": "10.1186/s12885-021-08812-6",
+   "title": "miR-17-5p drives G2/M-phase accumulation by directly targeting CCNG2 and is related to recurrence of head and neck squamous cell carcinoma."
+  },
+  {
+   "number": 85,
+   "page": 14,
+   "origin": "publisher",
+   "crossref": "10.2139/ssrn.5049476",
+   "pmid": "29042983",
+   "xml": "10.2139/ssrn.5049476",
+   "med": "10.3892/etm.2017.5013",
+   "title": "MicroRNA-17 downregulates expression of the PTEN gene to promote the occurrence and development of adenomyosis."
+  },
+  {
+   "number": 86,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "29351283",
+   "xml": "10.1371/journal.pone.0190515",
+   "med": "10.1371/journal.pone.0190515",
+   "title": "Decreased MiR-17 in glioma cells increased cell viability and migration by increasing the expression of Cyclin D1, p-Akt and Akt."
+  },
+  {
+   "number": 87,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.3389/fgene.2019.00525",
+   "pmid": "31191623",
+   "xml": "10.3389/fgene.2019.00525",
+   "med": "10.3389/fgene.2019.00525",
+   "title": "The Wnt/β-Catenin/LEF1 Pathway Promotes Cell Proliferation at Least in Part Through Direct Upregulation of miR-17-92 Cluster."
+  },
+  {
+   "number": 88,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.18632/oncotarget.6447",
+   "pmid": "26637809",
+   "xml": "10.18632/oncotarget.6447",
+   "med": "10.18632/oncotarget.6447",
+   "title": "MicroRNA-17-5p-activated Wnt/β-catenin pathway contributes to the progression of liver fibrosis."
+  },
+  {
+   "number": 89,
+   "page": 14,
+   "origin": "publisher",
+   "crossref": "10.1016/j.ajp.2026.104957",
+   "pmid": "35116852",
+   "xml": "10.1016/j.ajp.2026.104957",
+   "med": "10.21037/tcr.2019.06.20",
+   "title": "LncRNA-MIR17HG mediated upregulation of miR-17 and miR-18a promotes colon cancer progression via activating Wnt/β-catenin signaling."
+  },
+  {
+   "number": 90,
+   "page": 14,
+   "origin": "publisher",
+   "crossref": "10.1007/978-90-481-9751-4_100232",
+   "pmid": "34014023",
+   "xml": "10.1007/978-90-481-9751-4_100232",
+   "med": "10.1002/tox.23280",
+   "title": "MiR-17-5p downregulation alleviates apoptosis and fibrosis in high glucose-induced human mesangial cells through inactivation of Wnt/β-catenin signaling by targeting KIF23."
+  },
+  {
+   "number": 91,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "32096172",
+   "xml": "10.26355/eurrev_202002_20160",
+   "med": "10.26355/eurrev_202002_20160",
+   "title": "MiR-19 enhances pancreatic cancer progression by targeting PTEN through PI3K/AKT signaling pathway."
+  },
+  {
+   "number": 92,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "28534966",
+   "xml": "10.3892/ijo.2017.3999",
+   "med": "10.3892/ijo.2017.3999",
+   "title": "MicroRNA-92a promotes epithelial-mesenchymal transition through activation of PTEN/PI3K/AKT signaling pathway in non-small cell lung cancer metastasis."
+  },
+  {
+   "number": 93,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "35110471",
+   "xml": "10.2131/jts.47.61",
+   "med": "10.2131/jts.47.61",
+   "title": "Ferulic acid regulates miR-17/PTEN axis to inhibit LPS-induced pulmonary microvascular endothelial cells apoptosis through activation of PI3K/Akt pathway."
+  },
+  {
+   "number": 94,
+   "page": 14,
+   "origin": "publisher",
+   "crossref": "10.1098/rsif.2020.0251",
+   "pmid": "30302796",
+   "xml": "10.1098/rsif.2020.0251",
+   "med": "10.1002/jcb.27770",
+   "title": "Long noncoding RNA HOTAIRM1 inhibits cell progression by regulating miR-17-5p/ PTEN axis in gastric cancer."
+  },
+  {
+   "number": 95,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "30024601",
+   "xml": "10.26355/eurrev_201807_15405",
+   "med": "10.26355/eurrev_201807_15405",
+   "title": "Long non-coding RNA NEAT1 promotes viability and migration of gastric cancer cell lines through up-regulation of microRNA-17."
+  },
+  {
+   "number": 96,
+   "page": 14,
+   "origin": "publisher",
+   "crossref": "10.1016/j.bbrc.2025.151361",
+   "pmid": "27291152",
+   "xml": "10.1016/j.bbrc.2025.151361",
+   "med": "10.1016/j.bbrc.2016.06.034",
+   "title": "miR-18a promotes cell proliferation of esophageal squamous cell carcinoma cells by increasing cylin D1 via regulating PTEN-PI3K-AKT-mTOR signaling axis."
+  },
+  {
+   "number": 97,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1080/00207454.2020.1806836",
+   "pmid": "32762281",
+   "xml": "10.1080/00207454.2020.1806836",
+   "med": "10.1080/00207454.2020.1806836",
+   "title": "MiR-17-5p inhibits cerebral hypoxia/reoxygenationinjury by targeting PTEN through regulation of PI3K/AKT/mTOR signaling pathway."
+  },
+  {
+   "number": 98,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "29641255",
+   "xml": "10.1089/cbr.2017.2386",
+   "med": "10.1089/cbr.2017.2386",
+   "title": "MiR-17 Regulates Prostate Cancer Cell Proliferation and Apoptosis Through Inhibiting JAK-STAT3 Signaling Pathway."
+  },
+  {
+   "number": 99,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1016/j.bcp.2021.114575",
+   "pmid": "33887260",
+   "xml": "10.1016/j.bcp.2021.114575",
+   "med": "10.1016/j.bcp.2021.114575",
+   "title": "Berberine suppresses bladder cancer cell proliferation by inhibiting JAK1-STAT3 signaling via upregulation of miR-17-5p."
+  },
+  {
+   "number": 100,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "34396444",
+   "xml": "10.3892/mmr.2021.12349",
+   "med": "10.3892/mmr.2021.12349",
+   "title": "Cucurbitacin B enhances apoptosis in gefitinib resistant non‑small cell lung cancer by modulating the miR‑17‑5p/STAT3 axis."
+  },
+  {
+   "number": 101,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1186/s12871-022-01661-1",
+   "pmid": "35488217",
+   "xml": "10.1186/s12871-022-01661-1",
+   "med": "10.1186/s12871-022-01661-1",
+   "title": "Dexmedetomidine attenuates oxygen-glucose deprivation/ reperfusion-induced inflammation through the miR-17-5p/ TLR4/ NF-κB axis."
+  },
+  {
+   "number": 102,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1016/j.ecoenv.2023.115356",
+   "pmid": "37591128",
+   "xml": "10.1016/j.ecoenv.2023.115356",
+   "med": "10.1016/j.ecoenv.2023.115356",
+   "title": "Microglia-derived exosomal circZNRF1 alleviates paraquat-induced neuronal cell damage via miR-17-5p."
+  },
+  {
+   "number": 103,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1016/j.prp.2019.152512",
+   "pmid": "31296440",
+   "xml": "10.1016/j.prp.2019.152512",
+   "med": "10.1016/j.prp.2019.152512",
+   "title": "miR-17 regulates the proliferation and apoptosis of endothelial cells in coronary heart disease via targeting insulin-like-growth factor 1."
+  },
+  {
+   "number": 104,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "30816540",
+   "xml": "10.3892/mmr.2019.9973",
+   "med": "10.3892/mmr.2019.9973",
+   "title": "miR‑17‑5p regulates the proliferation and apoptosis of human trabecular meshwork cells by targeting phosphatase and tensin homolog."
+  },
+  {
+   "number": 105,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1186/s12935-020-1096-3",
+   "pmid": "31938022",
+   "xml": "10.1186/s12935-020-1096-3",
+   "med": "10.1186/s12935-020-1096-3",
+   "title": "Silencing of miR-17-5p suppresses cell proliferation and promotes cell apoptosis by directly targeting PIK3R1 in laryngeal squamous cell carcinoma."
+  },
+  {
+   "number": 106,
+   "page": 14,
+   "origin": "publisher",
+   "crossref": "10.1136/annrheumdis-2020-eular.6588",
+   "pmid": "25435430",
+   "xml": "10.1136/annrheumdis-2020-eular.6588",
+   "med": "10.1016/j.cellsig.2014.11.023",
+   "title": "MiR-16 targets Bcl-2 in paclitaxel-resistant lung cancer cells and overexpression of miR-16 along with miR-17 causes unprecedented sensitivity by simultaneously modulating autophagy and apoptosis."
+  },
+  {
+   "number": 107,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1371/journal.pone.0002236",
+   "pmid": "18493594",
+   "xml": "10.1371/journal.pone.0002236",
+   "med": "10.1371/journal.pone.0002236",
+   "title": "Antagomir-17-5p abolishes the growth of therapy-resistant neuroblastoma through p21 and BIM."
+  },
+  {
+   "number": 108,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1038/onc.2015.517",
+   "pmid": "26804174",
+   "xml": "10.1038/onc.2015.517",
+   "med": "10.1038/onc.2015.517",
+   "title": "Splicing regulator SLU7 preserves survival of hepatocellular carcinoma cells and other solid tumors via oncogenic miR-17-92 cluster expression."
+  },
+  {
+   "number": 109,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.3390/ijms21093233",
+   "pmid": "32370233",
+   "xml": "10.3390/ijms21093233",
+   "med": "10.3390/ijms21093233",
+   "title": "Mechanisms of Multidrug Resistance in Cancer Chemotherapy."
+  },
+  {
+   "number": 110,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1016/j.drup.2021.100796",
+   "pmid": "34953682",
+   "xml": "10.1016/j.drup.2021.100796",
+   "med": "10.1016/j.drup.2021.100796",
+   "title": "Anticancer drug resistance: An update and perspective."
+  },
+  {
+   "number": 111,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1038/s41598-025-17371-w",
+   "pmid": "40883483",
+   "xml": "10.1038/s41598-025-17371-w",
+   "med": "10.1038/s41598-025-17371-w",
+   "title": "MicroRNAs as prognostic and predictive biomarkers among chronic myeloid leukemia patients in Addis Ababa, Ethiopia."
+  },
+  {
+   "number": 112,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1038/nrd4140",
+   "pmid": "24172333",
+   "xml": "10.1038/nrd4140",
+   "med": "10.1038/nrd4140",
+   "title": "MicroRNAs and other non-coding RNAs as targets for anticancer drug development."
+  },
+  {
+   "number": 113,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1186/s40709-015-0035-2",
+   "pmid": "26500892",
+   "xml": "10.1186/s40709-015-0035-2",
+   "med": "10.1186/s40709-015-0035-2",
+   "title": "MicroRNA-17-5p induces drug resistance and invasion of ovarian carcinoma cells by targeting PTEN signaling."
+  },
+  {
+   "number": 114,
+   "page": 14,
+   "origin": "publisher",
+   "crossref": "10.1016/b978-0-323-99967-0.00255-6",
+   "pmid": "24872388",
+   "xml": "10.1016/b978-0-323-99967-0.00255-6",
+   "med": "10.1158/0008-5472.can-13-1748",
+   "title": "Inhibition of miR-17 and miR-20a by oridonin triggers apoptosis and reverses chemoresistance by derepressing BIM-S."
+  },
+  {
+   "number": 115,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.3390/ijms14023802",
+   "pmid": "23396109",
+   "xml": "10.3390/ijms14023802",
+   "med": "10.3390/ijms14023802",
+   "title": "Downregulation of miR-17&#126;92 Expression Increase Paclitaxel Sensitivity in Human Ovarian Carcinoma SKOV3-TR30 Cells via BIM Instead of PTEN."
+  },
+  {
+   "number": 116,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "21444672",
+   "xml": "10.1158/0008-5472.can-10-3647",
+   "med": "10.1158/0008-5472.can-10-3647",
+   "title": "STAT3 mediates resistance to MEK inhibitor through microRNA miR-17."
+  },
+  {
+   "number": 117,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "31233193",
+   "xml": "10.3892/or.2019.7191",
+   "med": "10.3892/or.2019.7191",
+   "title": "Role of microRNAs in glucocorticoid‑resistant B‑cell precursor acute lymphoblastic leukemia."
+  },
+  {
+   "number": 118,
+   "page": 14,
+   "origin": "publisher",
+   "crossref": "10.1016/j.joi.2024.101540",
+   "pmid": "24722426",
+   "xml": "10.1016/j.joi.2024.101540",
+   "med": "10.1371/journal.pone.0094639",
+   "title": "MiRNA 17 family regulates cisplatin-resistant and metastasis by targeting TGFbetaR2 in NSCLC."
+  },
+  {
+   "number": 119,
+   "page": 14,
+   "origin": "publisher",
+   "crossref": "10.1016/j.heliyon.2023.e18010",
+   "pmid": "28178677",
+   "xml": "10.1016/j.heliyon.2023.e18010",
+   "med": "10.18632/oncotarget.15023",
+   "title": "The miR-17-92 cluster as a potential biomarker for the early diagnosis of gastric cancer: evidence and literature review."
+  },
+  {
+   "number": 120,
+   "page": 14,
+   "origin": "publisher",
+   "crossref": "10.1136/gutjnl-2021-324622",
+   "pmid": "19201770",
+   "xml": "10.1136/gutjnl-2021-324622",
+   "med": "10.1136/gut.2008.167817",
+   "title": "Differential expression of microRNAs in plasma of patients with colorectal cancer: a potential marker for colorectal cancer screening."
+  },
+  {
+   "number": 121,
+   "page": 14,
+   "origin": "publisher",
+   "crossref": "10.3748/wjg.v20.i12.3265",
+   "pmid": "24696609",
+   "xml": "10.3748/wjg.v20.i12.3265",
+   "med": "10.3748/wjg.v20.i12.3265",
+   "title": "Liquid biopsy of gastric cancer patients: circulating tumor cells and cell-free nucleic acids."
+  },
+  {
+   "number": 122,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1038/bjc.2011.453",
+   "pmid": "22045190",
+   "xml": "10.1038/bjc.2011.453",
+   "med": "10.1038/bjc.2011.453",
+   "title": "Novel diagnostic value of circulating miR-18a in plasma of patients with pancreatic cancer."
+  },
+  {
+   "number": 123,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1038/bjc.2013.148",
+   "pmid": "23579215",
+   "xml": "10.1038/bjc.2013.148",
+   "med": "10.1038/bjc.2013.148",
+   "title": "Clinical impact of circulating miR-18a in plasma of patients with oesophageal squamous cell carcinoma."
+  },
+  {
+   "number": 124,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "20049626",
+   "xml": "10.1007/s11010-009-0380-2",
+   "med": "10.1007/s11010-009-0380-2",
+   "title": "Regulating A549 cells growth by ASO inhibiting miRNA expression."
+  },
+  {
+   "number": 125,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1186/s12943-020-01184-8",
+   "pmid": "32188489",
+   "xml": "10.1186/s12943-020-01184-8",
+   "med": "10.1186/s12943-020-01184-8",
+   "title": "CircLONP2 enhances colorectal carcinoma invasion and metastasis through modulating the maturation and exosomal dissemination of microRNA-17."
+  },
+  {
+   "number": 126,
+   "page": 14,
+   "origin": "publisher",
+   "crossref": "10.1016/0378-8741(88)90253-x",
+   "pmid": "29997223",
+   "xml": "10.1016/0378-8741(88)90253-x",
+   "med": "10.1182/blood-2018-03-836601",
+   "title": "Therapeutic vulnerability of multiple myeloma to MIR17PTi, a first-in-class inhibitor of pri-miR-17-92."
+  },
+  {
+   "number": 127,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "33122430",
+   "xml": "10.1073/pnas.2015026117",
+   "med": "10.1073/pnas.2015026117",
+   "title": "Human Argonaute2 and Argonaute3 are catalytically activated by different lengths of guide RNA."
+  },
+  {
+   "number": 128,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "19064005",
+   "xml": "10.1016/j.bbagrm.2008.11.004",
+   "med": "10.1016/j.bbagrm.2008.11.004",
+   "title": "Stable Argonaute2 overexpression differentially regulates microRNA production."
+  },
+  {
+   "number": 129,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1038/s41598-023-36996-3",
+   "pmid": "37328606",
+   "xml": "10.1038/s41598-023-36996-3",
+   "med": "10.1038/s41598-023-36996-3",
+   "title": "Regulation of microRNA expression by the adaptor protein GRB2."
+  },
+  {
+   "number": 130,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1038/cddis.2013.452",
+   "pmid": "24263100",
+   "xml": "10.1038/cddis.2013.452",
+   "med": "10.1038/cddis.2013.452",
+   "title": "Argonaute 2 sustains the gene expression program driving human monocytic differentiation of acute myeloid leukemia cells."
+  },
+  {
+   "number": 131,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1038/s41419-023-05670-x",
+   "pmid": "36810285",
+   "xml": "10.1038/s41419-023-05670-x",
+   "med": "10.1038/s41419-023-05670-x",
+   "title": "METTL14-dependent maturation of pri-miR-17 regulates mitochondrial homeostasis and induces chemoresistance in colorectal cancer."
+  },
+  {
+   "number": 132,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "31233201",
+   "xml": "10.3892/or.2019.7197",
+   "med": "10.3892/or.2019.7197",
+   "title": "let‑7 and miR‑17 promote self‑renewal and drive gefitinib resistance in non‑small cell lung cancer."
+  },
+  {
+   "number": 133,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "29950859",
+   "xml": "10.2147/ott.s150340",
+   "med": "10.2147/ott.s150340",
+   "title": "Prognostic value of miR-17-5p in cancers: a meta-analysis."
+  },
+  {
+   "number": 134,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "38050664",
+   "xml": "10.1111/cas.16027",
+   "med": "10.1111/cas.16027",
+   "title": "miR-17-92 cluster-BTG2 axis regulates B-cell receptor signaling in mantle cell lymphoma."
+  },
+  {
+   "number": 135,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "33609405",
+   "xml": "10.1002/ijc.33528",
+   "med": "10.1002/ijc.33528",
+   "title": "miR-17-3p promotes the proliferation of multiple myeloma cells by downregulating P21 expression through LMLN inhibition."
+  },
+  {
+   "number": 136,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1038/ng1855",
+   "pmid": "16878133",
+   "xml": "10.1038/ng1855",
+   "med": "10.1038/ng1855",
+   "title": "Augmentation of tumor angiogenesis by a Myc-activated microRNA cluster."
+  },
+  {
+   "number": 137,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1093/humrep/der025",
+   "pmid": "21335415",
+   "xml": "10.1093/humrep/der025",
+   "med": "10.1093/humrep/der025",
+   "title": "microRNAs expression in endometriosis and their relation to angiogenic factors."
+  },
+  {
+   "number": 138,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.1016/j.canlet.2008.04.045",
+   "pmid": "18583030",
+   "xml": "10.1016/j.canlet.2008.04.045",
+   "med": "10.1016/j.canlet.2008.04.045",
+   "title": "Down regulation of c-Myc and induction of an angiogenesis inhibitor, thrombospondin-1, by 5-FU in human colon cancer KM12C cells."
+  },
+  {
+   "number": 139,
+   "page": 14,
+   "origin": "",
+   "crossref": "",
+   "pmid": "39980444",
+   "xml": "10.1080/03079457.2025.2470754",
+   "med": "10.1080/03079457.2025.2470754",
+   "title": "CircITSN2-miR-17-5p/20a-5p/20b-5p-&lt;i&gt;PD-L1&lt;/i&gt; regulatory network is a potential molecular mechanism of &lt;i&gt;PD-L1&lt;/i&gt; gene involving in immune response to IBDV."
+  },
+  {
+   "number": 140,
+   "page": 14,
+   "origin": "crossref",
+   "crossref": "10.3390/cancers13174401",
+   "pmid": "34503211",
+   "xml": "10.3390/cancers13174401",
+   "med": "10.3390/cancers13174401",
+   "title": "Integrated mRNA and miRNA Transcriptomic Analyses Reveals Divergent Mechanisms of Sunitinib Resistance in Clear Cell Renal Cell Carcinoma (ccRCC)."
+  },
+  {
+   "number": 141,
+   "page": 15,
+   "origin": "crossref",
+   "crossref": "10.1016/j.prp.2023.154579",
+   "pmid": "37301086",
+   "xml": "10.1016/j.prp.2023.154579",
+   "med": "10.1016/j.prp.2023.154579",
+   "title": "Let-7a/cMyc/CCAT1/miR-17-5p Circuit Re-sensitizes Atezolizumab Resistance in Triple Negative Breast Cancer through Modulating PD-L1."
+  },
+  {
+   "number": 142,
+   "page": 15,
+   "origin": "crossref",
+   "crossref": "10.18632/oncotarget.15213",
+   "pmid": "28199980",
+   "xml": "10.18632/oncotarget.15213",
+   "med": "10.18632/oncotarget.15213",
+   "title": "PD-L1 up-regulation in melanoma increases disease aggressiveness and is mediated through miR-17-5p."
+  },
+  {
+   "number": 143,
+   "page": 15,
+   "origin": "publisher",
+   "crossref": "10.1016/j.jecm.2014.02.012",
+   "pmid": "34610219",
+   "xml": "10.1016/j.jecm.2014.02.012",
+   "med": "10.17219/acem/138624",
+   "title": "lncRNA PSMA3-AS1 promotes the progression of non-small cell lung cancer through targeting miR-17-5p/PD-L1."
+  },
+  {
+   "number": 144,
+   "page": 15,
+   "origin": "crossref",
+   "crossref": "10.3389/fonc.2024.1341056",
+   "pmid": "39525623",
+   "xml": "10.3389/fonc.2024.1341056",
+   "med": "10.3389/fonc.2024.1341056",
+   "title": "Identification of lncRNA dual targeting PD-L1 and PD-L2 as a novel prognostic predictor for gastric cancer."
+  },
+  {
+   "number": 145,
+   "page": 15,
+   "origin": "crossref",
+   "crossref": "10.1038/s41420-022-00919-4",
+   "pmid": "35461336",
+   "xml": "10.1038/s41420-022-00919-4",
+   "med": "10.1038/s41420-022-00919-4",
+   "title": "Tumor stem cell-derived exosomal microRNA-17-5p inhibits anti-tumor immunity in colorectal cancer via targeting SPOP and overexpressing PD-L1."
+  },
+  {
+   "number": 146,
+   "page": 15,
+   "origin": "",
+   "crossref": "",
+   "pmid": "25594054",
+   "xml": "10.18632/oncoscience.69",
+   "med": "10.18632/oncoscience.69",
+   "title": "MicroRNA-17 inhibits tumor growth by stimulating T-cell mediated host immune response."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src https://www.ebi.ac.uk; base-uri 'none'; form-action 'none'">
+<title>Check a reference · Citation Jenga</title>
+<style>/*SHARED*/
+.paired{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.paired article{margin:0;padding:20px}
+.paired article:last-child{background:#ffe9bf0a}
+label input,select{display:block;width:100%;margin:5px 0 12px}
+#status{color:var(--gold);margin:20px 0 10px}
+#examples{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+#examples button{font-size:14px}button[aria-pressed=true]{color:black;background:var(--gold)}
+#story{margin:14px 0}
+#story a{display:block}
+#records p{font-size:14px}
+@media(max-width:650px){.paired{grid-template-columns:minmax(0,1fr)}}
+</style><main>
+<nav><a href="./paths.html">← Citation paths</a><a href="./lab.html#bibliography">Data review →</a><a href="./tools.html">All tools →</a></nav>
+<h1>One reference.<br>Two different papers?</h1>
+<p><a href="./batch.html">Check a whole bibliography offline →</a></p>
+<p>A reference can name one paper and link to another. Follow its PubMed ID and DOI separately before assigning a correction or retraction.</p>
+<p><a href="./review.html">Follow the 146 references in one review →</a></p><div id="examples"></div><div id="story"></div>
+<div class="paired">
+<label>PubMed ID<input id="pmid" autocomplete="off" inputmode="numeric"></label>
+<label>DOI<input id="doi" autocomplete="off" spellcheck="false"></label>
+</div>
+<div class="flex"><button id="check">Check both IDs online</button><button id="clear">Clear</button></div>
+<h2 id="status" role="status"></h2>
+<div class="paired" id="records"></div>
+<p id="summary"></p>
+<details><summary>Choose a reference from a JATS XML file</summary>
+<p>The file stays on this device. Only the selected pair of identifiers goes to Europe PMC when you click the online check. For sensitive work, use public identifiers only.</p>
+<input id="upload" type="file" accept=".xml" aria-label="Open local JATS">
+<p id="report" role="status"></p><select aria-label="Reference to check" id="refs" hidden></select>
+</details>
+<p>Examples use a saved Europe PMC snapshot from 31 December 2026. An online check requests two MED records. Missing or ambiguous results stay open. Status labels apply to their own records. Matching identifiers alone cannot verify a claim.</p>
+</main><script>/*IDENTITY*/</script></html>

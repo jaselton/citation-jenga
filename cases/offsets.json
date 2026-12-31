@@ -1,0 +1,731 @@
+{
+ "rows": [
+  {
+   "row": 1,
+   "label": "lncRNAs",
+   "skip": true,
+   "reason": "No structured marker"
+  },
+  {
+   "row": 2,
+   "label": "LINC00152",
+   "printed": 39,
+   "doi": "10.1007/978-1-4939-6524-3_1",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 3,
+   "label": "HOTAIR",
+   "printed": 53,
+   "doi": "10.1186/s12943-018-0874-1",
+   "hits": [
+    {
+     "n": 52,
+     "doi": "10.1002/jcb.26901"
+    }
+   ],
+   "offset": -1,
+   "page": 6
+  },
+  {
+   "row": 4,
+   "label": "DKFZP434K028,RPL34-AS1",
+   "printed": 47,
+   "doi": "10.3892/or.2014.3052",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 5,
+   "label": "LINC01133",
+   "printed": 54,
+   "doi": "10.1159/000495499",
+   "hits": [
+    {
+     "n": 53,
+     "doi": "10.1186/s12943-018-0874-1"
+    }
+   ],
+   "offset": -1,
+   "page": 6
+  },
+  {
+   "row": 6,
+   "label": "XLOC_006753",
+   "printed": 55,
+   "doi": "10.1080/15476286.2019.1709296",
+   "hits": [
+    {
+     "n": 54,
+     "doi": "10.1159/000495499"
+    }
+   ],
+   "offset": -1,
+   "page": 6
+  },
+  {
+   "row": 7,
+   "label": "lncR-D63785",
+   "printed": 56,
+   "doi": "10.1007/s00432-017-2361-2",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 8,
+   "label": "ZFAS1",
+   "printed": 57,
+   "doi": "10.1016/j.cca.2019.10.047",
+   "hits": [
+    {
+     "n": 56,
+     "doi": "10.1007/s00432-017-2361-2"
+    }
+   ],
+   "offset": -1,
+   "page": 6
+  },
+  {
+   "row": 9,
+   "label": "Lnc-GNAQ-6:1",
+   "printed": 58,
+   "doi": "10.2147/OTT.S253600",
+   "hits": [
+    {
+     "n": 57,
+     "doi": "10.1016/j.cca.2019.10.047"
+    }
+   ],
+   "offset": -1,
+   "page": 6
+  },
+  {
+   "row": 10,
+   "label": "lncSLC2A12-10:1",
+   "printed": 59,
+   "doi": "10.1186/s40659-020-00283-6",
+   "hits": [
+    {
+     "n": 58,
+     "doi": "10.2147/OTT.S253600"
+    }
+   ],
+   "offset": -1,
+   "page": 6
+  },
+  {
+   "row": 11,
+   "label": "LINC00483",
+   "printed": 60,
+   "doi": "10.1016/j.omtn.2018.05.024",
+   "hits": [
+    {
+     "n": 59,
+     "doi": "10.1186/s40659-020-00283-6"
+    }
+   ],
+   "offset": -1,
+   "page": 6
+  },
+  {
+   "row": 12,
+   "label": "lncRNA HCP5",
+   "printed": 62,
+   "doi": "10.1080/21655979.2021.1983276",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 13,
+   "label": "LINC00240",
+   "printed": 63,
+   "doi": "10.1080/21655979.2021.1953210",
+   "hits": [
+    {
+     "n": 62,
+     "doi": "10.1080/21655979.2021.1983276"
+    }
+   ],
+   "offset": -1,
+   "page": 6
+  },
+  {
+   "row": 14,
+   "label": "LINC01320",
+   "printed": 64,
+   "doi": "10.1080/21655979.2021.2012620",
+   "hits": [
+    {
+     "n": 63,
+     "doi": "10.1080/21655979.2021.1953210"
+    }
+   ],
+   "offset": -1,
+   "page": 6
+  },
+  {
+   "row": 15,
+   "label": "CERS6-AS1",
+   "printed": 65,
+   "doi": "10.1080/21655979.2021.1940611",
+   "hits": [
+    {
+     "n": 64,
+     "doi": "10.1080/21655979.2021.2012620"
+    }
+   ],
+   "offset": -1,
+   "page": 6
+  },
+  {
+   "row": 16,
+   "label": "LINC00511",
+   "printed": 66,
+   "doi": "10.1080/21655979.2021.1971503",
+   "hits": [
+    {
+     "n": 65,
+     "doi": "10.1080/21655979.2021.1940611"
+    }
+   ],
+   "offset": -1,
+   "page": 6
+  },
+  {
+   "row": 17,
+   "label": "PCED1B-AS1",
+   "printed": 67,
+   "doi": "10.1080/21655979.2021.1924554",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 18,
+   "label": "LINC00649",
+   "printed": 68,
+   "doi": "10.1080/21655979.2021.2001168",
+   "hits": [
+    {
+     "n": 67,
+     "doi": "10.1080/21655979.2021.1924554"
+    }
+   ],
+   "offset": -1,
+   "page": 6
+  },
+  {
+   "row": 19,
+   "label": "NR2F1-AS1",
+   "printed": 69,
+   "doi": "10.1080/21655979.2021.1922329",
+   "hits": [
+    {
+     "n": 68,
+     "doi": "10.1080/21655979.2021.2001168"
+    }
+   ],
+   "offset": -1,
+   "page": 6
+  },
+  {
+   "row": 20,
+   "label": "AL139002.1",
+   "printed": 70,
+   "doi": "10.1080/21655979.2021.1876320",
+   "hits": [
+    {
+     "n": 69,
+     "doi": "10.1080/21655979.2021.1922329"
+    }
+   ],
+   "offset": -1,
+   "page": 6
+  },
+  {
+   "row": 21,
+   "label": "LINC00265",
+   "printed": 71,
+   "doi": "10.1080/21655979.2021.1944019",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 22,
+   "label": "MYLK-AS1",
+   "printed": 72,
+   "doi": "10.1186/s12876-019-1096-8",
+   "hits": [
+    {
+     "n": 71,
+     "doi": "10.1080/21655979.2021.1944019"
+    }
+   ],
+   "offset": -1,
+   "page": 6
+  },
+  {
+   "row": 23,
+   "label": "BC031243",
+   "printed": 107,
+   "doi": "10.3748/wjg.v20.i32.11347",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 24,
+   "label": "RP11-356I2.2",
+   "printed": 107,
+   "doi": "10.3748/wjg.v20.i32.11347",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 25,
+   "label": "miRNAs",
+   "skip": true,
+   "reason": "No structured marker"
+  },
+  {
+   "row": 26,
+   "label": "miR-199a-3p",
+   "printed": 45,
+   "doi": "10.1186/1755-8794-4-79",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 27,
+   "label": "miR-1, miR-34",
+   "printed": 46,
+   "doi": "10.1080/15384101.2015.1078034",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 28,
+   "label": "miR-100-3p",
+   "printed": 75,
+   "doi": "10.1038/bjc.2014.14",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 29,
+   "label": "miR-221",
+   "printed": 76,
+   "doi": "10.1002/mc.22838",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 30,
+   "label": "miR-423-5p",
+   "printed": 77,
+   "doi": "10.1080/15384101.2020.1749467",
+   "hits": [
+    {
+     "n": 76,
+     "doi": "10.1002/mc.22838"
+    }
+   ],
+   "offset": -1,
+   "page": 6
+  },
+  {
+   "row": 31,
+   "label": "miR-3189-3p",
+   "printed": 106,
+   "doi": "10.1007/s13277-015-3153-4",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 32,
+   "label": "miR-1825",
+   "printed": 106,
+   "doi": "10.1007/s13277-015-3153-4",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 33,
+   "label": "miR-32-3p, miR-3149, miR-4297",
+   "printed": 106,
+   "doi": "10.1007/s13277-015-3153-4",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 34,
+   "label": "miR-1299",
+   "printed": 106,
+   "doi": "10.1007/s13277-015-3153-4",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 35,
+   "label": "miR-218",
+   "printed": 107,
+   "doi": "10.3748/wjg.v20.i32.11347",
+   "hits": [
+    {
+     "n": 108,
+     "doi": "10.1007/s13277-015-3250-4"
+    }
+   ],
+   "offset": 1,
+   "page": 6
+  },
+  {
+   "row": 36,
+   "label": "miR-8-3p",
+   "printed": 110,
+   "doi": "10.1002/mrd.23265",
+   "hits": [
+    {
+     "n": 110,
+     "doi": "10.1002/mrd.23265"
+    }
+   ],
+   "offset": 0,
+   "page": 6
+  },
+  {
+   "row": 37,
+   "label": "miR-23a",
+   "printed": 112,
+   "doi": "10.1038/cddis.2014.484",
+   "hits": [
+    {
+     "n": 112,
+     "doi": "10.1038/cddis.2014.484"
+    }
+   ],
+   "offset": 0,
+   "page": 6
+  },
+  {
+   "row": 38,
+   "label": "miR-10b",
+   "printed": 113,
+   "doi": "10.3109/02656736.2016.1161832",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 39,
+   "label": "miR-15b",
+   "printed": 113,
+   "doi": "10.3109/02656736.2016.1161832",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 40,
+   "label": "miR-106a",
+   "printed": 78,
+   "doi": "10.1080/21655979.2021.1930743",
+   "hits": [
+    {
+     "n": 77,
+     "doi": "10.1080/15384101.2020.1749467"
+    }
+   ],
+   "offset": -1,
+   "page": 6
+  },
+  {
+   "row": 41,
+   "label": "miR-425",
+   "printed": 79,
+   "doi": "10.1080/21655979.2021.1909951",
+   "hits": [
+    {
+     "n": 78,
+     "doi": "10.1080/21655979.2021.1930743"
+    }
+   ],
+   "offset": -1,
+   "page": 6
+  },
+  {
+   "row": 42,
+   "label": "miR −1269b",
+   "printed": 80,
+   "doi": "10.1080/21655979.2021.1995099",
+   "hits": [],
+   "offset": null,
+   "page": 6
+  },
+  {
+   "row": 43,
+   "label": "miR-130a-3p",
+   "printed": 81,
+   "doi": "10.2147/CMAR.S223204",
+   "hits": [
+    {
+     "n": 80,
+     "doi": "10.1080/21655979.2021.1995099"
+    }
+   ],
+   "offset": -1,
+   "page": 7
+  },
+  {
+   "row": 44,
+   "label": "circRNAs",
+   "skip": true,
+   "reason": "No structured marker"
+  },
+  {
+   "row": 45,
+   "label": "ciRS-7",
+   "printed": 48,
+   "doi": "10.1093/bib/bby055",
+   "hits": [],
+   "offset": null,
+   "page": 7
+  },
+  {
+   "row": 46,
+   "label": "circ-PVT1",
+   "printed": 84,
+   "doi": "10.26355/eurrev_201912_19667",
+   "hits": [
+    {
+     "n": 83,
+     "doi": "10.1042/BSR20193045"
+    }
+   ],
+   "offset": -1,
+   "page": 7
+  },
+  {
+   "row": 47,
+   "label": "circ-MTHFD2",
+   "printed": 85,
+   "doi": "10.2147/OTT.S239789",
+   "hits": [
+    {
+     "n": 84,
+     "doi": "10.26355/eurrev_201912_19667"
+    }
+   ],
+   "offset": -1,
+   "page": 7
+  },
+  {
+   "row": 48,
+   "label": "circ-OXCT1",
+   "printed": 86,
+   "doi": "10.1186/s12943-020-01203-8",
+   "hits": [
+    {
+     "n": 85,
+     "doi": "10.2147/OTT.S239789"
+    }
+   ],
+   "offset": -1,
+   "page": 7
+  },
+  {
+   "row": 49,
+   "label": "circCCDC9",
+   "printed": 87,
+   "doi": "10.1016/j.canlet.2019.11.038",
+   "hits": [
+    {
+     "n": 86,
+     "doi": "10.1186/s12943-020-01203-8"
+    }
+   ],
+   "offset": -1,
+   "page": 7
+  },
+  {
+   "row": 50,
+   "label": "circ-RanGAP1",
+   "printed": 88,
+   "doi": "10.1186/s12943-020-01208-3",
+   "hits": [
+    {
+     "n": 87,
+     "doi": "10.1016/j.canlet.2019.11.038"
+    }
+   ],
+   "offset": -1,
+   "page": 7
+  },
+  {
+   "row": 51,
+   "label": "circSHKBP1",
+   "printed": 89,
+   "doi": "10.1080/21655979.2021.1960769",
+   "hits": [
+    {
+     "n": 88,
+     "doi": "10.1186/s12943-020-01208-3"
+    }
+   ],
+   "offset": -1,
+   "page": 7
+  },
+  {
+   "row": 52,
+   "label": "circRNA_102231",
+   "printed": 90,
+   "doi": "10.1080/21655979.2021.1983974",
+   "hits": [
+    {
+     "n": 89,
+     "doi": "10.1080/21655979.2021.1960769"
+    }
+   ],
+   "offset": -1,
+   "page": 7
+  },
+  {
+   "row": 53,
+   "label": "hsa_circ_0000751",
+   "printed": 91,
+   "doi": "10.1080/21655979.2021.1981798",
+   "hits": [
+    {
+     "n": 90,
+     "doi": "10.1080/21655979.2021.1983974"
+    }
+   ],
+   "offset": -1,
+   "page": 7
+  },
+  {
+   "row": 54,
+   "label": "circPRKDC",
+   "printed": 92,
+   "doi": "10.1080/21655979.2021.1987124",
+   "hits": [
+    {
+     "n": 91,
+     "doi": "10.1080/21655979.2021.1981798"
+    }
+   ],
+   "offset": -1,
+   "page": 7
+  },
+  {
+   "row": 55,
+   "label": "circ-HN1",
+   "printed": 93,
+   "doi": "10.1080/21655979.2021.1918992",
+   "hits": [
+    {
+     "n": 92,
+     "doi": "10.1080/21655979.2021.1987124"
+    }
+   ],
+   "offset": -1,
+   "page": 7
+  },
+  {
+   "row": 56,
+   "label": "hsa_circ_0000117",
+   "printed": 94,
+   "doi": "10.1080/21655979.2021.1979915",
+   "hits": [
+    {
+     "n": 93,
+     "doi": "10.1080/21655979.2021.1918992"
+    }
+   ],
+   "offset": -1,
+   "page": 7
+  },
+  {
+   "row": 57,
+   "label": "circCOL6A3_030",
+   "printed": 95,
+   "doi": "10.1080/21655979.2021.1971031",
+   "hits": [
+    {
+     "n": 94,
+     "doi": "10.1080/21655979.2021.1979915"
+    }
+   ],
+   "offset": -1,
+   "page": 7
+  },
+  {
+   "row": 58,
+   "label": "circ0005654",
+   "printed": 96,
+   "doi": "10.1038/s41419-017-0132-2",
+   "hits": [
+    {
+     "n": 95,
+     "doi": "10.1080/21655979.2021.1971031"
+    }
+   ],
+   "offset": -1,
+   "page": 7
+  }
+ ],
+ "runs": [
+  {
+   "first": 8,
+   "last": 11,
+   "start": 57,
+   "end": 60,
+   "offset": -1
+  },
+  {
+   "first": 13,
+   "last": 16,
+   "start": 63,
+   "end": 66,
+   "offset": -1
+  },
+  {
+   "first": 18,
+   "last": 20,
+   "start": 68,
+   "end": 70,
+   "offset": -1
+  },
+  {
+   "first": 46,
+   "last": 58,
+   "start": 84,
+   "end": 96,
+   "offset": -1
+  }
+ ],
+ "tested": 55,
+ "aligned": 2,
+ "earlier": 32,
+ "other": 1,
+ "ambiguous": 20,
+ "hashes": [
+  "dd0a81888e9b36a4d65479d13459a0fc2d5a2c5469c24f98be4b4f4a8e98f539",
+  "5d37af9c2dee0511a7bdce8175798e7749a7d3534ca166abd3cf965d5dfc648e"
+ ]
+}

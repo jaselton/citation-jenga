@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Data review · Citation Jenga</title>
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}html{color-scheme:dark;--gold:#ffdf37;--muted:#bab9b6;--line:#ffffff26;--cream:#fff5eb;background:#111115;color:var(--cream);font:16px/1.55 system-ui,sans-serif}
+body{margin:0;background:radial-gradient(ellipse at 85% 0%,#3e382b70,transparent 42%),linear-gradient(124deg,#18191f,transparent 60%);min-height:100vh}
+main{max-width:1120px;margin:auto;padding:24px clamp(16px,4vw,52px) 80px}
+nav,.flex{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+nav{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:40px}
+nav a{text-decoration:none;color:inherit;font-weight:650}nav b{color:var(--gold);letter-spacing:2px}
+small,.tag{color:var(--muted);font:12px/1.6 ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase}
+h1,h2,h3,p{margin:0 0 14px}h1{font-size:clamp(33px,5.5vw,59px);letter-spacing:-.055em;line-height:1.03;max-width:760px}
+h2{font-size:25px;letter-spacing:-.035em;line-height:1.2}h3{font-size:18px;letter-spacing:-.01em}p{color:#d0ceca;max-width:72ch}
+a,summary{color:var(--gold);cursor:pointer}a{text-underline-offset:4px}button,select,input,textarea{border-radius:7px;padding:10px 13px;background:#202125;border:1px solid #ffffff42;color:inherit;font:inherit;max-width:100%;min-height:44px}
+button{cursor:pointer;font-weight:600}button:hover{border-color:var(--gold)}.go{background:var(--gold);color:#161512;border-color:transparent}
+:focus-visible{outline:3px solid #a8caff;outline-offset:3px}
+section,article{padding:clamp(16px,3vw,30px);border:1px solid var(--line);border-radius:16px;background:linear-gradient(135deg,#ffffff0a,#ffffff03);margin:22px 0;overflow-wrap:anywhere;min-width:0}
+section>article{background:#121318;padding:16px}article:last-child{margin-bottom:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.grid>*{min-width:0;margin:0}
+.dotgrid{display:grid;grid-template-columns:repeat(36,minmax(0,1fr));gap:clamp(2px,.44vw,5px);margin:18px 0 12px;max-width:580px}
+.dotgrid i{aspect-ratio:1;border-radius:50%;background:#ffdf37}
+.big{font-size:clamp(32px,5vw,60px);font-weight:550;letter-spacing:-.06em;line-height:1.12;color:var(--gold);font-variant-numeric:tabular-nums}
+label{display:block;margin:.75em 0 .35em}textarea{display:block;resize:vertical;width:100%;font:14px/1.5 ui-monospace,monospace}
+#fields{display:flex;gap:4px 16px;flex-wrap:wrap;max-height:200px;overflow:auto}
+#fields label{margin:0;padding:6px 0}input[type=checkbox]{min-height:auto;accent-color:var(--gold)}
+details{margin:14px 0}summary{padding:.3em 0}button:disabled{opacity:.55}output{display:block;margin-top:16px}
+[role=alert]{color:#ffb89d}code{font-size:13px;color:#dcd6cf}hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+@media(max-width:700px){.grid{grid-template-columns:1fr}nav{margin-bottom:26px}section{border-radius:12px}.flex{justify-content:flex-start}input[type=file]{width:100%}}
+</style>
+<style>#counts select,#counts input{display:block;width:100%;margin:6px 0}
+#counts .flex{margin:16px 0}
+#gResult{overflow-wrap:anywhere}
+</style>
+<main>
+<nav><a id="home" href="./index.html"><b>≡</b> Citation Jenga</a><small>Local data review</small><a href="./tools.html">All tools →</a></nav>
+<h1>Different IDs. Same measurements?</h1>
+<p>Compare what’s in the file with what the paper reports. Files stay in this tab. You can open this page offline.</p>
+<div class="flex"><a href="#table">Check a table ↓</a><a href="#pairs">Compare two ranges ↓</a><a href="#family">Multiple tests ↓</a><a href="#scaling">Check scaled values ↓</a><a href="#bibliography">Trace study rows ↓</a><a href="./figures.html">Compare images ↗</a><a href="#recompute">Check a p-value ↓</a><a href="#register">Compare screening lists ↓</a><a href="#cases">Review source files ↓</a></div>
+<section id="example">
+<small>Published supplement · Scientific Reports · 2025</small>
+<h2>180 rows, 36 distinct profiles</h2>
+<div class="grid"><div>
+<div class="dotgrid" id="pattern" aria-hidden="true"></div>
+<p>Each dot is a row in group 0. Each line repeats the same 36 profiles in the same order. Bright dots mark their first appearance.</p>
+</div><div>
+<p>All 180 IDs differ. Set the IDs aside and every one of the 25 other measurements matches across five runs. Group 1 has 175 distinct profiles across 175 rows.</p>
+<p>The file can show repetition. Establishing how many people took part requires the original records and matching procedure.</p>
+<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11758384/" target="_blank" rel="noreferrer">Read the study ↗</a> · <a id="workbook" target="_blank" rel="noreferrer">Source file ↗</a>
+</div></div>
+<details><summary>How to reproduce this check</summary><p>Use the first worksheet. Group by column A, set aside column AA (ID), and compare B through Z without sorting. The first 36 profiles in group 0 repeat four more times. Counting the ID makes every row unique. No comparison field was empty.</p><code id="digest"></code></details>
+</section>
+<section id="table">
+<small>01 / Row comparison</small><h2>Look for recurring profiles</h2>
+<p>Choose a UTF-8 CSV or TSV with one header row. For Excel, export just the sheet you want to check. Confirm the export preserved precision. Use de-identified data.</p>
+<div class="flex"><input id="file" type="file" accept=".csv,.tsv,.txt" aria-label="Choose local data file"><button id="demo">Try synthetic data</button><button id="clear">Clear table</button></div>
+<div id="settings" hidden>
+<p id="shape"></p>
+<label for="group">Compare within groups</label><select id="group"></select>
+<fieldset><legend>Exclude from the comparison</legend><div id="fields"></div></fieldset>
+<p>Values must match exactly as text. A blank counts as a missing field. Completely blank profiles are excluded. Codes like NA remain text.</p>
+<button id="run" class="go">Compare rows</button> <button id="save" hidden>Save counts only ↓</button>
+<details id="profiles">
+<summary>Find similar measurement profiles</summary>
+<p>Use the same group and exclusions as above. Keep at least ten numeric, nonnegative measurement columns in the same order. Exclude IDs, totals and categories. Try the <a href="orchid.html">orchid example</a> to see how two visually similar rows can be checked.</p>
+<label>Maximum spread <input type="number" min="0.001" max="1" value="0.08" step="0.001" id="spread" style="width:105px"></label>
+<button id="similar">Check profiles</button>
+<button hidden id="saveProfiles">Save row numbers and scores ↓</button>
+<div id="similarOut" aria-live="polite"></div>
+<p>Rows must have zeros in identical positions and at least ten positive entries. For those entries we take the natural log of each ratio and calculate the population standard deviation. Scaling an entire row leaves the score unchanged. A score near zero indicates nearly proportional measurements. The default 0.08 is an exploratory setting chosen after looking at the orchid sheet. It has no calibrated false-positive rate.</p>
+<p>Review technical repeats, normalization, shared sources and measurement precision before drawing conclusions. File order cannot establish which row came first in the lab. Distinct zero positions prevent a match. Negative values, text, blanks and sparse rows are excluded.</p>
+</details>
+<details id="selection"><summary>What changes if you drop rows with blanks?</summary>
+<p>Compare records with both selected values to those with every field filled in. This check uses the original file, regardless of the exclusions above. Only empty or whitespace-only cells count as missing.</p>
+<div class="grid"><label>Two groups<br><select id="binary"></select></label><label>Numeric outcome<br><select id="measure"></select></label></div>
+<button id="check-sample">Compare samples</button><div id="samples" role="status" style="overflow-wrap:anywhere"></div>
+<p>Independent groups, equal variance. The pooled t statistic subtracts the second mean from the first in order of appearance. For two groups the one-way ANOVA F is t squared. Neither check establishes which rows should be used.</p></details>
+</div><p role="alert" id="error"></p><div id="results" role="status"></div>
+</section>
+<section id="students"><small>Case study / Education</small><h2>Which 229 rows disappeared?</h2>
+<p>Two statistics in <a href="https://doi.org/10.62486/mo202551" target="_blank" rel="noreferrer">Islam et al., page 3 ↗</a> match after removing rows with missing teacher quality, parental education or distance from home. None of these fields enters either test. The match identifies a plausible cleaning step. It cannot establish how the data were collected.</p>
+<div class="grid"><div><strong>6,607 rows · selected fields</strong><p>Internet access |t| = 4.189<br>School type F = 0.517</p></div><div><strong>6,378 rows · complete records</strong><p>Internet access |t| = 4.088<br>School type F = 0.753</p></div></div>
+<details><summary>Reproduce both tests and check the source</summary>
+<p>Load the <a href="https://www.kaggle.com/datasets/lainguyn123/student-performance-factors" target="_blank" rel="noreferrer">6,607-row CSV ↗</a> above. Open the blanks check. Set Exam_Score as the outcome and switch between Internet_Access and School_Type. Both published statistics match to 12 decimal places in magnitude. Neither test switches sides of p = .05.</p>
+<p>A separate <a href="https://doi.org/10.1038/s41598-025-12353-4" target="_blank" rel="noreferrer">study, Tables 3 and 6 ↗</a> also used a <a href="https://www.kaggle.com/datasets/mitgandhi10/dataset-for-multiple-regression" target="_blank" rel="noreferrer">10,000-row file ↗</a>. Its CSV matches an <a href="https://www.kaggle.com/datasets/nikhil7280/student-performance-multiple-linear-regression" target="_blank" rel="noreferrer">earlier upload labeled synthetic ↗</a> byte for byte. An algorithm can perform well on simulated data. Performance in real classrooms needs separate validation.</p></details></section>
+<section id="pairs"><small>02 / Paired comparison</small><h2>Where do two ranges agree?</h2>
+<p>Paste the same shape from two spreadsheet ranges. Use tabs between cells. Blank pairs interrupt a run and never count as matches. The comparison reads left to right, then down.</p>
+<div class="grid"><label>First range<textarea id="first" rows="5" spellcheck="false" autocomplete="off"></textarea></label><label>Second range<textarea id="second" rows="5" spellcheck="false" autocomplete="off"></textarea></label></div>
+<button class="go" id="compare">Compare cells</button> <button id="empty">Clear ranges</button><output id="pairout" aria-live="polite"></output><div id="factor"></div></section>
+<section id="scaling"><small>Worked example / Source data</small>
+<h2>When different numbers follow the same pattern</h2>
+<p>In a 2019 Nature paper, two worksheets list measurements for different mice. No IL6 values match directly across the 38 aligned positions. Multiply one column by a single factor and 27 line up. MMP3 has 29. Select a measurement to see where.</p>
+<div class="grid"><div><label for="marker">Measurement</label><select id="marker"></select>
+<div id="alignment" aria-live="polite"></div></div>
+<article><h3>Can we reproduce the figure?</h3>
+<p>All 736 values checked in Extended Data Figure 9a–c agree with Supplementary Table 7. The reported p-values depend on which other groups are included in the comparison.</p>
+<div id="panelInfo"></div></article></div>
+<details><summary>How to read the comparison</summary>
+<p>We aligned four groups in worksheet order, using rows 10–17, 19–24, 28–39 and 41–52 on male adipose and rows 8–15, 17–22, 26–37 and 39–50 on female adipose. A position is an offset within its group. It does not identify a shared animal.</p>
+<p>We tried each observed ratio of female to male values, counting ratios within one part in a trillion of it. The first largest cluster wins. Every measurement has at least one match by construction. As a check we shifted the second series one place within each group, wrapping the last value to the start. This is a descriptive check. A common normalization, shared controls, rounding or spreadsheet handling could produce patterns. Ask for the unscaled values and the transformation record.</p>
+<p>The figure shows three groups. The male worksheet contains six and the female worksheet four. We tested both selections with a one-way Tukey–Kramer comparison, which uses all included groups to estimate variation and adjusts for multiple comparisons. The supplement’s separate p-value row agrees with a two-sided pooled t-test on just the two older groups. The authors’ original analysis settings are unverified.</p></details>
+<details id="auditRows"><summary>Inspect all 48 comparisons and seven open questions</summary>
+<p>Each row compares a published p-value with two reconstructions. We use an absolute gap of 0.0005 as a review threshold for the full worksheet. This is a screening choice. It does not define a statistical test or establish an error.</p>
+<label>Filter<select id="auditMode"><option value="open">Seven for review</option><option value="flip">Five across 0.05</option><option value="all">All 48 comparisons</option></select></label>
+<div id="pLedger"></div></details>
+<details><summary>What was corrected in 2019?</summary>
+<p>The <a href="https://doi.org/10.1038/s41586-019-1350-9" target="_blank" rel="noreferrer">author correction ↗</a> describes charting errors and duplicated control entries in Figure 2h. It does not list Figure 4c, Extended Data Figure 9 or Supplementary Table 7.</p>
+<p>Try the current Figure 2h sheet, B3:D87, in the table checker. Among 84 rows there are 75 distinct triples. All nine repeats use only zero and 0.000001. Values close to a reporting limit can easily recur. This check cannot determine how the earlier sheet changed.</p></details>
+<details><summary>Sources and file fingerprints</summary>
+<p><a href="https://doi.org/10.1038/s41586-018-0784-9" rel="noreferrer" target="_blank">De Cecco et al. · Nature ↗</a> · <a href="https://x.com/JackYuan35/status/2133540212085317820" rel="noreferrer" target="_blank">Video lead ↗</a> · <a href="https://x.com/JackYuan35/status/2133669397827113225" rel="noreferrer" target="_blank">Follow-up caveat ↗</a></p><div id="filesScale"></div></details>
+<p><a href="./trials.html">Follow the two trials and the funding ↗</a></p><button id="scaleSave">Save example findings ↓</button>
+</section>
+<section id="family">
+<small>Multiple comparisons</small><h2>How many tests were run?</h2>
+<div id="familyLead">
+<p>One result in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11917871/#Tab4" target="_blank" rel="noreferrer">ART-AD Table 4 ↗</a> reads 0.006. How does it look alongside the other results? The authors describe the analysis as exploratory and deliberately used unadjusted tests. This exercise asks a different question.</p>
+<p>The <a href="https://pubmed.ncbi.nlm.nih.gov/38464267/" target="_blank" rel="noreferrer">preprint ↗</a> highlights Flt1 and IL-15. Both still appear in the journal article’s body. Flt1 is described as a trend. The printed 0.050 does not resolve which side of 0.05 the precise value falls on.</p>
+</div>
+<div class="grid"><label>Tests to consider together<select id="familyMode">
+<option value="all">Both columns in Table 4</option><option value="CSF">CSF only</option><option value="Plasma">Plasma only</option><option value="own">Paste my own results</option></select></label>
+<label>Method<select id="adjust"><option value="raw">Unadjusted</option><option value="holm" selected>Holm</option><option value="bonferroni">Bonferroni</option><option value="bh">Benjamini–Hochberg</option></select></label></div>
+<div id="ownFamily" hidden><label>One decimal p-value per line, optionally with a label and tab<textarea id="pList" rows="5" placeholder="0.006&#10;0.050&#10;&gt;0.99&#10;NA" autocomplete="off" spellcheck="false"></textarea></label>
+<p>Keep trailing zeros. Enter unavailable results as NA or ND. Blank lines are ignored. The export includes your labels.</p>
+<button class="go" id="familyRun">Compare</button> <button id="clearP">Clear</button></div>
+<article id="familyOut" role="status"></article>
+<details><summary>How to choose the tests and method</summary>
+<p>Define the group of tests from the scientific question before looking at the results. The two example columns may be considered together or separately for illustration. They do not include every outcome studied. Missing entries cannot tell us how many other tests were attempted.</p>
+<p>Holm and Bonferroni control the chance of one or more false positives across the chosen tests. Benjamini–Hochberg targets the expected false discovery proportion under independence or suitable positive dependence. These methods answer different questions.</p>
+<p>We assume rounding to the nearest printed place, use conservative endpoints for inequalities and recalculate the ranks at each bound. An adjusted result cannot adjudicate study quality or treatment effectiveness.</p></details>
+<button id="familySave">Save all methods ↓</button>
+</section>
+<section id="contrasts"><small>Compare group choices</small>
+<h2>Does the result depend on the test?</h2>
+<p>Paste one independent group per column, with tab-separated names on the first line. Leave missing cells blank. Compare the same two groups using pooled and Welch two-sided t-tests and a Tukey–Kramer comparison including every column. Avoid paired or repeated observations.</p>
+<label>Group values<textarea id="groupData" rows="5" spellcheck="false" autocomplete="off"></textarea></label>
+<div class="flex"><button id="readGroups">Read columns</button><button id="tryGroups">Synthetic example</button><button id="clearGroups">Clear</button></div>
+<div id="groupPick" hidden><div class="grid"><label>First group<select id="groupA"></select></label><label>Second group<select id="groupB"></select></label></div></div>
+<output id="contrastOut" aria-live="polite"></output>
+<p>Pooled and Tukey comparisons assume equal variances. Welch allows unequal variances. Select the analysis from the study design before interpreting the p-values.</p>
+</section>
+<section id="pearson">
+<small>Sample size / Pearson correlation</small>
+<h2>How many observations would fit?</h2>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8480361/" target="_blank" rel="noreferrer">Li et al., Figure 6 ↗</a> describes seven ovarian cancer cell types in panel B. The text reports two correlations. The <a href="https://doi.org/10.1177/10732748261476405" target="_blank" rel="noreferrer">retraction notice ↗</a> questions the statistics. Seven types need not mean seven independent pairs. Test that assumption below.</p>
+<div class="flex"><button id="pFirst">r = 0.349</button><button id="pSecond">r = 0.385</button><button id="pAlt">Try 51 pairs</button></div>
+<div class="grid">
+<label>Printed r<input id="pValue" value="0.385" maxlength="12"></label>
+<label>Assumed pairs<input id="pN" value="7" type="number" min="3" max="10000"></label>
+<label>Comparison<select id="pOp"><option>=</option><option>&lt;</option><option>&gt;</option></select></label>
+<label>Printed p<input id="pPrinted" value="0.0052" maxlength="12"></label></div>
+<div id="pResult" aria-live="polite"></div>
+<p>Two-sided Pearson test against zero, with independent pairs from a bivariate normal population. The search covers 3 to 10,000 pairs, allowing half a unit in the last printed decimal. Inequality thresholds stay fixed. Boundary values need review. Adjusted tests, partial correlations and repeated measurements may require other models.</p>
+<button id="saveCorrelation">Save calculation</button>
+</section>
+<section id="prose">
+<small>Reporting checks · Prose</small>
+<h2>Do the numbers in this paragraph agree?</h2>
+<p>Paste results as plain text. Keep each test and its p-value on one line. Your text stays in the browser. Remove identifying information first.</p>
+<textarea id="numericText" rows="6" spellcheck="false" autocomplete="off" aria-label="Result paragraphs" style="width:100%;display:block;margin:16px 0"></textarea>
+<div class="flex"><button id="numericRun" class="go">Check results</button><button id="numericDemo">Try four findings</button><button id="numericClear">Clear</button><button id="numericSave" hidden>Save checks ↓</button></div>
+<p id="numericStatus" role="status"></p><div id="numericRows" style="max-height:520px;overflow:auto;overflow-wrap:anywhere"></div>
+<details><summary>What gets missed?</summary>
+<p>Recognizes adjacent t(df), F(df,df), χ²(df) or z followed by a value, a comma or semicolon, and p with =, &lt; or &gt;. Two-sided t and z are assumed. F and χ² use the upper tail. The p check varies the statistic within rounding limits and holds the degrees of freedom fixed. Check corrections, one-sided hypotheses and adjusted p-values manually. Wrapped lines, tables and scientific notation can be missed.</p>
+<p>For a following ηp² value, the standard ANOVA check uses F × numerator df divided by that product plus denominator df. This also allows rounding of fractional df. Alternative models may use a different definition.</p>
+</details>
+<details><summary>Four flagged results and one table check</summary>
+<p>Searching the narrative text of 1,360 selected JATS files yielded 47 recognized results in six files. The other 1,354 yielded no supported tests. Three p-values need review. Two of the 30 effect sizes also differ, including one of those same results. None changes sides at 0.05 under the stated assumptions.</p>
+<p>In the <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11568217/pdf/#page=5">running study, p. 5</a>, the plasma volume interaction gives p = 0.38. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11568217/pdf/#page=6">Table 2</a> gives 0.36, consistent with the F statistic. Another line gives F(1,7) = 0.19 for the C1q condition effect, which would imply p near 0.68 and partial η² near 0.026. We cannot tell which value was intended.</p>
+<p>On <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11568217/pdf/#page=7">page 7</a> the p-value fits, but F(1,7) = 7.72 gives partial η² near 0.5245. That ordinarily rounds to 0.52. The reported 0.53 is a small last-digit discrepancy.</p>
+<p>In the <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11251823/pdf/#page=5">second study, p. 5</a>, the reported z statistic gives a two-sided p near 0.036. Truncation instead of nearest rounding could explain 0.03. A discrepancy alone cannot establish an error in the underlying analysis.</p>
+</details>
+</section>
+<section id="recompute"><small>Statistical reporting / Rounding</small><h2>Does the printed p-value fit?</h2>
+<p>Try a published example or enter a result. Keep trailing zeros. A mismatch tells you which line to check. It cannot tell you why the numbers differ.</p>
+<label>Example<br><select id="stat-example"><option value="">Enter my own numbers</option></select></label>
+<p id="stat-note"></p>
+<div class="grid">
+<label>Test<br><select id="stat-kind"><option value="t">Student t</option><option value="z">Normal z</option><option value="F">F · upper tail</option><option value="chi">Chi-square · upper tail</option></select></label>
+<label>Printed statistic<br><input id="stat-value" maxlength="20" placeholder="−2.31"></label>
+<label>Degrees of freedom (first for F)<br><input id="stat-d1" maxlength="12" inputmode="decimal"></label>
+<label>Denominator df<br><input id="stat-d2" maxlength="12" inputmode="decimal"></label>
+<label>Tail<br><select id="stat-tail"><option value="two">Two-sided</option><option value="upper">Upper</option><option value="lower">Lower</option></select></label>
+<label>Reported relation<br><select id="stat-op"><option>=</option><option>&lt;</option><option>&gt;</option></select></label>
+<label>Printed p<br><input id="stat-reported" maxlength="12" inputmode="decimal" placeholder="0.025"></label>
+<button class="go" id="stat-go">Check result</button></div>
+<output id="stat-result" role="status"></output>
+<details><summary>What counts as a match?</summary><p>We vary the statistic by half its last printed unit, holding degrees of freedom fixed. For equality, the printed p gets the same rounding allowance. Inequalities use the stated cutoff. Gaps within 0.000001 of the boundary require review. A match means some values can agree. Verify sidedness, adjustments, model, transcription and whether the probability came from a different method. A printed zero can be a rounded small probability.</p>
+<p>The examples follow leads in a <a href="https://deniabilitylabs.com/paper-audit" target="_blank" rel="noreferrer">public audit ↗</a>. Each was checked against the publication. The sample cannot estimate how common errors are across research.</p></details></section>
+<p><a href="./zhao.html">Recalculate a two-group table from its counts →</a></p><section id="bibliography">
+<small>03 / Bibliography</small><h2>Can you trace the included studies?</h2>
+<p><a href="./identity.html">Check whether a DOI and PMID lead to the same paper →</a></p>
+<p>Open a local JATS article XML file to check whether figure and table links point to the printed number. Choose a study table with separate lead author and year fields. The checker reads explicit citation markers and looks for matching names and years. Review the selected fields before running.</p>
+<div class="flex"><input id="article-file" type="file" accept=".xml" aria-label="Open JATS XML"><button id="article-clear">Clear article</button></div>
+<div id="targets" style="overflow-wrap:anywhere"></div>
+<div id="table-config" hidden>
+<div class="grid"><label>Table<br><select id="sheet"></select></label><label>Lead author<br><select id="author"></select></label><label>Year<br><select id="year"></select></label><label>Count categories in<br><select id="category"></select></label></div>
+<p>Only rectangular tables with a single header row are listed. Image tables, merged cells, names in unstructured text and supplementary files require manual review.</p>
+<button class="go" id="reconcile">Check references</button>
+<hr><h3>Check for shifted references</h3><p>Choose a column with distinctive topic labels. Use at least five letters or digits per label. Only rows with one numbered citation and a consistent bibliography link are tested.</p>
+<label>Topic label<select id="topic"></select></label><button id="offset">Compare titles</button></div>
+<div id="report" role="status"></div>
+<details id="shifted"><summary>Case study · When the table points one reference too far</summary>
+<p>In <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8973587/#t0001" target="_blank" rel="noreferrer">Zeng et al., Table 1 ↗</a>, the LINC01133 row cites 54. The article’s prose and reference 53 point to Yang. The circRNA_102231 row cites 90, while the prose points to Yuan at 89. Both patterns appear in the PDF and the XML.</p>
+<p>See <a href="./plates.html">the original figures</a> from both source papers. A citation-number problem and an image question are separate findings.</p><div id="offsetDemo"></div></details>
+<details><summary>Case study · 40 rows in a retracted review</summary>
+<p>In Table 1, 33 retrospective and 7 prospective studies agree with the text. The table counts for glass, resin and unspecified material are 19, 17 and 4. The text reports 22, 15 and 3. No row had a matching first author and year in the 20 references or a direct bibliography marker.</p>
+<p>The journal reported concerns about data validity and an inadequate response to its investigation. The table checks describe the published file. They cannot establish intent.</p>
+<a target="_blank" rel="noreferrer" href="https://www.frontiersin.org/journals/nuclear-medicine/articles/10.3389/fnume.2026.1784215/xml/nlm">Article XML ↗</a> · <a target="_blank" rel="noreferrer" href="https://www.frontiersin.org/journals/nuclear-medicine/articles/10.3389/fnume.2026.2083326/full">Retraction notice ↗</a>
+</details></section>
+<section id="overlapping">
+<small>Worked example / Duplicate publications</small>
+<h2>25 reports. How many trials?</h2>
+<p>In a 1997 review of ondansetron, three trials appeared in six additional reports. Count those reports again and the estimated benefit looks larger. Some reports only partly overlapped.</p>
+<div id="tiles" aria-hidden="true" style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:1.2rem 0"></div>
+<p>16 other trials · 3 originals in yellow · 6 overlapping reports in lavender. Numbers 7–9 identify trial families in the review.</p>
+<button id="discard" class="go">Remove six overlapping reports</button>
+<div id="estimate" role="status"></div>
+<p>Here, a lower number needed to treat suggests a greater benefit. The 95% intervals describe the uncertainty in the original analysis. Both relative benefit intervals remain above 1.</p>
+<p>These are the <a href="https://www.bmj.com/content/315/7109/635" target="_blank" rel="noreferrer">reviewers’ published estimates ↗</a> for preventing vomiting within 24 hours after surgery. We lack the original trial-level counts for this comparison. This historical example illustrates double counting.</p>
+<a href="./index.html?pmid=35026158">Test several exclusions with your own counts →</a>
+</section>
+<section id="score"><style>#score select,#score textarea{display:block;width:100%;margin:6px 0 16px}#score .big{font-size:clamp(30px,4.1vw,48px)}#scoreReport .grid{margin:14px 0;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr))}#score details{margin-top:16px}#score summary{margin-bottom:12px}</style>
+<small>SCORE / Same data, same analysis</small>
+<h2>What does it mean for a paper to reproduce?</h2>
+<p>Suppose three of four claims match. Give the paper ¾ credit, require all four or count every claim equally. Each rule answers a different question.</p>
+<div class="grid">
+<label>Field<select id="domain"><option value="">All six fields</option></select></label>
+<label>Count as a match<select id="criterion"><option value="exact">Precise only</option><option value="approx">Precise or approximate</option></select></label>
+</div>
+<div id="scoreReport" aria-live="polite"></div>
+<div id="paperDots" class="dotgrid" aria-hidden="true"></div>
+<p id="matchLegend"></p>
+<h3>Do the same papers appear on both lists?</h3>
+<div id="sets" role="status"></div>
+<a href="paired.html">See 81 claims checked in both projects →</a><details id="whyScore"><summary>Read the source check</summary>
+<p>We recalculated the headline percentages from the <a href="https://osf.io/registries/osf.io/kmvst">archived SCORE material</a>. The <a href="https://www.nature.com/articles/s41586-026-10203-5">paper</a> gives each assessed paper equal weight. Its 76.6 paper equivalents reflect partial credit. We use the authors’ outcome labels and include push-button matches as precise. Five claims marked not attemptable count as misses under their rule. Four records coded none drop out.</p>
+<p>The published availability count combines 144 papers with data shared online or by request and 38 more identified by source reconstruction. Comparing IDs gives 132 in both sets, 50 only on the availability list and 11 only in the analysis. Those 11 include seven source-data, three author-data and one extended push-button assessment. Changing the tracking column from type to all_types leaves four outside.</p>
+<p>These categories capture different stages of data access. The records need clarification before calling 143 a strict subset of 182. The weighted estimates reproduce. The project checked existing data. It did not measure fraud or test the same observations in a new sample. Small field subsets may be unrepresentative.</p>
+</details>
+<details><summary>Try your own paper counts</summary>
+<p>Paste CSV or TSV with one row per paper. Listed means the paper appeared on your availability list. Use counts for precise, approximate-only and missed claims. Set all three to zero for a paper that was never assessed. IDs stay here.</p>
+<textarea id="ownCounts" rows="5" spellcheck="false" aria-label="Your paper counts" placeholder="paper,listed,precise,approximate,miss&#10;A,yes,3,0,1&#10;B,no,0,1,0&#10;C,yes,0,0,0"></textarea>
+<div class="flex"><button id="useCounts">Compare counts</button><button id="forgetCounts">Clear and restore SCORE</button></div><p id="countError" role="alert"></p>
+</details></section>
+<section id="combine">
+<style>
+#combineExamples{justify-content:flex-start;gap:10px;margin:22px 0}
+#combineFields{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 20px}
+#combineFields label{font-size:14px;color:var(--muted)}
+#combineFields input{display:block;width:100%;margin-top:5px}
+#combineFields label:last-child{grid-area:1/3}
+#combineOutput{padding-left:16px;border-left:3px solid var(--gold);margin:24px 0}
+@media(max-width:640px){#combineFields{gap:12px 6px}#combineFields label{font-size:12px}#combineFields input{padding:10px 6px}#combineExamples button{font-size:13px}#combineFields label:last-child{line-height:1.55}}
+</style>
+<small>Two groups · Missing observations</small>
+<h2>Do the two averages add up?</h2>
+<p>In <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13841283/pdf/#page=9">Angeletti et al., Table 1</a>, two groups of 30 average 1.5 and 3.2 weekly exchanges. Why is the overall average 2.2? <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13841283/pdf/#page=10">Table 2</a> uses only 28 people for two models of this measure and 53 for age. Try those totals as possibilities. Actual counts for each average need confirmation.</p>
+<div class="flex" id="combineExamples"></div>
+<div id="combineFields" class="grid">
+<label>Group A size<input name="nA" inputmode="numeric"></label>
+<label>Group B size<input name="nB" inputmode="numeric"></label>
+<label>Group A mean<input name="meanA" inputmode="decimal"></label>
+<label>Group B mean<input name="meanB" inputmode="decimal"></label>
+<label>Total mean<input name="meanBoth" inputmode="decimal"></label>
+<label>Group A SD<input name="SDA" inputmode="decimal"></label>
+<label>Group B SD<input name="SDB" inputmode="decimal"></label>
+<label>Total SD<input name="SDBoth" inputmode="decimal"></label>
+<label>Observed N<input aria-label="Observed total, optional" placeholder="Optional" name="observed" inputmode="numeric"></label>
+</div>
+<div id="combineOutput" role="status"></div><button id="combineSave" hidden>Save calculation</button>
+<details><summary>How the check works</summary>
+<p>Use disjoint groups measuring the same outcome with at least two observations each. Preserve trailing zeros. Leave all three sample SD fields blank for a mean-only check. Exclude adjusted means, standard errors, repeated observations and survey weights. The <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06">combined SD</a> includes variation within and between groups.</p>
+<p>Every printed value gets half a unit on each side of its final digit, including exact ties. Ranges on screen show up to seven decimals. For a smaller observed total, the checker tries every split within the two group sizes, with at least two in each group. A possible split cannot establish who was measured. Integer observations may have <a href="#counts">additional constraints</a>. The fruit example combines two colors from <a href="orchid.html#chem">Sasso et al.</a></p></details>
+</section>
+<section id="counts">
+<small>Integer measurements · GRIM</small>
+<h2>Could these counts give that average?</h2>
+<p>Try <a href="https://www.youtube.com/watch?v=BwB_-N1RImI&amp;t=411s">Nick Brown’s example</a>. If 28 people each give a whole number, can their average round to 5.22? Change the item count to five if each person instead reports the average of five whole numbers.</p>
+<div class="grid">
+<label>Observations<input id="gN" value="28" inputmode="numeric"></label>
+<label>Items averaged per observation<input id="gK" value="1" inputmode="numeric"></label>
+<label>Printed mean<input id="gMean" value="5.22" inputmode="decimal"></label>
+<label>Printed SD, optional<input id="gSD" inputmode="decimal"></label>
+<label>Item values<select id="gBinary"><option>Nonnegative integers</option><option>Only 0 and 1</option><option>Choose a score range</option></select></label>
+<label>SD calculation<select id="gPop"><option>Sample</option><option>Population</option></select></label>
+</div>
+<div class="grid" id="gBounds" hidden>
+<label>Lowest item score<input id="gLow" value="0" inputmode="numeric"></label>
+<label>Highest item score<input id="gHigh" value="10" inputmode="numeric"></label>
+</div>
+<div class="flex"><button id="gRun"  class="go">Check arithmetic</button><button id="gReset">Brown example</button><button id="gInspect">0–10 example</button><button id="gSave" hidden>Save check ↓</button></div>
+<div role="status" id="gResult"></div>
+<details id="gExamples"><summary>Check 12 published fruit and flower counts</summary>
+<p>Each <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13726758/pdf/#page=7">page 7 summary</a> passes the arithmetic screen. The <a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC13726758.1/ECE3-16-e74546-s002.xlsx">Fruit set worksheet</a> reproduces all 12 rounded means and sample SDs. The overall color counts are sums across sites. Flower counts use the corresponding fruit groups. These summaries overlap.</p>
+<label>Example<select id="gExample"></select></label><button id="gUse">Load and check this row</button>
+<p><a href="orchid.html">See which other results change →</a></p></details>
+<details><summary>Which assumptions matter?</summary>
+<p>Enter the exact number of printed decimals, including trailing zeros. Use a simple unweighted mean of nonnegative integer responses, or a mean of the same number of equally weighted integer items for each person. Use an SD of those person averages. Do not enter a standard error. Variable item counts, earlier rounding, continuous measurements and adjusted means need other checks.</p>
+<p>For bounded items, use consecutive integers and enter the same range for each item. With an SD, up to 120 observations and at most 120 steps between minimum and maximum person totals, the checker searches for a compatible set of totals. The search stops after 120,000 steps and leaves the question open if exhausted. A possible distribution is illustrative. It cannot identify actual responses.</p>
+<p>Inspired by <a href="https://www.youtube.com/watch?v=eObt1vVTCI0&amp;t=2235s">Ian Hussey on local bounds</a> and <a href="https://inspect-sr.com/chapters/check_4_8.html">INSPECT-SR 4.8</a>. The 0–10 example uses their printed 9.93 and 0.18. Try 0.25 as an illustration.</p>
+<p>The mean must allow a whole total T across all items. For the SD, let Q be the sum of squared person totals. Q and T have the same parity. For a sample SD, nQ − T² equals n(n − 1) times the squared item count times the squared SD. For a population SD, replace n − 1 with n. We also check limits from spreading a total as evenly or unevenly as possible. These are necessary conditions. A pass may still have no feasible dataset.</p>
+<p>We keep both rounding boundaries and mark cases that require a tie. The method checks up to 100,000 observations, 1,000 items and 5,000 candidate totals with an SD. See <a href="https://www1.psych.purdue.edu/~gfrancis/Classes/PSY392/BrownHeathers2016.pdf">Brown and Heathers</a> and the <a href="https://cran.rstudio.org/web/packages/scrutiny/scrutiny.pdf">scrutiny manual</a> for related tests.</p>
+</details>
+</section>
+<section id="denominator">
+<small>Coverage / Compare two lists</small>
+<h2>What if one journal is easier to search?</h2>
+<p>In the 500-entry <a href="https://blacklight.science/posts/papers-report-rng-data/">Blacklight list</a>, 168 entries name Nature Communications and 47 name PLOS One. The authors <a href="https://x.com/BlacklightSci/status/2131172372350964202">explain that data access varies</a>. Those counts alone cannot tell us what share of each journal was flagged.</p>
+<p>Try a hypothetical number of screened papers. Use the same period, inclusion rules, and checks for both groups. Screened means actually tested, not every paper published.</p>
+<div class="grid">
+<label>A · Listed entries<input type="number" id="countA" value="168"></label>
+<label>B · Listed entries<input type="number" id="countB" value="47"></label>
+<label>A · Screened total<input type="number" id="baseA" placeholder="Unknown"></label>
+<label>B · Screened total<input type="number" id="baseB" placeholder="Unknown"></label></div>
+<div class="flex"><button id="equalCoverage">Example · same totals</button><button id="moreCoverage">Example · A screens 5× more</button><button id="unknownCoverage">Reset</button></div>
+<div id="shares" role="status"></div>
+<p>These are shares of a screening list under assumed coverage. An entry can be revised or withdrawn. No estimate of misconduct follows from this exercise.</p>
+<a href="./paths.html">See actual text availability in four citation groups →</a>
+</section>
+<section id="register"><small>Follow-up / Public screening lists</small>
+<h2>Did the investigator change their mind?</h2>
+<p>Open one screening list to read its notes or compare two snapshots by DOI. A missing entry can reflect a filter or coverage change. A blank note tells you nothing about whether an author replied elsewhere.</p>
+<div class="grid">
+<label>Earlier CSV or TSV<br><input type="file" accept=".csv,.tsv" id="register-first"></label>
+<label>Later CSV or TSV<br><input type="file" accept=".csv,.tsv" id="register-last"></label>
+</div>
+<p>Use <code>doi</code> or <code>paper_link</code> with <code>note</code>. Include <code>summary</code> in both versions to check it too. Outer whitespace is ignored. A DOI may appear only once per file.</p>
+<button id="register-clear">Clear lists</button>
+<p role="status" id="register-count"></p>
+<input type="search" hidden placeholder="Filter these entries by DOI" aria-label="Filter entries by DOI" id="register-search">
+<div id="register-results"></div><button id="register-more" hidden>Show more</button>
+<details id="register-trend"><summary>Which software appears in the screening summaries?</summary>
+<p>Load a list with year and summary columns above. Compare <a href="https://x.com/sergeilkp/status/2131430068329054713">the trend posted on X</a> with the terms in each summary. Some records mention two tools. A search for <a href="https://x.com/dotdotslashstar/status/2131473655007711268">seed 42</a> only finds explicit wording. The seed may appear elsewhere.</p>
+<label>Include records <select id="register-filter" style="max-width:100%"><option value="all">All entries</option><option value="regrets">Omit “Blacklight regrets the error”</option><option value="unnoted">Omit every entry with a note</option></select></label>
+<div id="register-stats" aria-live="polite">Load a screening list to count mentions.</div>
+<p>Shares include all retained records in that year, even blank summaries. Search is case insensitive for Python or NumPy, MATLAB and default_rng. Unknown years stay separate. These are mentions in a selected list. We lack the corresponding counts of all screened papers that used each tool. The figures cannot attribute a cause or identify who wrote the code.</p>
+<p>In the December snapshot, 168 of 220 entries for 2026 mention Python or NumPy. Two also mention MATLAB. Just two summaries across all 500 explicitly mention seed 42. <a href="orchid.html">See how one match was verified →</a></p>
+</details>
+<details><summary>Example · 500 records, eight notes</summary>
+<p>In a December 31, 2026 snapshot of the <a href="https://blacklight.science/posts/papers-report-rng-data/" target="_blank" rel="noreferrer">Blacklight report ↗</a>, eight of 500 rows had a note. In two, the screeners acknowledged a mistake in their initial interpretation. These are updates to the screen, separate from formal journal notices.</p>
+<p>For a <a href="https://doi.org/10.1038/s41598-018-30680-7" target="_blank" rel="noreferrer">rating task ↗</a>, Blacklight attributes a pattern to accepted starting positions. The <a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC6138714.1/41598_2018_30680_MOESM1_ESM.doc" target="_blank" rel="noreferrer">instructions ↗</a> confirm cursor adjustment and confirmation. The starting-position rule remains unverified here.</p>
+<p>For a <a href="https://doi.org/10.1038/s41467-026-74463-5" target="_blank" rel="noreferrer">separate data deposit ↗</a>, Blacklight withdrew its claim that the placeholder values were plotted or analyzed. Check whether a value enters the result before treating the result as affected.</p>
+<a href="https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv" target="_blank" rel="noreferrer">Source CSV · may change ↗</a></details>
+</section>
+<section id="cases"><small>04 / Source files</small><h2>Follow a match back to the workbook</h2><p>Check the unit of observation, shared controls, repeated measures, rounding and the analysis script before interpreting a pattern. A match alone doesn't establish misconduct.</p><div id="examples"></div></section>
+<footer><a href="./index.html">← Back to the towers</a></footer>
+</main><script>/*LAB*/</script></html>

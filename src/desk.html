@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Compare review notes · Citation Jenga</title>
+<style>/*SHARED*/
+article{overflow-wrap:anywhere;padding:clamp(14px,2vw,24px);margin:20px 0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:14px 0}
+.pair>div{min-width:0;border-top:2px solid var(--gold);padding:14px 0}
+.pair>div+div{border-color:#cbbcff}
+.pair p{white-space:pre-wrap}
+#files{max-width:100%}
+textarea,select{display:block;width:100%;min-width:0}
+#save{background:var(--gold);color:#151515}
+#msg{color:#ffdcaa}
+#counts{font-size:19px}
+@media(max-width:680px){.pair{grid-template-columns:1fr;gap:6px}}
+</style><main>
+<nav><a href="tools.html">← All tools</a><a href="index.html">Open Explorer →</a></nav>
+<small>Review desk / Local files</small>
+<h1>Did we flag the same thing?</h1>
+<p>Compare notes from two or more notebooks. One paper can have several distinct issues. Keep both readings and record what you found.</p>
+<label>Choose 2–20 saved notebooks together or reopen one review log<input type="file" multiple id="files" accept=".json"></label>
+<div class="flex"><button id="demo">Try two example notebooks</button><button id="clear">Clear desk</button></div>
+<p id="msg" role="status"></p>
+<details><summary>How matching works</summary>
+<p>Each pair shares at least one target identifier. A conflicting identifier gets flagged first. A different source or removal scope stays separate. We compare text after trimming and collapsing spaces. Different decisions on the same claim or location need review. There is no automatic merge or vote.</p>
+<p>Files are numbered in selection order. A file can be a copy or a revision. Matching notes do not establish independent confirmation. Notes with no shared identifier cannot be paired. Limits are 500 entries per notebook, 2,500 total and 16 MB combined.</p></details>
+<div id="desk" hidden><p id="copies" role="alert" style="color:var(--gold)"></p>
+<div class="flex"><h2 id="counts"></h2><button id="save">Save private review log ↓</button></div>
+<p>Saving includes all imported note text and decisions. No files are uploaded. Keep your originals. The review log omits filenames and original save dates.</p>
+<label>Show<select id="filter"></select></label>
+<div id="list"></div>
+<div class="flex"><button id="prev">← Previous</button><span id="page"></span><button id="next">Next →</button></div>
+</div></main>
+<script>/*DESK*/</script>

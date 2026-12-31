@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Read the correction · Citation Jenga</title>
+<style>/*SHARED*/
+.pick{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:20px}
+.pick button[aria-pressed=true]{background:var(--gold);color:#171617}
+article,section{overflow-wrap:anywhere}
+#evidence b,#result b{color:var(--gold)}
+select,input{display:block;width:100%;margin:6px 0}
+#records{max-height:360px;overflow:auto}
+#records button{border:0;border-radius:0;border-top:1px solid var(--line);background:none;width:100%;text-align:left;overflow-wrap:anywhere;font-weight:400}
+#records button[aria-pressed=true]{background:#ffffff0c;color:var(--gold)}
+#records button:hover{background:#ffffff15}
+#records small{display:block}
+#result div{border-top:1px solid var(--line);padding:13px 0}
+#result p{margin-bottom:8px}
+#route{display:flex;align-items:center;gap:13px;margin:20px 0}
+#route b{border:1px solid #e7c7a0;border-radius:10px;text-align:center;min-width:0;padding:14px;color:#ffdf37;flex-grow:1;font-size:clamp(22px,4vw,36px)}
+#route small{display:block;color:#e7c7a0}
+</style><main>
+<nav><a href="tools.html"><b>◩</b> Citation Jenga</a><a href="batch.html#duplicates">Check your XML →</a></nav>
+<small>Reading the evidence · Citation links</small>
+<h1>Two references. One study.</h1>
+<p>A citation can point to a correction that shares the original study’s title. Follow the numbers to check what a reader sees, where the link goes and what the correction changes.</p>
+<div id="examples" class="pick"></div>
+<section id="evidence" aria-live="polite"></section>
+<h2>Which papers cite the corrections?</h2>
+<p>Europe PMC lists 129 journal records across the two corrections. Eleven also appear in the citation lists of the originals. We checked XML for 89 papers. The other 40 still need a passage. Three preprint records are outside these counts.</p>
+<div class="grid">
+<label>Correction<select id="source"><option value="">Both notices</option><option value="31825850">2019 · Methods and supplement</option><option value="27479033">2016 · Figure 1I</option></select></label>
+<label>Evidence<select id="kind"><option value="">All records</option><option value="paired">Indexed under both</option><option value="solo">Only indexed under correction</option><option value="linked">Marker located in XML</option><option value="inferred">Range or combined label to inspect</option><option value="missing">XML unavailable</option></select></label>
+</div>
+<label>Find a paper<input type="search" id="query" placeholder="Title or PubMed ID"></label>
+<p id="total" role="status"></p><div class="grid"><div id="records"></div><article id="result" tabindex="-1"></article></div>
+<details><summary>Read the notices and limitations</summary>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/27479033/">The 2016 notice</a> replaces the bottom panel of Figure 1I in <a href="https://pubmed.ncbi.nlm.nih.gov/25446900/">the 2014 article</a>. The <a href="https://www.researchwithrutgers.org/en/publications/erratum-rab1a-is-an-mtorc1-activator-and-a-colorectal-oncogene-ca/">notice abstract</a> describes an inadvertent duplication.</p>
+<p><a href="https://doi.org/10.1016/j.celrep.2019.11.113">The 2019 notice</a> corrects a methods description and supplementary entries in <a href="https://pubmed.ncbi.nlm.nih.gov/28494868/">the 2017 paper</a>.</p>
+<p>We joined Europe PMC citation lists by PMID. A listed link may reflect a combined reference or indexing error. “Only” describes this index. We did not determine every author’s reason for citing a notice. One paper and its correction count as one source of original data.</p></details>
+<section id="pointers">
+<small>Separate check · 340 bibliographies</small>
+<h2>Where does the number lead?</h2>
+<p>31,828 comparable XML markers included 12 grouped labels linked only to the first entry and ten individual numbers linked to another reference. The scanner skipped 3,874 unparsed and 129 ambiguous markers. Choose one of the ten individual cases.</p>
+<label>Printed number → XML destination<select id="jump"></select></label>
+<div id="pointer"></div>
+<p>The PDF check used visible text and overlapping internal link annotations. An absent named link leaves the PDF destination unresolved. The paper itself may cite another source elsewhere.</p>
+<a href="batch.html">Check another article →</a></section>
+</main><script>/*CITATIONS*/</script>

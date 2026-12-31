@@ -1,0 +1,194 @@
+[
+ {
+  "label": "The wrong retraction",
+  "note": "The PDF on page 9 and Crossref both give this DOI for reference 63. The title and PMID describe an osteosarcoma study. The retraction notice concerns a different lung cancer paper, PMID 27685632. Applying the notice to the osteosarcoma study would be a mistake.",
+  "citing": "32764971",
+  "pmc": "PMC7367929",
+  "key": "CIT0063",
+  "title": "Histone methyltransferase NSD2 regulates apoptosis and chemosensitivity in osteosarcoma",
+  "left": {
+   "source": "MED",
+   "id": "30683853",
+   "title": "Histone methyltransferase NSD2 regulates apoptosis and chemosensitivity in osteosarcoma.",
+   "doi": "10.1038/s41419-019-1347-1",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "pubYear": "2019",
+   "commentCorrectionList": {
+    "commentCorrection": []
+   }
+  },
+  "right": {
+   "source": "MED",
+   "id": "30683838",
+   "title": "Retraction Note: Hsa-miR-623 suppresses tumor progression in human lung adenocarcinoma.",
+   "doi": "10.1038/s41419-019-1300-3",
+   "pubTypeList": {
+    "pubType": [
+     "Retraction of Publication",
+     "Journal Article",
+     "Retraction Notice"
+    ]
+   },
+   "pubYear": "2019",
+   "commentCorrectionList": {
+    "commentCorrection": [
+     {
+      "type": "Retraction of",
+      "source": "MED",
+      "id": "27685632"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "A different article",
+  "note": "Reference 22 names Yang and prints article 196. The MED record for Yang lists article 126. The deposited DOI leads to a different team and topic.",
+  "citing": "30683847",
+  "pmc": "PMC6347617",
+  "key": "CR22",
+  "title": "LINC01133 as ceRNA inhibits gastric cancer progression by sponging miR-106-3p to regulate APC expression and Wnt/β-cantenin pathway",
+  "left": {
+   "source": "MED",
+   "id": "30134915",
+   "title": "LINC01133 as ceRNA inhibits gastric cancer progression by sponging miR-106a-3p to regulate APC expression and the Wnt/β-catenin pathway.",
+   "doi": "10.1186/s12943-018-0874-1",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "pubYear": "2018",
+   "commentCorrectionList": {
+    "commentCorrection": []
+   }
+  },
+  "right": {
+   "source": "MED",
+   "id": "29079710",
+   "title": "Selective and Concentrated Accretion of SN-38 with a CEACAM5-Targeting Antibody-Drug Conjugate (ADC), Labetuzumab Govitecan (IMMU-130).",
+   "doi": "10.1158/1535-7163.mct-17-0442",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "pubYear": "2018",
+   "commentCorrectionList": {
+    "commentCorrection": []
+   }
+  }
+ },
+ {
+  "label": "A linked correction",
+  "note": "Reference 24 names the correction. Its DOI belongs to the correction, while the PMID leads to the original paper. The records explicitly link to one another.",
+  "citing": "35571024",
+  "pmc": "PMC9099042",
+  "key": "B24",
+  "title": "Correction to: LncRNA APCDD1L-AS1 Induces Icotinib Resistance by Inhibition of EGFR Autophagic Degradation via the miR-1322/miR-1972/ miR-324-3p-SIRT5 axis in Lung Adenocarcinoma",
+  "left": {
+   "source": "MED",
+   "id": "33516270",
+   "title": "LncRNA APCDD1L-AS1 induces icotinib resistance by inhibition of EGFR autophagic degradation via the miR-1322/miR-1972/miR-324-3p-SIRT5 axis in lung adenocarcinoma.",
+   "doi": "10.1186/s40364-021-00262-3",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "pubYear": "2021",
+   "commentCorrectionList": {
+    "commentCorrection": [
+     {
+      "type": "Erratum in",
+      "source": "MED",
+      "id": "33853674"
+     },
+     {
+      "type": "Erratum in",
+      "source": "MED",
+      "id": "37173742"
+     }
+    ]
+   }
+  },
+  "right": {
+   "source": "MED",
+   "id": "33853674",
+   "title": "Correction to: LncRNA APCDD1L-AS1 induces icotinib resistance by inhibition of EGFR autophagic degradation via the miR-1322/miR-1972/ miR-324-3p-SIRT5 axis in lung adenocarcinoma.",
+   "doi": "10.1186/s40364-021-00279-8",
+   "pubTypeList": {
+    "pubType": [
+     "Published Erratum",
+     "correction"
+    ]
+   },
+   "pubYear": "2021",
+   "commentCorrectionList": {
+    "commentCorrection": [
+     {
+      "type": "Erratum for",
+      "source": "MED",
+      "id": "33516270"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "Similar titles",
+  "note": "Reference 5 names the general cancer statistics paper. Its DOI leads to a separate paper on colorectal cancer statistics for the same year.",
+  "citing": "36660936",
+  "pmc": "PMC9879080",
+  "key": "b5-mmr-27-2-12943",
+  "title": "Cancer statistics, 2020",
+  "left": {
+   "source": "MED",
+   "id": "31912902",
+   "title": "Cancer statistics, 2020.",
+   "doi": "10.3322/caac.21590",
+   "pubTypeList": {
+    "pubType": [
+     "Multicenter Study",
+     "Journal Article"
+    ]
+   },
+   "pubYear": "2020",
+   "commentCorrectionList": {
+    "commentCorrection": [
+     {
+      "type": "Comment in",
+      "source": "MED",
+      "id": "31965108"
+     }
+    ]
+   }
+  },
+  "right": {
+   "source": "MED",
+   "id": "32133645",
+   "title": "Colorectal cancer statistics, 2020.",
+   "doi": "10.3322/caac.21601",
+   "pubTypeList": {
+    "pubType": [
+     "Multicenter Study",
+     "Journal Article"
+    ]
+   },
+   "pubYear": "2020",
+   "commentCorrectionList": {
+    "commentCorrection": []
+   }
+  }
+ }
+]

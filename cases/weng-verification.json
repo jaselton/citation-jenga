@@ -1,0 +1,147 @@
+{
+ "records": [
+  {
+   "pmid": "31412666",
+   "ref": "B117-cancers-11-01162",
+   "markers": 1,
+   "sha256": "e3f463c495c4838092110eec5f4a798507ce2979d8db4f03622af7f065912766"
+  },
+  {
+   "pmid": "31480221",
+   "ref": "B58-ijms-20-04242",
+   "markers": 1,
+   "sha256": "218091e0bc5cc5637f3dbe4058e0a2a2df676abda28960c4106cd51e5a4acc36"
+  },
+  {
+   "pmid": "33054325",
+   "ref": "bibr14-0963689720964413",
+   "markers": 1,
+   "sha256": "c098fcb0bbe15de389370b8073bcb5430e4467f5741212a097f04fab5c1bdd84"
+  },
+  {
+   "pmid": "34178644",
+   "ref": "B39",
+   "markers": 2,
+   "sha256": "e98903b8bc9157e31148d1eb96c178e0bab011b47207e6a1c6416bb1746d0787"
+  },
+  {
+   "pmid": "35355709",
+   "ref": "B159",
+   "markers": 1,
+   "sha256": "476ec2c347b975a15d34a77b690e487e3748a3978c8c656272e6d3797ea672d5"
+  },
+  {
+   "pmid": "35747817",
+   "ref": "B32",
+   "markers": 2,
+   "sha256": "4e43e930b185c8fb2eeee7af9a426f8c30850ce8cc3825c98b48f2d04f73128d"
+  },
+  {
+   "pmid": "36042493",
+   "ref": "CR18",
+   "markers": 5,
+   "sha256": "4504e4fcaf439b1f1b7132b9d82c4655c9c9ec2e187397557cba9a36912ea992"
+  },
+  {
+   "pmid": "36533073",
+   "ref": "B181",
+   "markers": 2,
+   "sha256": "54a645a23bea4f4a3f6b91735f38a1bac39407d704fad6a596450d4c64f58f73"
+  },
+  {
+   "pmid": "36660936",
+   "ref": "b50-mmr-27-2-12943",
+   "markers": 1,
+   "sha256": "fb0df972c530de92c7317ed9774ca9d0b9cc5514124519da007e3d2388fc17bb"
+  },
+  {
+   "pmid": "37173624",
+   "ref": "CR58",
+   "markers": 2,
+   "sha256": "3f3e13baaffe65c11216c82a7f9492ae2213f3ffb443222b2ba78f41681448a7"
+  },
+  {
+   "pmid": "38725864",
+   "ref": "B39",
+   "markers": 2,
+   "sha256": "c3937734b6c4a07c4fb04e299d972474a73573b46272f9545fc6e2f46036d83e"
+  },
+  {
+   "pmid": "39584964",
+   "ref": "B65-epigenomes-08-00041",
+   "markers": 1,
+   "sha256": "d1ec66d11629923b3eafc6ac288235d53cf0d3f7b0606b443d6da50cbd2b66ff"
+  },
+  {
+   "pmid": "40863724",
+   "ref": "B81-ncrna-11-00058",
+   "markers": 2,
+   "sha256": "967f8ec0d2b6eedfd89efcc669bb38ee60615d6e9543869bfee4959ff3919252"
+  },
+  {
+   "pmid": "32701143",
+   "ref": "B18",
+   "markers": 1,
+   "sha256": "47ca1d706adf263ad6bd280eddb8845bd47e3281165c15475e7fefba02acd6ed"
+  },
+  {
+   "pmid": "33536782",
+   "ref": "cit0083",
+   "markers": 1,
+   "sha256": "e5dad7608194287479dad68499459d5020263e2d03bdcacf50b333bc842166e8"
+  },
+  {
+   "pmid": "36618967",
+   "ref": "B23",
+   "markers": 1,
+   "sha256": "5b5a9c6e527675824ab3d3979ec57e348522e01589202e2bfa50acca6862d093"
+  },
+  {
+   "pmid": "36713450",
+   "ref": "B22",
+   "markers": 2,
+   "sha256": "55ceb368264553436d3f7c36c4c23c937e99b07be3ce47f27ee802588ad6689c"
+  },
+  {
+   "pmid": "38007473",
+   "ref": "CR21",
+   "markers": 0,
+   "sha256": "9668ac810cf9fa79cc562d2d9f767933f1670b1593d92539de07fddb67832023"
+  },
+  {
+   "pmid": "38305809",
+   "ref": "r32",
+   "markers": 1,
+   "sha256": "9a95a90838c5734ef1b7a9215ec97cb605671abb199c008d6de28ae5ca2dc610"
+  },
+  {
+   "pmid": "38449660",
+   "ref": "bib72",
+   "markers": 1,
+   "sha256": "8b52bd7b6328333bbcdf52b8d3d82214e8f71e52b75c84ac2e2744fb1783eae4"
+  },
+  {
+   "pmid": "38482248",
+   "ref": "r46",
+   "markers": 1,
+   "sha256": "12d9da9936012c6280177cd3120d23ce1819fe4423d0b167521b500f356e67ab"
+  },
+  {
+   "pmid": "38987572",
+   "ref": "CR27",
+   "markers": 1,
+   "sha256": "070b571428768a9c235ba8ae2ba1a4ab3bc59cf7dc6f4c634c850e0e481da03f"
+  },
+  {
+   "pmid": "39200223",
+   "ref": "B52-biomedicines-12-01759",
+   "markers": 1,
+   "sha256": "05f50895063d22f9e0f1e97e1a50b53dcc203b564f4fd1f05ba97fd731804a70"
+  }
+ ],
+ "shared": 50,
+ "files": [
+  "6e570e22bbd9beded4ee8cf88f7c17eddc60d4e1931ac2cade894dced3b61be2",
+  "71a4ae04e070a25524bf01600a269d9acbbe437ce216af24fcc5e1662a80facd"
+ ]
+}

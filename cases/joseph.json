@@ -1,0 +1,10 @@
+{
+ "rows":{"os":{"hr":0.53,"lo":0.30,"hi":0.96,"p":"0.037"},"pfs":{"hr":0.34,"lo":0.20,"hi":0.67,"p":"<0.001"}},
+ "reported":91,
+ "sources":[
+  {"label":"OHSU · p. 10","url":"https://www.ohsu.edu/sites/default/files/2024-05/Myeloma%20Update.pdf#page=10","sha256":"0bb7ec9a5c746837d653358336c0f886d4dd8459ae87de08a2cea5f13415c3d9"},
+  {"label":"Clinical update · p. 13, slide 26","url":"https://www.llsce.org/wp-content/uploads/2024/07/MM-Slides-Combined_FINAL.pdf#page=13","sha256":"4852aed843c799c39582d88b2036f47f620844b5d6df2c1a77105a66b5d7ea1b"},
+  {"label":"Lonial · slide 16","url":"https://bioascend.com/wp-content/uploads/2024/07/16_DDHO2024_Lonial.pdf#page=16","sha256":"98816f72c1b06a242b96d1d949713a6ce2e103790b9cb8a4e733312b78489469"},
+  {"label":"Journal · Figure 1","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC11399152/pdf/#page=4","sha256":"316d663a890823c9cd3c457deacfcb534c657c09d0d8c17efd5b5e6974e02146"}
+ ]
+}

@@ -1,0 +1,287 @@
+[
+ {
+  "notice": "42813579",
+  "doi": "10.26355/eurrev_202609_37967",
+  "publisher": "https://www.europeanreview.org/article/37967",
+  "scope": "The journal reports figure duplication and manipulation and says requests for source data went unanswered. It gives no panel-by-panel breakdown.",
+  "ordered": true,
+  "date": "",
+  "papers": [
+   {
+    "id": "29565504",
+    "doi": "10.26355/eurrev_201803_14490",
+    "inSample": false
+   },
+   {
+    "id": "30024601",
+    "doi": "10.26355/eurrev_201807_15405",
+    "inSample": true
+   },
+   {
+    "id": "30468495",
+    "doi": "10.26355/eurrev_201811_16287",
+    "inSample": false
+   },
+   {
+    "id": "30536347",
+    "doi": "10.26355/eurrev_201811_16427",
+    "inSample": false
+   },
+   {
+    "id": "31081068",
+    "doi": "10.26355/eurrev_201904_17675",
+    "inSample": false
+   },
+   {
+    "id": "31799682",
+    "doi": "10.26355/eurrev_201911_19580",
+    "inSample": false
+   },
+   {
+    "id": "28338182",
+    "doi": "",
+    "inSample": false
+   }
+  ]
+ },
+ {
+  "notice": "41489242",
+  "doi": "10.26355/eurrev_202512_37564",
+  "publisher": "https://www.europeanreview.org/article/37564",
+  "scope": "The editors cite figure duplication and manipulation. They report receiving no response to requests for the original data.",
+  "ordered": true,
+  "date": "",
+  "papers": [
+   {
+    "id": "30070333",
+    "doi": "10.26355/eurrev_201808_15637",
+    "inSample": false
+   },
+   {
+    "id": "30070342",
+    "doi": "10.26355/eurrev_201808_15646",
+    "inSample": false
+   },
+   {
+    "id": "30915740",
+    "doi": "10.26355/eurrev_201903_17236",
+    "inSample": true
+   },
+   {
+    "id": "30402835",
+    "doi": "10.26355/eurrev_201810_16138",
+    "inSample": false
+   },
+   {
+    "id": "32016954",
+    "doi": "10.26355/eurrev_202001_20029",
+    "inSample": false
+   },
+   {
+    "id": "31210309",
+    "doi": "10.26355/eurrev_201906_18063",
+    "inSample": false
+   },
+   {
+    "id": "31298363",
+    "doi": "10.26355/eurrev_201906_18174",
+    "inSample": false
+   },
+   {
+    "id": "30840282",
+    "doi": "10.26355/eurrev_201902_17118",
+    "inSample": false
+   }
+  ]
+ },
+ {
+  "notice": "41059755",
+  "doi": "10.26355/eurrev_202509_37398",
+  "publisher": "https://www.europeanreview.org/article/37398",
+  "scope": "The journal identifies different image concerns for individual articles. Check the numbered entry before attributing a figure to a paper.",
+  "ordered": true,
+  "date": "",
+  "papers": [
+   {
+    "id": "29771404",
+    "doi": "10.26355/eurrev_201805_14945",
+    "inSample": false
+   },
+   {
+    "id": "31841181",
+    "doi": "10.26355/eurrev_201912_19664",
+    "inSample": false
+   },
+   {
+    "id": "31799669",
+    "doi": "10.26355/eurrev_201911_19566",
+    "inSample": false
+   },
+   {
+    "id": "31173298",
+    "doi": "10.26355/eurrev_201905_17931",
+    "inSample": false
+   },
+   {
+    "id": "31210311",
+    "doi": "10.26355/eurrev_201906_18065",
+    "inSample": false
+   },
+   {
+    "id": "31378910",
+    "doi": "10.26355/eurrev_201908_18558",
+    "inSample": false
+   },
+   {
+    "id": "31486493",
+    "doi": "10.26355/eurrev_201908_18733",
+    "inSample": false
+   },
+   {
+    "id": "30468491",
+    "doi": "10.26355/eurrev_201811_16283",
+    "inSample": false
+   },
+   {
+    "id": "30402833",
+    "doi": "10.26355/eurrev_201810_16136",
+    "inSample": false
+   },
+   {
+    "id": "30338828",
+    "doi": "10.26355/eurrev_201810_16041",
+    "inSample": false
+   },
+   {
+    "id": "30178865",
+    "doi": "10.26355/eurrev_201808_15740",
+    "inSample": false
+   },
+   {
+    "id": "30915743",
+    "doi": "10.26355/eurrev_201903_17239",
+    "inSample": false
+   },
+   {
+    "id": "31486498",
+    "doi": "10.26355/eurrev_201908_18738",
+    "inSample": true
+   },
+   {
+    "id": "30468476",
+    "doi": "10.26355/eurrev_201811_16268",
+    "inSample": false
+   },
+   {
+    "id": "32495906",
+    "doi": "10.26355/eurrev_202005_21362",
+    "inSample": false
+   },
+   {
+    "id": "31539133",
+    "doi": "10.26355/eurrev_201909_18855",
+    "inSample": false
+   },
+   {
+    "id": "31841176",
+    "doi": "10.26355/eurrev_201912_19659",
+    "inSample": false
+   },
+   {
+    "id": "28338172",
+    "doi": "",
+    "inSample": false
+   },
+   {
+    "id": "31773672",
+    "doi": "10.26355/eurrev_201911_19413",
+    "inSample": false
+   },
+   {
+    "id": "31799676",
+    "doi": "10.26355/eurrev_201911_19573",
+    "inSample": false
+   }
+  ]
+ },
+ {
+  "notice": "38375730",
+  "doi": "10.26355/eurrev_202402_35364",
+  "publisher": "https://www.europeanreview.org/article/35364",
+  "scope": "The journal cites an institutional investigation into fabrication of the research process. This is the journal\u2019s account of that finding.",
+  "ordered": true,
+  "date": "",
+  "papers": [
+   {
+    "id": "31364121",
+    "doi": "10.26355/eurrev_201907_18417",
+    "inSample": false
+   },
+   {
+    "id": "31799651",
+    "doi": "10.26355/eurrev_201911_19547",
+    "inSample": true
+   }
+  ]
+ },
+ {
+  "notice": "39601276",
+  "doi": "10.1177/09636897241298459",
+  "publisher": "https://journals.sagepub.com/doi/full/10.1177/09636897241298459",
+  "scope": "Sage cites signs of third-party involvement and concerns about contributions and the research process. No specific panel is identified.",
+  "ordered": false,
+  "date": "2024-11-27",
+  "papers": [
+   {
+    "id": "32638620",
+    "doi": "10.1177/0963689720925059",
+    "inSample": true
+   },
+   {
+    "id": "32686982",
+    "doi": "10.1177/0963689720929983",
+    "inSample": true
+   },
+   {
+    "id": "32787581",
+    "doi": "10.1177/0963689720948016",
+    "inSample": false
+   },
+   {
+    "id": "32830515",
+    "doi": "10.1177/0963689720931433",
+    "inSample": false
+   },
+   {
+    "id": "32951449",
+    "doi": "10.1177/0963689720960174",
+    "inSample": false
+   },
+   {
+    "id": "33028110",
+    "doi": "10.1177/0963689720963948",
+    "inSample": false
+   },
+   {
+    "id": "33121269",
+    "doi": "10.1177/0963689720968748",
+    "inSample": false
+   },
+   {
+    "id": "33439739",
+    "doi": "10.1177/0963689720975390",
+    "inSample": false
+   },
+   {
+    "id": "33573388",
+    "doi": "10.1177/0963689721989616",
+    "inSample": false
+   },
+   {
+    "id": "33588605",
+    "doi": "10.1177/0963689721991466",
+    "inSample": false
+   }
+  ]
+ }
+]

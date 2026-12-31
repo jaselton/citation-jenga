@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Read the dots · Citation Jenga</title>
+<style>/*SHARED*/
+#chart{display:block;max-width:100%;width:100%;background:#fafafa;cursor:crosshair;touch-action:manipulation}
+#frame{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,.45fr);gap:24px;margin:20px 0}
+#frame>*{min-width:0}
+#metrics{font-variant-numeric:tabular-nums}
+#metrics div{border-bottom:1px solid var(--line);padding:8px 0}
+#metrics b{font-size:24px;display:block}
+#layers{justify-content:start;gap:16px}
+#layers input{width:18px;height:18px;vertical-align:middle;min-height:0;accent-color:#ffdf37}
+#own{margin-top:26px}#panel{max-width:100%}
+#undo,#clearPoints{font-size:14px}
+@media(max-width:780px){#frame{grid-template-columns:1fr}#metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px}}
+</style>
+<main>
+<nav><a href="./tools.html">← All tools</a><b>CITATION JENGA</b><a href="./lab.html">Data review →</a></nav>
+<small>Figure audit / 120 points</small>
+<h1>Which line is the mean?</h1>
+<p>Figure 1 calls the dashed line the group mean in its caption. Inside the plot, the label adds one standard deviation. Compare both readings against the dots.</p>
+<div class="flex"><select id="panel" aria-label="Figure and panel"></select><button class="go" id="next">Next panel →</button></div>
+<div id="frame"><div><canvas id="chart" aria-label="Published panel with selectable reference lines"></canvas>
+<div id="layers" class="flex">
+<label><input type="checkbox" id="points" checked> Points</label>
+<label><input type="checkbox" id="average" checked> Mean</label>
+<label><input type="checkbox" id="plus" checked> Mean + SD</label></div>
+<p id="hint" role="status"></p></div>
+<div><div id="metrics"></div><p id="note"></p><button id="save">Save measurements</button></div></div>
+<details><summary>How we read these figures</summary>
+<p>Fifteen dots per panel. We calibrated from two labeled ticks and located each marker’s center in the published image. Values are approximate. We use the sample standard deviation with divisor 14. One pixel is a scale reference, not a confidence interval. The plotted values come from image measurements. The independent workbook check uses Sheet1 rows 2–16, columns B–E and O–R.</p>
+<p>Shahidi and Qiu, <a href="https://doi.org/10.1371/journal.pone.0344573">PLOS ONE (2026)</a>, Figures 1 and 6, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The viewer crops the originals and overlays measurements. <a href="https://doi.org/10.5281/zenodo.17702665">Workbook record</a>. Data provenance remains a separate question.</p>
+</details>
+<section id="threshold">
+<small>Same workbook / 15 runners</small>
+<h2>Did every runner meet the cutoff?</h2>
+<p>The text discusses absolute change and upward drift between minutes 10 and 30. A large drop exceeds an absolute threshold but passes a limit on increases. Switch the definition to see why it matters.</p>
+<div class="flex"><button id="absolute">Absolute change ≤ 1</button><button id="signed">Increase ≤ 1</button></div>
+<h3 id="total" role="status" style="margin-top:18px"></h3><div id="bars"></div>
+<p id="delta"></p>
+<p>Sheet1 columns T and V, in mmol/L. Mean change is −0.81. The paper reports a Friedman statistic of 28.72 for the four time points. The 15 complete rows in S–V give 43.88. Both p-values are below .001. That overall test asks a different question from whether every runner met the cutoff.</p>
+<p>There is also a unit mismatch. Covering 3,000 m in 9:14 gives about 5.42 m/s and a pace of 3:05 per kilometer. The article pairs that pace with 3.24 m/s.</p>
+</section>
+<section id="own"><h2>Read your own plot</h2><p>Choose a cropped PNG or JPEG with a linear vertical axis. Click two known tick marks, then the center of each point. Everything stays on this device.</p>
+<input id="file" type="file" accept="image/png,image/jpeg" aria-label="Plot image">
+<div class="grid"><label>First tick value<input id="tick1" type="number" step="any" value="1"></label><label>Second tick value<input id="tick2" type="number" step="any" value="0"></label></div>
+<div class="flex"><button id="undo">Undo last click</button><button id="clearPoints">Clear clicks</button><button id="forget">Remove image</button></div></section>
+</main><script>/*PLOTS*/</script>

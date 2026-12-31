@@ -1,0 +1,65 @@
+[
+  {
+    "paper": "26338273",
+    "notice": "39438590",
+    "kind": "Retraction",
+    "source": "https://www.nature.com/articles/s41375-024-02443-z",
+    "finding": "The editor reported apparent image overlaps and repeating patterns and lost confidence in the findings. Evaluate the cited statement in each later paper separately."
+  },
+  {
+    "paper": "35026158",
+    "notice": "35325597",
+    "kind": "Reporting and references",
+    "source": "https://doi.org/10.1016/S2213-8587(22)00083-3",
+    "finding": "The correction covers small counts in the appendix, a censoring legend, the Research in Context panel and citations. It lists no replacement for the aggregate counts used here from Cheema Figure 3."
+  },
+  {
+    "paper": "32212178",
+    "notice": "33464646",
+    "kind": "Unit in a table",
+    "source": "https://onlinelibrary.wiley.com/doi/10.1002/ajh.25876",
+    "finding": "The journal corrected a unit in Table 6. Consult the corrected article for the entry. This notice does not resolve the paper’s use of Attal."
+  },
+  {
+    "paper": "32898244",
+    "notice": "33227124",
+    "kind": "Figure legend",
+    "source": "https://ashpublications.org/bloodadvances/article/4/22/5772/474231/Cho-S-F-Lin-L-Xing-L-et-al-The-immunomodulatory",
+    "finding": "The journal corrected which colors represent the two groups in Figure 3. Use the corrected figure when comparing groups. The correction does not establish reliance on Jiang."
+  },
+  {
+    "paper": "37170589",
+    "notice": "37278383",
+    "kind": "Scope unresolved",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37278383/",
+    "finding": "The index links a correction. Its exact scope is still unverified."
+  },
+  {
+    "paper": "40459178",
+    "notice": "40779730",
+    "kind": "Author affiliation",
+    "source": "https://ascopubs.org/doi/pdfdirect/10.1200/JCO-25-01767",
+    "finding": "The journal changed an author affiliation. The notice identifies no change to the trial results."
+  },
+  {
+    "paper": "41938734",
+    "notice": "43247231",
+    "kind": "Data validity",
+    "source": "https://www.frontiersin.org/journals/nuclear-medicine/articles/10.3389/fnume.2026.2083326/full",
+    "finding": "The publisher questioned the data and reported that the authors did not provide raw data or a satisfactory explanation. See the local bibliography check for separate observations about Table 1."
+  },
+  {
+    "paper": "30936716",
+    "notice": "38919548",
+    "kind": "Retraction",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11198004/",
+    "finding": "The editors describe duplicated images within the paper and across publications. They could not verify the original data. The separate statistical checks here do not come from the notice."
+  },
+  {
+    "paper": "30580676",
+    "notice": "42808424",
+    "kind": "Retraction",
+    "source": "https://doi.org/10.1080/15384047.2026.2740282",
+    "finding": "The notice reports concerns about blots in Figures 2E and 3C and about the qRT-PCR methodology and results. It does not adjudicate each downstream claim."
+  }
+]

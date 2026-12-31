@@ -1,0 +1,464 @@
+{
+  "pmid": "40104524",
+  "table": "Tab4",
+  "file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11917871.1/PMC11917871.1.xml",
+  "sha256": "5d0363aa6ae07b045ade7b9272fe5209c8c6a936aead965d4c93b8bf149ed8b4",
+  "entries": [
+    {
+      "group": "CSF",
+      "row": 1,
+      "label": "bFGF",
+      "printed": "NA"
+    },
+    {
+      "group": "Plasma",
+      "row": 1,
+      "label": "bFGF",
+      "printed": ">0.9999"
+    },
+    {
+      "group": "CSF",
+      "row": 2,
+      "label": "CRP",
+      "printed": ">0.9999"
+    },
+    {
+      "group": "Plasma",
+      "row": 2,
+      "label": "CRP",
+      "printed": "0.063"
+    },
+    {
+      "group": "CSF",
+      "row": 3,
+      "label": "Eotaxin",
+      "printed": "NA"
+    },
+    {
+      "group": "Plasma",
+      "row": 3,
+      "label": "Eotaxin",
+      "printed": "0.092"
+    },
+    {
+      "group": "CSF",
+      "row": 4,
+      "label": "Eotaxin-3",
+      "printed": "NA"
+    },
+    {
+      "group": "Plasma",
+      "row": 4,
+      "label": "Eotaxin-3",
+      "printed": "0.398"
+    },
+    {
+      "group": "CSF",
+      "row": 5,
+      "label": "Flt1",
+      "printed": "0.050"
+    },
+    {
+      "group": "Plasma",
+      "row": 5,
+      "label": "Flt-1",
+      "printed": "0.380"
+    },
+    {
+      "group": "CSF",
+      "row": 6,
+      "label": "IFN-g",
+      "printed": "NA"
+    },
+    {
+      "group": "Plasma",
+      "row": 6,
+      "label": "IFN-g",
+      "printed": "0.206"
+    },
+    {
+      "group": "CSF",
+      "row": 7,
+      "label": "IL-1a",
+      "printed": "NA"
+    },
+    {
+      "group": "Plasma",
+      "row": 7,
+      "label": "IL-1a",
+      "printed": "NA"
+    },
+    {
+      "group": "CSF",
+      "row": 8,
+      "label": "IL-1b",
+      "printed": "NA"
+    },
+    {
+      "group": "Plasma",
+      "row": 8,
+      "label": "IL-1b",
+      "printed": "NA"
+    },
+    {
+      "group": "CSF",
+      "row": 9,
+      "label": "IL-2",
+      "printed": "NA"
+    },
+    {
+      "group": "Plasma",
+      "row": 9,
+      "label": "IL-2",
+      "printed": "NA"
+    },
+    {
+      "group": "CSF",
+      "row": 10,
+      "label": "IL-4",
+      "printed": "NA"
+    },
+    {
+      "group": "Plasma",
+      "row": 10,
+      "label": "IL-4",
+      "printed": "ND"
+    },
+    {
+      "group": "CSF",
+      "row": 11,
+      "label": "IL-5",
+      "printed": "0.298"
+    },
+    {
+      "group": "Plasma",
+      "row": 11,
+      "label": "IL-5",
+      "printed": "0.718"
+    },
+    {
+      "group": "CSF",
+      "row": 12,
+      "label": "IL-6",
+      "printed": "0.364"
+    },
+    {
+      "group": "Plasma",
+      "row": 12,
+      "label": "IL-6",
+      "printed": "0.622"
+    },
+    {
+      "group": "CSF",
+      "row": 13,
+      "label": "IL-7",
+      "printed": "0.576"
+    },
+    {
+      "group": "Plasma",
+      "row": 13,
+      "label": "IL-7",
+      "printed": "0.311"
+    },
+    {
+      "group": "CSF",
+      "row": 14,
+      "label": "IL-8",
+      "printed": "0.377"
+    },
+    {
+      "group": "Plasma",
+      "row": 14,
+      "label": "IL-8",
+      "printed": "0.677"
+    },
+    {
+      "group": "CSF",
+      "row": 15,
+      "label": "IL-10",
+      "printed": "NA"
+    },
+    {
+      "group": "Plasma",
+      "row": 15,
+      "label": "IL-10",
+      "printed": "0.064"
+    },
+    {
+      "group": "CSF",
+      "row": 16,
+      "label": "IL-12_",
+      "printed": ""
+    },
+    {
+      "group": "Plasma",
+      "row": 16,
+      "label": "IL-12_",
+      "printed": ""
+    },
+    {
+      "group": "CSF",
+      "row": 17,
+      "label": "IL-23p40",
+      "printed": ">0.9999"
+    },
+    {
+      "group": "Plasma",
+      "row": 17,
+      "label": "IL23p40",
+      "printed": "0.967"
+    },
+    {
+      "group": "CSF",
+      "row": 18,
+      "label": "IL-13",
+      "printed": "NA"
+    },
+    {
+      "group": "Plasma",
+      "row": 18,
+      "label": "IL-13",
+      "printed": "NA"
+    },
+    {
+      "group": "CSF",
+      "row": 19,
+      "label": "I-15",
+      "printed": "0.652"
+    },
+    {
+      "group": "Plasma",
+      "row": 19,
+      "label": "IL-15",
+      "printed": "0.006"
+    },
+    {
+      "group": "CSF",
+      "row": 20,
+      "label": "IL-16",
+      "printed": "0.719"
+    },
+    {
+      "group": "Plasma",
+      "row": 20,
+      "label": "IL-16",
+      "printed": "0.860"
+    },
+    {
+      "group": "CSF",
+      "row": 21,
+      "label": "IL-17a",
+      "printed": "0.956"
+    },
+    {
+      "group": "Plasma",
+      "row": 21,
+      "label": "IL-17A",
+      "printed": "0.417"
+    },
+    {
+      "group": "CSF",
+      "row": 22,
+      "label": "IP-10",
+      "printed": "0.910"
+    },
+    {
+      "group": "Plasma",
+      "row": 22,
+      "label": "IP-10",
+      "printed": "0.470"
+    },
+    {
+      "group": "CSF",
+      "row": 23,
+      "label": "MCP-1",
+      "printed": "0.076"
+    },
+    {
+      "group": "Plasma",
+      "row": 23,
+      "label": "MCP1",
+      "printed": "0.208"
+    },
+    {
+      "group": "CSF",
+      "row": 24,
+      "label": "MCP-4",
+      "printed": "0.884"
+    },
+    {
+      "group": "Plasma",
+      "row": 24,
+      "label": "MCP4",
+      "printed": "0.155"
+    },
+    {
+      "group": "CSF",
+      "row": 25,
+      "label": "MDC",
+      "printed": "NA"
+    },
+    {
+      "group": "Plasma",
+      "row": 25,
+      "label": "MDC",
+      "printed": ">0.9999"
+    },
+    {
+      "group": "CSF",
+      "row": 26,
+      "label": "MIP-1a",
+      "printed": "NA"
+    },
+    {
+      "group": "Plasma",
+      "row": 26,
+      "label": "MIP-1a",
+      "printed": "0.279"
+    },
+    {
+      "group": "CSF",
+      "row": 27,
+      "label": "MIP-1b",
+      "printed": "0.383"
+    },
+    {
+      "group": "Plasma",
+      "row": 27,
+      "label": "MIP-1b",
+      "printed": "0.6772"
+    },
+    {
+      "group": "CSF",
+      "row": 28,
+      "label": "PIGF",
+      "printed": "0.118"
+    },
+    {
+      "group": "Plasma",
+      "row": 28,
+      "label": "PIGF",
+      "printed": "0.883"
+    },
+    {
+      "group": "CSF",
+      "row": 29,
+      "label": "SAA",
+      "printed": "0.055"
+    },
+    {
+      "group": "Plasma",
+      "row": 29,
+      "label": "SAA",
+      "printed": "0.340"
+    },
+    {
+      "group": "CSF",
+      "row": 30,
+      "label": "siCAM",
+      "printed": "0.165"
+    },
+    {
+      "group": "Plasma",
+      "row": 30,
+      "label": "siCAM",
+      "printed": "0.605"
+    },
+    {
+      "group": "CSF",
+      "row": 31,
+      "label": "svCAM",
+      "printed": "0.857"
+    },
+    {
+      "group": "Plasma",
+      "row": 31,
+      "label": "svCAM",
+      "printed": "0.721"
+    },
+    {
+      "group": "CSF",
+      "row": 32,
+      "label": "TARC",
+      "printed": "0.257"
+    },
+    {
+      "group": "Plasma",
+      "row": 32,
+      "label": "TARC",
+      "printed": "0.850"
+    },
+    {
+      "group": "CSF",
+      "row": 33,
+      "label": "Tie-2",
+      "printed": "NA"
+    },
+    {
+      "group": "Plasma",
+      "row": 33,
+      "label": "Tie-2",
+      "printed": "0.331"
+    },
+    {
+      "group": "CSF",
+      "row": 34,
+      "label": "TNF-a",
+      "printed": "NA"
+    },
+    {
+      "group": "Plasma",
+      "row": 34,
+      "label": "TNF-a",
+      "printed": "0.791"
+    },
+    {
+      "group": "CSF",
+      "row": 35,
+      "label": "TNF-b",
+      "printed": "NA"
+    },
+    {
+      "group": "Plasma",
+      "row": 35,
+      "label": "TNF-b",
+      "printed": "NA"
+    },
+    {
+      "group": "CSF",
+      "row": 36,
+      "label": "VEGF-A",
+      "printed": "0.203"
+    },
+    {
+      "group": "Plasma",
+      "row": 36,
+      "label": "VEGF-A",
+      "printed": "0.850"
+    },
+    {
+      "group": "CSF",
+      "row": 37,
+      "label": "VEGF-C",
+      "printed": "0.192"
+    },
+    {
+      "group": "Plasma",
+      "row": 37,
+      "label": "VEGF-C",
+      "printed": "0.791"
+    },
+    {
+      "group": "CSF",
+      "row": 38,
+      "label": "VEGF-D",
+      "printed": "0.199"
+    },
+    {
+      "group": "Plasma",
+      "row": 38,
+      "label": "VEGF-D",
+      "printed": "0.250"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: file:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Two papers, one image? · Citation Jenga</title>
+<style>/*SHARED*/
+h1{font-size:clamp(40px,6.2vw,75px);max-width:16ch;line-height:1;margin-bottom:18px}
+#choices{display:grid;gap:9px;grid-template-columns:repeat(6,minmax(0,1fr));margin:25px 0}
+#choices button{font-size:13px;text-align:left;line-height:1.35;padding:12px}
+button[aria-pressed=true]{background:var(--gold);color:#17171a;border-color:var(--gold)}
+#choices span{display:block;font-size:11px;margin-bottom:5px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+figure{margin:0;min-width:0}
+canvas,img{display:block;width:100%;height:auto;border-radius:5px}
+figcaption{font-size:14px;margin:8px 0 16px}
+#layer{touch-action:pan-y;cursor:ew-resize;position:relative;overflow:hidden;border-radius:6px;background:#0d0e11}
+#layer canvas{border-radius:0}
+#divider{position:absolute;top:0;bottom:0;width:2px;background:var(--gold);box-shadow:0 0 4px #111}
+input[type=range]{width:100%;accent-color:var(--gold);padding:0}
+.tools{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.tools button{font-size:14px;padding:9px 12px}
+#numbers{font-variant-numeric:tabular-nums}
+#numbers strong{color:var(--gold);font-size:22px}
+#bars{display:flex;align-items:flex-end;gap:3px;height:75px;margin:12px 0}
+#bars i{background:#9fcbdc;flex:1;border-radius:2px}
+#bars i.selected{background:var(--gold)}
+#bars i.control{background:#d4b8ff}
+#origin img{margin-bottom:16px}
+#origin .paper{position:relative}
+#origin .paper i{position:absolute;outline:3px solid #f21e64;box-shadow:0 0 0 5px #fff}
+@media(max-width:780px){#choices{grid-template-columns:repeat(3,minmax(0,1fr))}.duo{gap:6px}figcaption{font-size:12px}}
+</style>
+<main><nav><a href="./figures.html">← Image checks</a><a href="./paths.html">Trace 499 papers →</a><a href="./tools.html">All tools →</a></nav>
+<h1>Do the pictures tell the same story?</h1>
+<p>Pick a pair. Start with the labels, then slide across the aligned images. Switch to a neighboring panel to see how much of the resemblance comes from the overall shape.</p>
+<div id="choices"></div>
+<h2 id="title"></h2>
+<p id="status" role="status"></p>
+<section id="workspace" hidden>
+<div class="grid">
+<div>
+<small>Aligned view</small>
+<div id="layer"><canvas id="mix"></canvas><div id="divider"></div></div>
+<label for="split">Reveal A over B · <span id="position"></span></label>
+<input type="range" id="split" min="0" max="100" value="50" aria-label="Reveal first image">
+<div class="tools"><button id="wipe">Slide</button><button id="blend">Blend</button><button id="diff">Difference</button><button id="blink">Blink</button></div>
+</div>
+<div>
+<small>Original crops</small>
+<div class="duo"><figure><canvas id="left"></canvas><figcaption id="capA"></figcaption></figure><figure><canvas id="right"></canvas><figcaption id="capB"></figcaption></figure></div>
+<button id="control" aria-pressed="false">Use neighboring panel</button>
+<p id="transform"></p><div id="numbers"></div>
+</div></div>
+<h2>What needs checking?</h2><p id="note"></p>
+<details><summary>Compare the image detail</summary>
+<div id="bars"></div><p id="key"></p>
+<p id="parts"></p>
+<p>Detail correlation measures how closely local light and dark patterns line up after subtracting a Gaussian blur. A value near 1 indicates similar variation. A value near 0 means little linear association. The saved transforms were chosen after viewing the figures. These scores describe alignment. They are not probabilities, independent tests or evidence of intent.</p>
+<p>Dish scores use the central disk to avoid rims. Tissue scores use an inset rectangle with valid overlap. Labels and margins are excluded. The browser displays color crops. The saved measurements use the original files converted to grayscale in OpenCV.</p></details>
+<details id="origin"><summary>See the complete figures and source labels</summary><div class="grid" id="sources"></div></details>
+<div class="flex"><button id="save">Save measurements ↓</button><a id="permalink">Link to this comparison ↗</a></div>
+</section>
+<p>Lead from <a href="https://strangemodels.com/cancer/" target="_blank" rel="noreferrer">Strange Models ↗</a>. The four source figures are reproduced under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer" target="_blank">CC BY 4.0 ↗</a>. Credits, links and fingerprints accompany the full figures. Cropping, alignment and comparison overlays are ours.</p>
+</main><script>/*PLATES*/</script></html>

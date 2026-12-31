@@ -1,0 +1,338 @@
+[
+  {
+    "id": "NCT04500847",
+    "title": "Repurposing Nucleoside Reverse Transcriptase Inhibitors for Treatment of AD",
+    "checked": "2026-12-31",
+    "status": "UNKNOWN",
+    "lastKnown": "RECRUITING",
+    "verified": "2024-08",
+    "sponsor": "Butler Hospital",
+    "collaborators": [
+      "Alzheimer's Association",
+      "Brown University",
+      "The Miriam Hospital",
+      "Cedars-Sinai Medical Center"
+    ],
+    "design": [
+      "PHASE1",
+      "RANDOMIZED",
+      "PARALLEL",
+      "QUADRUPLE"
+    ],
+    "enrollment": 35,
+    "enrollmentType": "ESTIMATED",
+    "dates": [
+      {
+        "label": "Submitted",
+        "date": "2020-06-15",
+        "type": ""
+      },
+      {
+        "label": "Passed initial quality checks",
+        "date": "2020-08-03",
+        "type": ""
+      },
+      {
+        "label": "Posted",
+        "date": "2020-08-05",
+        "type": "ACTUAL"
+      },
+      {
+        "label": "Started",
+        "date": "2021-12-17",
+        "type": "ACTUAL"
+      },
+      {
+        "label": "Primary completion",
+        "date": "2026-03-31",
+        "type": "ESTIMATED"
+      },
+      {
+        "label": "Completed",
+        "date": "2026-03-31",
+        "type": "ESTIMATED"
+      },
+      {
+        "label": "Record updated",
+        "date": "2025-05-04",
+        "type": "ACTUAL"
+      }
+    ],
+    "interventions": [
+      "Emtriva Capsule",
+      "Placebo"
+    ],
+    "hasResults": false,
+    "results": [],
+    "outcomes": [
+      {
+        "tier": "PRIMARY",
+        "title": "Number of participants with treatment emergent adverse events (TEAE's) in the treatment group will be compared to the placebo group",
+        "time": "Baseline to the follow up study visit (7-8 months after first treatment)"
+      },
+      {
+        "tier": "SECONDARY",
+        "title": "Change from baseline in key inflammatory biomarkers; Tumor necrosis factor-alpha (TNF-α), Interleukin 1-beta (IL-1β), and Interferon-alpha (IFN-α)",
+        "time": "Baseline to the follow up study visit (7-8 months after first treatment)"
+      },
+      {
+        "tier": "SECONDARY",
+        "title": "Change in Mini Mental State Examination (MMSE) Total Scores",
+        "time": "Screening phase, month 3 and month 6 after first treatment"
+      },
+      {
+        "tier": "SECONDARY",
+        "title": "Change from baseline in Clinical Dementia Rating (CDR)",
+        "time": "Screening phase, month 3 and 6 months after first treatment"
+      },
+      {
+        "tier": "SECONDARY",
+        "title": "Change from baseline in Alzheimer's Disease Assessment Scale-cognitive (ADAS-Cog -13)",
+        "time": "Screening phase, month 3 and month 6 after first treatment"
+      },
+      {
+        "tier": "SECONDARY",
+        "title": "Change from baseline in Alzheimer's Disease Cooperative Study-Activities of Daily Living (ADCS-ADL)",
+        "time": "Screening phase, month 3 and month 6 after first treatment"
+      },
+      {
+        "tier": "SECONDARY",
+        "title": "Change from baseline in Free and Cued Selective Reminding Test (FCSRT+IR) with delayed recall",
+        "time": "Screening phase, month 3 and month 6 after first treatment"
+      },
+      {
+        "tier": "SECONDARY",
+        "title": "Change from baseline in cerebrospinal fluid (CSF) phosphorylated tau/amyloid beta 42 (pTau/Aβ42) ratios",
+        "time": "Screening phase to month 6-7 after first treatment"
+      }
+    ],
+    "references": [
+      {
+        "pmid": "40368603",
+        "type": "DERIVED"
+      },
+      {
+        "pmid": "34670118",
+        "type": "DERIVED"
+      }
+    ],
+    "flow": null
+  },
+  {
+    "id": "NCT04552795",
+    "title": "Pilot Study to Investigate the Safety and Feasibility of AntiRetroviral Therapy for Alzheimer's Disease",
+    "checked": "2026-12-31",
+    "status": "COMPLETED",
+    "lastKnown": "",
+    "verified": "2024-07",
+    "sponsor": "The University of Texas Health Science Center at San Antonio",
+    "collaborators": [
+      "Owens Medical Research Foundation"
+    ],
+    "design": [
+      "PHASE1",
+      "PHASE2",
+      "NA",
+      "SINGLE_GROUP",
+      "NONE"
+    ],
+    "enrollment": 12,
+    "enrollmentType": "ACTUAL",
+    "dates": [
+      {
+        "label": "Submitted",
+        "date": "2020-08-11",
+        "type": ""
+      },
+      {
+        "label": "Passed initial quality checks",
+        "date": "2020-09-10",
+        "type": ""
+      },
+      {
+        "label": "Posted",
+        "date": "2020-09-17",
+        "type": "ACTUAL"
+      },
+      {
+        "label": "Started",
+        "date": "2021-02-15",
+        "type": "ACTUAL"
+      },
+      {
+        "label": "Primary completion",
+        "date": "2023-05-04",
+        "type": "ACTUAL"
+      },
+      {
+        "label": "Completed",
+        "date": "2023-11-04",
+        "type": "ACTUAL"
+      },
+      {
+        "label": "First results posted",
+        "date": "2024-08-09",
+        "type": "ACTUAL"
+      },
+      {
+        "label": "Record updated",
+        "date": "2024-08-09",
+        "type": "ACTUAL"
+      }
+    ],
+    "interventions": [
+      "3TC"
+    ],
+    "hasResults": true,
+    "results": [
+      {
+        "tier": "PRIMARY",
+        "title": "Change in Reverse Transcriptase Activity From Baseline to 24 Weeks in Plasma of Study Participants",
+        "time": "Baseline to 24 weeks",
+        "counts": [
+          {
+            "label": "Open-Label 3TC",
+            "value": "12",
+            "units": "Participants"
+          }
+        ],
+        "status": "POSTED",
+        "population": ""
+      },
+      {
+        "tier": "PRIMARY",
+        "title": "3TC CNS Penetration",
+        "time": "24 weeks",
+        "counts": [
+          {
+            "label": "Open-Label 3TC",
+            "value": "7",
+            "units": "Participants"
+          }
+        ],
+        "status": "POSTED",
+        "population": "Three subjects removed due to missed blood or CSF draw; one subject removed based on the ROUT method of outlier analysis."
+      },
+      {
+        "tier": "SECONDARY",
+        "title": "Change in Dementia Severity From Baseline to Week 24 of Treatment Based on the PACC-5 Z-score",
+        "time": "Baseline to 24 weeks",
+        "counts": [
+          {
+            "label": "Baseline",
+            "value": "12",
+            "units": "Participants"
+          },
+          {
+            "label": "POST-Treatment",
+            "value": "12",
+            "units": "Participants"
+          }
+        ],
+        "status": "POSTED",
+        "population": ""
+      },
+      {
+        "tier": "SECONDARY",
+        "title": "Incidence of Treatment-Emergent Adverse Events",
+        "time": "Baseline to Week 24",
+        "counts": [
+          {
+            "label": "Open-Label 3TC",
+            "value": "12",
+            "units": "Participants"
+          }
+        ],
+        "status": "POSTED",
+        "population": ""
+      },
+      {
+        "tier": "SECONDARY",
+        "title": "Incidence of Treatment-Emergent Abnormal Vital Signs",
+        "time": "Baseline to Week 24",
+        "counts": [
+          {
+            "label": "Open-Label 3TC",
+            "value": "12",
+            "units": "Participants"
+          }
+        ],
+        "status": "POSTED",
+        "population": ""
+      }
+    ],
+    "outcomes": [
+      {
+        "tier": "PRIMARY",
+        "title": "Change in Reverse Transcriptase Activity From Baseline to 24 Weeks in Plasma of Study Participants",
+        "time": "Baseline to 24 weeks"
+      },
+      {
+        "tier": "PRIMARY",
+        "title": "3TC CNS Penetration",
+        "time": "24 weeks"
+      },
+      {
+        "tier": "SECONDARY",
+        "title": "Change in Dementia Severity From Baseline to Week 24 of Treatment Based on the PACC-5 Z-score",
+        "time": "Baseline to 24 weeks"
+      },
+      {
+        "tier": "SECONDARY",
+        "title": "Incidence of Treatment-Emergent Adverse Events",
+        "time": "Baseline to Week 24"
+      },
+      {
+        "tier": "SECONDARY",
+        "title": "Incidence of Treatment-Emergent Abnormal Vital Signs",
+        "time": "Baseline to Week 24"
+      }
+    ],
+    "references": [
+      {
+        "pmid": "40368603",
+        "type": "DERIVED"
+      }
+    ],
+    "flow": {
+      "periods": [
+        {
+          "title": "Overall Study",
+          "counts": [
+            {
+              "id": "FG000",
+              "name": "Open-Label 3TC",
+              "started": 12,
+              "completed": 12,
+              "unfinished": 0,
+              "cells": [
+                {
+                  "name": "STARTED",
+                  "count": 12,
+                  "comment": ""
+                },
+                {
+                  "name": "COMPLETED",
+                  "count": 12,
+                  "comment": ""
+                },
+                {
+                  "name": "NOT COMPLETED",
+                  "count": 0,
+                  "comment": ""
+                }
+              ],
+              "reasons": [],
+              "reasonTotal": null,
+              "gap": 0,
+              "reasonGap": null
+            }
+          ],
+          "unknown": false
+        }
+      ],
+      "recruitment": "Participants were recruited from University of Texas Health San Antonio outpatient clinics and through local flier/newspaper advertisements.",
+      "assignment": ""
+    }
+  }
+]

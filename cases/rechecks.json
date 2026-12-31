@@ -1,0 +1,68 @@
+[
+  {
+    "later": "35653225",
+    "claim": 5,
+    "direct": "31779273",
+    "pmc": "PMC10084276",
+    "anchor": "hon3038-bib-0008",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10084276.1/PMC10084276.1.xml",
+    "sha256": "2bfe124d90f728ec1567ccec0fcc59d20ac139ee2fc3cbce5ce3e2dca420990b",
+    "markers": 2,
+    "note": "The introduction groups Martin with other sources for treatment options, then cites Deckert and Martin for combined activity. It does not single out the six-cell-line result. The IKEMA subgroup reports a different combination and patient outcomes. The broad rationale may share background evidence."
+  },
+  {
+    "later": "32610578",
+    "claim": 2,
+    "direct": "30294326",
+    "pmc": "PMC7407972",
+    "anchor": "B91-cells-09-01578",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7407972.1/PMC7407972.1.xml",
+    "sha256": "268a4ecd7dde0a2b2fec8c366d8d441ac3d9a9649cf1fe1c6849a055dfd5c656",
+    "markers": 2,
+    "note": "Both grouped references concern clinical response or trial listings. The review uses a separate group of citations for cellular activity. Neither reference 91 marker makes the pomalidomide versus lenalidomide comparison."
+  },
+  {
+    "later": "40227595",
+    "claim": 2,
+    "direct": "30294326",
+    "pmc": "PMC11987838",
+    "anchor": "B46-cancers-17-01081",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11987838.1/PMC11987838.1.xml",
+    "sha256": "a22459f81b65201a219a0b9374d7d41c1c7468d9ceabc5fdf6b6979a6038c99a",
+    "markers": 1,
+    "note": "The isolated reference points to NK-cell activation and T-cell effects. It does not rank the two combination partners."
+  },
+  {
+    "later": "39468695",
+    "claim": 6,
+    "direct": "34351561",
+    "pmc": "PMC11514856",
+    "anchor": "CR83",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11514856.1/PMC11514856.1.xml",
+    "sha256": "d8f131e927c0e69e0b00cb9a84e6aaf1668f08555496ea0f5754b975b9875506",
+    "markers": 2,
+    "note": "The first citation groups two sources for several mechanisms. The next describes a therapeutic target. Neither relies on the relative enhancement attributed to the two partner drugs."
+  },
+  {
+    "later": "36632565",
+    "claim": 3,
+    "direct": "28249894",
+    "pmc": "PMC9828731",
+    "anchor": "cit0050",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9828731.1/PMC9828731.1.xml",
+    "sha256": "04c76e559a0c2296a42931ba30b027d7eae437f9750a1bd9d5ce658a858ea73f",
+    "markers": 1,
+    "note": "The paragraph discusses regulatory T cells and daratumumab. It does not invoke the specific combination of lysosomal and oxidative markers attributed to Jiang."
+  },
+  {
+    "later": "41226551",
+    "claim": 3,
+    "direct": "28249894",
+    "pmc": "PMC12610150",
+    "anchor": "B126-ijms-26-10512",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12610150.1/PMC12610150.1.xml",
+    "sha256": "fc080d7313a5867fc5c320571051e9c1c94576ff2f494e02491ad1fa918c512b",
+    "markers": 1,
+    "note": "The sentence concerns apoptosis without cross-linking. The combined marker observation needed for this branch is absent. A nearby discussion of approved regimens does not establish that observation."
+  }
+]

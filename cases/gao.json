@@ -1,0 +1,58 @@
+{
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11758384.1/41598_2025_87594_MOESM1_ESM.xlsx",
+  "sha256": "5995e306b40d1823cb385cc675fbba8685f18ed2d3b45b2ec30261ca78d70d78",
+  "doi": "10.1038/s41598-025-87594-4",
+  "compared": [
+    "BMI",
+    "EATV",
+    "EATD",
+    "Age",
+    "gender",
+    "Smoking",
+    "Family history of CHD",
+    "History of alcohol consumption",
+    "Hypertension",
+    "Diabetes mellitus",
+    "Hyperlipidemia",
+    "SBP",
+    "DBP",
+    "HbA1c",
+    "FBG",
+    "Triglyceride",
+    "HDL",
+    "LDL",
+    "Total cholesterol",
+    "ApoA",
+    "ApoB",
+    "CRP",
+    "Lymphocytes",
+    "Neutrophils",
+    "LVEF"
+  ],
+  "groups": [
+    {
+      "group": 0,
+      "rows": 180,
+      "distinctIDs": 180,
+      "withID": 180,
+      "distinct": 36,
+      "blankCells": 0,
+      "frequency": {
+        "5": 36
+      },
+      "period": 36
+    },
+    {
+      "group": 1,
+      "rows": 175,
+      "distinctIDs": 175,
+      "withID": 175,
+      "distinct": 175,
+      "blankCells": 0,
+      "frequency": {
+        "1": 175
+      },
+      "period": null
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Follow a claim · Citation Jenga</title>
+<style>/*SHARED*/
+h1{font-size:clamp(34px,5vw,68px);max-width:18ch;margin-bottom:16px}
+#branches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:22px 0}
+#branches button{font-size:14px;text-align:left;overflow-wrap:anywhere;background:#17181e}
+#branches button[aria-pressed=true]{border-color:var(--gold)}
+#branches span{display:block;margin:6px 0;font-size:12px;color:#d8d5ce;font-weight:400}
+.bar{display:flex;height:7px;background:#303138;border-radius:2px;overflow:hidden}
+.bar i{background:#9fcbdc}.bar i+i{background:#cfb6ff}
+:is(#list,#crossList) details{border-top:1px solid var(--line);padding-top:13px}
+:is(#list,#crossList) summary{color:var(--cream);font-size:17px;line-height:1.4}
+:is(#list,#crossList) summary span{display:block;color:var(--muted);font-size:13px;margin-top:.5em}
+#list article{border-left:3px solid #9fcbdc}
+#list article.wait{border-left-color:#cfb6ff}
+input,select{width:100%}
+@media(max-width:720px){#branches{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<main>
+<nav><a href="./index.html">← Citation Jenga</a><small>Jiang / Later citations</small><a href="./tools.html">All tools →</a></nav><p><a href="./versions.html">Compare two bibliographies ↗</a></p>
+<h1>How far did the claim travel?</h1>
+<p>The citation index links 4,740 later papers to Jiang’s 175 direct citations. Of these, <b>1,080</b> link to the 18 papers where a claim lost its cited support. Some links point to another report of the same trial.</p>
+<p>We screened 934 of 1,270 paths, including 737 originally screened without a keyword hit. None established that a later conclusion required the same finding. <b>336 paths across 291 papers</b> still need a usable passage.</p>
+<p>We checked the references on 856 paths. <a href="?paper=35960904">One table image</a> resolved a missing passage. <a href="?paper=40227746">One review</a> shows how a printed reference can lead to the wrong trial.</p>
+<details><summary>What counts as screened?</summary><p>Screening includes automated term checks and three inferred reference ranges in the Richardson branch. A search can miss paraphrases. An unresolved passage stays open. A citation outside the 18 branches has no claim-level assessment here. The historical <a href="./jiang.html">3D map</a> shows the original 17 branches.</p></details>
+<details id="cross">
+<summary>Inside the original 175 papers · 233 links and 20 additional preprints</summary>
+<p>120 papers cite both Jiang and at least one of the 18 sources. Among them, 13 of the claim papers cite one another through 26 links. Reading those passages revealed different uses of the cited work. None established another collapse.</p>
+<p>The other 207 links include 133 with direct markers, three inferred only from ranges and 71 awaiting passages. Adjacent markers can support different statements. Open a row to inspect the source.</p>
+<p>Explore the 20 preprints separately. Europe PMC linked seven to journal versions. Six of those journal records also cite the source. The remaining pair needs a closer look. These records are outside the 4,740 count.</p>
+<div class="grid">
+<label>Explore<select id="crossMode">
+<option value="between">Between claim papers · 26</option>
+<option value="located">Direct marker awaiting review · 133</option>
+<option value="range">Only an inferred range · 3</option>
+<option value="open">Needs passage · 71</option>
+<option value="all">All internal links · 233</option>
+<option value="pre">Preprints · 20</option></select></label>
+<label>Cited paper<select id="crossSource"><option value="">Any of the 18</option></select></label>
+</div>
+<label>Search these links<input type="search" id="crossQuery" placeholder="Author, title, PMID or review note"></label>
+<div class="flex"><p id="crossCount" role="status"></p><button id="crossSave">Save selection ↓</button></div>
+<div id="crossList"></div>
+<div class="flex"><button id="crossBack">Previous links</button><button id="crossNext">Next links</button></div>
+</details>
+<section>
+<small>Choose a claim · click again to clear</small>
+<p><span style="color:#9fcbdc">■</span> Screened &nbsp; <span style="color:#cfb6ff">■</span> Needs passage · Each bar shows proportions within one branch.</p>
+<div id="branches"></div>
+<div id="claim"></div>
+<div class="grid"><label>Find a later paper<input type="search" id="search" placeholder="Title, author, year or PMID"></label>
+<label>Show<select id="scope">
+<option value="paths">All 18 branches</option><option value="open">Needs passage</option><option value="checked">Screened paths</option><option value="many">Multiple branches</option><option value="audit">Checked against XML · 856</option><option value="read">ICARIA close reads · 38</option><option value="fixed">Corrected trial links · 28</option><option value="doi">DOI and PMID differ · 7</option><option value="verified">Rechecked in original XML</option><option value="nohit">No term hit</option><option value="hit">Term hit</option><option value="range">Inferred range · Richardson</option><option value="outside">Outside the 18 branches</option><option value="all">Entire network</option></select></label></div>
+<div class="flex"><button id="reset">Reset filters</button><button id="save">Save results ↓</button></div>
+<p id="count" role="status"></p>
+<div id="list"></div>
+<div class="flex"><button id="prev">Previous</button><span id="page"></span><button id="next">Next</button></div>
+</section>
+</main><script>/*NETWORK*/</script></html>

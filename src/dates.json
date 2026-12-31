@@ -1,0 +1,730 @@
+{
+  "notice": "2024-10-22",
+  "records": {
+    "31735560": {
+      "first": "2019-11-14",
+      "source": "Europe PMC electronic"
+    },
+    "30294326": {
+      "first": "2018-09-20",
+      "source": "Europe PMC electronic"
+    },
+    "28249894": {
+      "first": "2017-03-01",
+      "source": "Europe PMC electronic"
+    },
+    "30546360": {
+      "first": "2018-11-28",
+      "source": "Europe PMC electronic"
+    },
+    "31779273": {
+      "first": "2019-11-26",
+      "source": "Europe PMC electronic"
+    },
+    "34351561": {
+      "first": "2021-08-05",
+      "source": "Europe PMC electronic"
+    },
+    "36421358": {
+      "first": "2022-11-21",
+      "source": "Europe PMC electronic"
+    },
+    "27999737": {
+      "first": "2016-08-05",
+      "source": "Europe PMC electronic"
+    },
+    "35906622": {
+      "first": "2022-07-30",
+      "source": "Europe PMC electronic"
+    },
+    "27677481": {
+      "first": "2016-09-27",
+      "source": "Europe PMC electronic"
+    },
+    "34307150": {
+      "first": "2021-07-08",
+      "source": "Europe PMC electronic"
+    },
+    "34638353": {
+      "first": "2021-09-28",
+      "source": "Europe PMC electronic"
+    },
+    "36551511": {
+      "first": "2022-12-07",
+      "source": "Europe PMC electronic"
+    },
+    "31548533": {
+      "first": "2017-11-14",
+      "source": "Europe PMC electronic"
+    },
+    "30791598": {
+      "first": "2019-02-20",
+      "source": "Europe PMC electronic"
+    },
+    "32899714": {
+      "first": "2020-09-04",
+      "source": "Europe PMC electronic"
+    },
+    "34213061": {
+      "first": "2021-07-19",
+      "source": "Europe PMC electronic"
+    },
+    "29268619": {
+      "first": "2017-12-22",
+      "source": "Europe PMC electronic"
+    },
+    "40755766": {
+      "first": "2025-07-18",
+      "source": "Europe PMC electronic",
+      "received": "2025-04-16",
+      "accepted": "2025-06-30",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12313686.1/PMC12313686.1.xml",
+      "sha256": "83c806d7ca261e8fadf6a06e955b57eb02579917654d897bc9c3689286fad355",
+      "reference": "B55",
+      "bodyRetractionTerm": false
+    },
+    "40373598": {
+      "first": "2025-05-14",
+      "source": "Europe PMC electronic"
+    },
+    "39887821": {
+      "first": "2025-01-30",
+      "source": "Crossref online",
+      "issue": "2025-02"
+    },
+    "39607833": {
+      "first": "2024-11-28",
+      "source": "Europe PMC electronic",
+      "received": "2024-01-31",
+      "accepted": "2024-07-07",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11646945.1/PMC11646945.1.xml",
+      "sha256": "f19052410914c47db3cd053117082812a2df27fa168f919f93965605fb21d5a5",
+      "reference": "psp413206-bib-0015",
+      "bodyRetractionTerm": false
+    },
+    "39528489": {
+      "first": "2024-11-11",
+      "source": "Europe PMC electronic",
+      "received": "2023-07-11",
+      "accepted": "2024-04-08",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11554793.1/PMC11554793.1.xml",
+      "sha256": "36591cf67676dc7cf23ee293b3dac7a8544504e9abc5bd08cda502ee5e0cd3bf",
+      "reference": "CR16",
+      "bodyRetractionTerm": false
+    },
+    "39501292": {
+      "first": "2024-11-05",
+      "source": "Europe PMC electronic",
+      "received": "2024-07-23",
+      "accepted": "2024-10-15",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11539646.1/PMC11539646.1.xml",
+      "sha256": "17860a22f4213172b212e93d8d09fb3b4dee7da2ca63806f281c42c88db20bef",
+      "reference": "CR82",
+      "bodyRetractionTerm": false
+    },
+    "39384021": {
+      "first": "2024-10-09",
+      "source": "Europe PMC electronic"
+    },
+    "38299578": {
+      "first": "2024-07-01",
+      "source": "Europe PMC electronic"
+    },
+    "38832972": {
+      "first": "2024-06-03",
+      "source": "Europe PMC electronic"
+    },
+    "38758239": {
+      "first": "2024-05-17",
+      "source": "Europe PMC electronic"
+    },
+    "38961036": {
+      "first": "2024-07-04",
+      "source": "Europe PMC electronic"
+    },
+    "38983860": {
+      "first": "2024-06-25",
+      "source": "Europe PMC electronic"
+    },
+    "38830994": {
+      "first": "2024-06-03",
+      "source": "Europe PMC electronic"
+    },
+    "38797505": {
+      "first": "2024-05-24",
+      "source": "Europe PMC electronic"
+    },
+    "38799465": {
+      "first": "2024-05-10",
+      "source": "Europe PMC electronic"
+    },
+    "38646497": {
+      "first": "2024-04-09",
+      "source": "Europe PMC electronic"
+    },
+    "37584290": {
+      "first": "2024-02-01",
+      "source": "Europe PMC electronic"
+    },
+    "38147137": {
+      "first": "2023-12-26",
+      "source": "Europe PMC electronic"
+    },
+    "38177852": {
+      "first": "2024-01-04",
+      "source": "Europe PMC electronic"
+    },
+    "38151402": {
+      "first": "2023-12-26",
+      "source": "Europe PMC electronic"
+    },
+    "37648670": {
+      "first": "2023-11-01",
+      "source": "Europe PMC first publication"
+    },
+    "37840445": {
+      "first": "2023-10-15",
+      "source": "Europe PMC electronic"
+    },
+    "38004369": {
+      "first": "2023-11-20",
+      "source": "Europe PMC electronic"
+    },
+    "37729027": {
+      "first": "2023-09-30",
+      "source": "Europe PMC electronic"
+    },
+    "37576397": {
+      "first": "2023-07-24",
+      "source": "Europe PMC electronic"
+    },
+    "37316728": {
+      "first": "2023-06-14",
+      "source": "Europe PMC electronic"
+    },
+    "37002644": {
+      "first": "2023-03-31",
+      "source": "Europe PMC electronic"
+    },
+    "36959764": {
+      "first": "2023-03-01",
+      "source": "Europe PMC first publication"
+    },
+    "36826140": {
+      "first": "2023-02-15",
+      "source": "Europe PMC electronic"
+    },
+    "37190168": {
+      "first": "2023-04-11",
+      "source": "Europe PMC electronic"
+    },
+    "36782078": {
+      "first": "2023-02-13",
+      "source": "Europe PMC electronic"
+    },
+    "36614086": {
+      "first": "2022-12-30",
+      "source": "Europe PMC electronic"
+    },
+    "36866838": {
+      "first": "2023-03-03",
+      "source": "Europe PMC electronic"
+    },
+    "36433829": {
+      "first": "2022-12-15",
+      "source": "Europe PMC electronic"
+    },
+    "36834545": {
+      "first": "2023-02-05",
+      "source": "Europe PMC electronic"
+    },
+    "36073950": {
+      "first": "2022-12-01",
+      "source": "Europe PMC first publication"
+    },
+    "36726287": {
+      "first": "2023-02-01",
+      "source": "Europe PMC electronic"
+    },
+    "36328040": {
+      "first": "2022-11-01",
+      "source": "Europe PMC first publication"
+    },
+    "36372355": {
+      "first": "2022-11-11",
+      "source": "Europe PMC electronic"
+    },
+    "35989345": {
+      "first": "2023-01-01",
+      "source": "Europe PMC first publication"
+    },
+    "36239134": {
+      "first": "2022-10-14",
+      "source": "Europe PMC electronic"
+    },
+    "36251503": {
+      "first": "2022-10-31",
+      "source": "Europe PMC electronic"
+    },
+    "35943588": {
+      "first": "2022-08-09",
+      "source": "Europe PMC electronic"
+    },
+    "35594559": {
+      "first": "2022-08-01",
+      "source": "Europe PMC first publication"
+    },
+    "35687485": {
+      "first": "2022-08-01",
+      "source": "Europe PMC first publication"
+    },
+    "36139103": {
+      "first": "2022-09-08",
+      "source": "Europe PMC electronic"
+    },
+    "35726199": {
+      "first": "2022-06-20",
+      "source": "Europe PMC electronic"
+    },
+    "35871357": {
+      "first": "2022-08-18",
+      "source": "Europe PMC electronic"
+    },
+    "35784366": {
+      "first": "2022-06-17",
+      "source": "Europe PMC electronic"
+    },
+    "35842081": {
+      "first": "2022-07-14",
+      "source": "Europe PMC electronic"
+    },
+    "35641409": {
+      "first": "2022-04-08",
+      "source": "Europe PMC electronic"
+    },
+    "35355430": {
+      "first": "2022-04-17",
+      "source": "Europe PMC electronic"
+    },
+    "35404740": {
+      "first": "2022-04-11",
+      "source": "Europe PMC electronic"
+    },
+    "35201323": {
+      "first": "2022-02-01",
+      "source": "Europe PMC first publication"
+    },
+    "35151415": {
+      "first": "2022-02-10",
+      "source": "Europe PMC electronic"
+    },
+    "35342342": {
+      "first": "2022-02-21",
+      "source": "Europe PMC electronic"
+    },
+    "35903924": {
+      "first": "2022-01-01",
+      "source": "Europe PMC first publication"
+    },
+    "35106962": {
+      "first": "2022-02-02",
+      "source": "Europe PMC electronic"
+    },
+    "35148975": {
+      "first": "2022-01-19",
+      "source": "Europe PMC electronic"
+    },
+    "35867844": {
+      "first": "2022-01-01",
+      "source": "Europe PMC first publication"
+    },
+    "34996619": {
+      "first": "2021-11-26",
+      "source": "Europe PMC electronic"
+    },
+    "34553603": {
+      "first": "2021-09-23",
+      "source": "Europe PMC electronic"
+    },
+    "34885245": {
+      "first": "2021-12-06",
+      "source": "Europe PMC electronic"
+    },
+    "34521277": {
+      "first": "2021-09-15",
+      "source": "Europe PMC electronic"
+    },
+    "34625791": {
+      "first": "2021-12-01",
+      "source": "Europe PMC first publication"
+    },
+    "34301753": {
+      "first": "2021-10-01",
+      "source": "Europe PMC first publication"
+    },
+    "34376579": {
+      "first": "2021-08-10",
+      "source": "Europe PMC electronic"
+    },
+    "34177960": {
+      "first": "2021-06-11",
+      "source": "Europe PMC electronic"
+    },
+    "34097854": {
+      "first": "2021-06-04",
+      "source": "Europe PMC electronic"
+    },
+    "34361811": {
+      "first": "2021-07-31",
+      "source": "Europe PMC electronic"
+    },
+    "34313548": {
+      "first": "2021-07-27",
+      "source": "Europe PMC electronic"
+    },
+    "33871818": {
+      "first": "2021-04-19",
+      "source": "Europe PMC electronic"
+    },
+    "34298674": {
+      "first": "2021-07-10",
+      "source": "Europe PMC electronic"
+    },
+    "34185964": {
+      "first": "2021-07-08",
+      "source": "Europe PMC electronic"
+    },
+    "33440920": {
+      "first": "2021-07-01",
+      "source": "Europe PMC electronic"
+    },
+    "33839618": {
+      "first": "2021-03-29",
+      "source": "Europe PMC electronic"
+    },
+    "34272304": {
+      "first": "2021-07-01",
+      "source": "Europe PMC first publication"
+    },
+    "32586908": {
+      "first": "2021-04-01",
+      "source": "Europe PMC electronic"
+    },
+    "33769179": {
+      "first": "2021-04-08",
+      "source": "Europe PMC electronic"
+    },
+    "33980831": {
+      "first": "2021-05-12",
+      "source": "Europe PMC electronic"
+    },
+    "33080623": {
+      "first": "2021-03-01",
+      "source": "Europe PMC first publication"
+    },
+    "34050260": {
+      "first": "2021-05-28",
+      "source": "Europe PMC electronic"
+    },
+    "34072645": {
+      "first": "2021-05-31",
+      "source": "Europe PMC electronic"
+    },
+    "34036560": {
+      "first": "2021-05-25",
+      "source": "Europe PMC electronic"
+    },
+    "33585226": {
+      "first": "2021-01-27",
+      "source": "Europe PMC electronic"
+    },
+    "33802806": {
+      "first": "2021-03-17",
+      "source": "Europe PMC electronic"
+    },
+    "33467713": {
+      "first": "2021-01-15",
+      "source": "Europe PMC electronic"
+    },
+    "33799565": {
+      "first": "2021-03-11",
+      "source": "Europe PMC electronic"
+    },
+    "33149123": {
+      "first": "2020-11-02",
+      "source": "Europe PMC electronic"
+    },
+    "32958461": {
+      "first": "2020-09-21",
+      "source": "Europe PMC electronic"
+    },
+    "33139668": {
+      "first": "2020-11-01",
+      "source": "Europe PMC electronic"
+    },
+    "33021075": {
+      "first": "2020-10-23",
+      "source": "Europe PMC electronic"
+    },
+    "33111607": {
+      "first": "2020-12-01",
+      "source": "Europe PMC first publication"
+    },
+    "32922390": {
+      "first": "2020-08-14",
+      "source": "Europe PMC electronic"
+    },
+    "33126570": {
+      "first": "2020-10-28",
+      "source": "Europe PMC electronic"
+    },
+    "32975869": {
+      "first": "2020-10-15",
+      "source": "Europe PMC electronic"
+    },
+    "32822558": {
+      "first": "2020-09-08",
+      "source": "Europe PMC electronic"
+    },
+    "32444867": {
+      "first": "2020-05-23",
+      "source": "Europe PMC electronic"
+    },
+    "32347476": {
+      "first": "2020-06-01",
+      "source": "Europe PMC first publication"
+    },
+    "32531894": {
+      "first": "2020-06-10",
+      "source": "Europe PMC electronic"
+    },
+    "32331242": {
+      "first": "2020-04-22",
+      "source": "Europe PMC electronic"
+    },
+    "32331971": {
+      "first": "2020-04-02",
+      "source": "Europe PMC electronic"
+    },
+    "32516895": {
+      "first": "2020-06-05",
+      "source": "Europe PMC electronic"
+    },
+    "32651110": {
+      "first": "2020-06-07",
+      "source": "Europe PMC electronic"
+    },
+    "32194826": {
+      "first": "2020-02-03",
+      "source": "Europe PMC electronic"
+    },
+    "32193289": {
+      "first": "2020-03-19",
+      "source": "Europe PMC electronic"
+    },
+    "31861548": {
+      "first": "2019-12-19",
+      "source": "Europe PMC electronic"
+    },
+    "33353443": {
+      "first": "2020-01-01",
+      "source": "Europe PMC first publication"
+    },
+    "32259579": {
+      "first": "2020-04-04",
+      "source": "Europe PMC electronic"
+    },
+    "32050631": {
+      "first": "2020-02-10",
+      "source": "Europe PMC electronic"
+    },
+    "31783629": {
+      "first": "2019-11-27",
+      "source": "Europe PMC electronic"
+    },
+    "32060401": {
+      "first": "2020-02-14",
+      "source": "Europe PMC electronic"
+    },
+    "32117965": {
+      "first": "2020-02-07",
+      "source": "Europe PMC electronic"
+    },
+    "31936617": {
+      "first": "2020-01-09",
+      "source": "Europe PMC electronic"
+    },
+    "31847204": {
+      "first": "2019-12-13",
+      "source": "Europe PMC electronic"
+    },
+    "31766279": {
+      "first": "2019-11-13",
+      "source": "Europe PMC electronic"
+    },
+    "31277554": {
+      "first": "2019-07-11",
+      "source": "Europe PMC electronic"
+    },
+    "31409922": {
+      "first": "2019-08-13",
+      "source": "Europe PMC electronic"
+    },
+    "31068339": {
+      "first": "2019-06-01",
+      "source": "Europe PMC first publication"
+    },
+    "31118070": {
+      "first": "2019-05-22",
+      "source": "Europe PMC electronic"
+    },
+    "30862646": {
+      "first": "2019-03-12",
+      "source": "Europe PMC electronic"
+    },
+    "30850581": {
+      "first": "2019-03-08",
+      "source": "Europe PMC electronic"
+    },
+    "30826127": {
+      "first": "2019-01-01",
+      "source": "Europe PMC first publication"
+    },
+    "30694859": {
+      "first": "2019-01-01",
+      "source": "Europe PMC first publication"
+    },
+    "30394809": {
+      "first": "2018-11-13",
+      "source": "Europe PMC electronic"
+    },
+    "30692097": {
+      "first": "2019-01-28",
+      "source": "Europe PMC electronic"
+    },
+    "30544512": {
+      "first": "2018-12-07",
+      "source": "Europe PMC electronic"
+    },
+    "30071644": {
+      "first": "2018-08-01",
+      "source": "Europe PMC electronic"
+    },
+    "30329116": {
+      "first": "2018-11-01",
+      "source": "Europe PMC first publication"
+    },
+    "30231321": {
+      "first": "2018-05-01",
+      "source": "Europe PMC first publication"
+    },
+    "30147691": {
+      "first": "2018-08-10",
+      "source": "Europe PMC electronic"
+    },
+    "29465271": {
+      "first": "2018-02-28",
+      "source": "Europe PMC electronic"
+    },
+    "29702148": {
+      "first": "2018-04-24",
+      "source": "Europe PMC electronic"
+    },
+    "29222300": {
+      "first": "2017-12-01",
+      "source": "Europe PMC first publication"
+    },
+    "29118010": {
+      "first": "2017-11-08",
+      "source": "Europe PMC electronic"
+    },
+    "29348814": {
+      "first": "2017-12-26",
+      "source": "Europe PMC electronic"
+    },
+    "28838937": {
+      "first": "2017-08-01",
+      "source": "Europe PMC first publication"
+    },
+    "28725493": {
+      "first": "2017-07-14",
+      "source": "Europe PMC electronic"
+    },
+    "29137114": {
+      "first": "2017-11-11",
+      "source": "Europe PMC electronic"
+    },
+    "28604120": {
+      "first": "2017-07-05",
+      "source": "Europe PMC electronic"
+    },
+    "28751187": {
+      "first": "2017-07-24",
+      "source": "Europe PMC electronic"
+    },
+    "28210004": {
+      "first": "2017-02-17",
+      "source": "Europe PMC electronic"
+    },
+    "28060563": {
+      "first": "2017-01-11",
+      "source": "Europe PMC electronic"
+    },
+    "28035914": {
+      "first": "2017-01-01",
+      "source": "Europe PMC first publication"
+    },
+    "27913523": {
+      "first": "2016-12-01",
+      "source": "Europe PMC first publication"
+    },
+    "28116920": {
+      "first": "2017-01-27",
+      "source": "Europe PMC electronic"
+    },
+    "28259300": {
+      "first": "2017-01-27",
+      "source": "Europe PMC electronic"
+    },
+    "28151713": {
+      "first": "2016-11-01",
+      "source": "Europe PMC first publication"
+    },
+    "27351375": {
+      "first": "2016-07-05",
+      "source": "Europe PMC electronic"
+    },
+    "26864107": {
+      "first": "2016-03-01",
+      "source": "Europe PMC first publication"
+    },
+    "27825467": {
+      "first": "2016-06-01",
+      "source": "Europe PMC first publication"
+    },
+    "27418644": {
+      "first": "2016-07-14",
+      "source": "Europe PMC electronic"
+    },
+    "27127303": {
+      "first": "2016-04-28",
+      "source": "Europe PMC electronic"
+    },
+    "27316683": {
+      "first": "2016-06-17",
+      "source": "Europe PMC electronic"
+    },
+    "27696255": {
+      "first": "2016-01-01",
+      "source": "Europe PMC first publication"
+    },
+    "26898556": {
+      "first": "2016-04-01",
+      "source": "Europe PMC first publication"
+    },
+    "26599521": {
+      "first": "2015-11-24",
+      "source": "Europe PMC electronic"
+    }
+  }
+}

@@ -1,0 +1,1208 @@
+[
+ {
+  "flow": {
+   "periods": [
+    {
+     "title": "Overall Study",
+     "counts": [
+      {
+       "id": "FG000",
+       "name": "Randomized: Lenalidomide+Bortezomib+Dexamethasone (RVd)",
+       "started": 103,
+       "completed": 76,
+       "unfinished": 27,
+       "cells": [
+        {
+         "name": "STARTED",
+         "count": 103,
+         "comment": ""
+        },
+        {
+         "name": "Treated (Safety Analysis Set)",
+         "count": 101,
+         "comment": ""
+        },
+        {
+         "name": "COMPLETED",
+         "count": 76,
+         "comment": ""
+        },
+        {
+         "name": "NOT COMPLETED",
+         "count": 27,
+         "comment": ""
+        }
+       ],
+       "reasons": [
+        {
+         "name": "Death",
+         "count": 0
+        },
+        {
+         "name": "Lost to Follow-up",
+         "count": 5
+        },
+        {
+         "name": "Withdrawal by Subject",
+         "count": 17
+        },
+        {
+         "name": "Other",
+         "count": 4
+        },
+        {
+         "name": "Progressive Disease",
+         "count": 1
+        },
+        {
+         "name": "Screen Failure",
+         "count": 0
+        }
+       ],
+       "reasonTotal": 27,
+       "gap": 0,
+       "reasonGap": 0
+      },
+      {
+       "id": "FG001",
+       "name": "Randomized: Daratumumab+RVd (D-RVd)",
+       "started": 104,
+       "completed": 88,
+       "unfinished": 16,
+       "cells": [
+        {
+         "name": "STARTED",
+         "count": 104,
+         "comment": ""
+        },
+        {
+         "name": "Treated (Safety Analysis Set)",
+         "count": 100,
+         "comment": ""
+        },
+        {
+         "name": "COMPLETED",
+         "count": 88,
+         "comment": ""
+        },
+        {
+         "name": "NOT COMPLETED",
+         "count": 16,
+         "comment": ""
+        }
+       ],
+       "reasons": [
+        {
+         "name": "Death",
+         "count": 1
+        },
+        {
+         "name": "Lost to Follow-up",
+         "count": 4
+        },
+        {
+         "name": "Withdrawal by Subject",
+         "count": 8
+        },
+        {
+         "name": "Other",
+         "count": 1
+        },
+        {
+         "name": "Progressive Disease",
+         "count": 0
+        },
+        {
+         "name": "Screen Failure",
+         "count": 2
+        }
+       ],
+       "reasonTotal": 16,
+       "gap": 0,
+       "reasonGap": 0
+      },
+      {
+       "id": "FG002",
+       "name": "Safety Run-in: D-RVd",
+       "started": 16,
+       "completed": 15,
+       "unfinished": 1,
+       "cells": [
+        {
+         "name": "STARTED",
+         "count": 16,
+         "comment": ""
+        },
+        {
+         "name": "Treated (Safety Analysis Set)",
+         "count": 16,
+         "comment": ""
+        },
+        {
+         "name": "COMPLETED",
+         "count": 15,
+         "comment": ""
+        },
+        {
+         "name": "NOT COMPLETED",
+         "count": 1,
+         "comment": ""
+        }
+       ],
+       "reasons": [
+        {
+         "name": "Death",
+         "count": 0
+        },
+        {
+         "name": "Lost to Follow-up",
+         "count": 1
+        },
+        {
+         "name": "Withdrawal by Subject",
+         "count": 0
+        },
+        {
+         "name": "Other",
+         "count": 0
+        },
+        {
+         "name": "Progressive Disease",
+         "count": 0
+        },
+        {
+         "name": "Screen Failure",
+         "count": 0
+        }
+       ],
+       "reasonTotal": 1,
+       "gap": 0,
+       "reasonGap": 0
+      }
+     ],
+     "unknown": false
+    }
+   ],
+   "recruitment": "223 across the three groups. A second randomization for one person accounts for the registry enrollment of 224.",
+   "assignment": "The participant was counted in D-RVd for intention-to-treat analyses and RVd for safety. The safety analysis therefore has 99 and 102 participants respectively."
+  },
+  "id": "NCT02874742",
+  "title": "Study Comparing Daratumumab, Lenalidomide, Bortezomib, and Dexamethasone (D-RVd) Versus Lenalidomide, Bortezomib, and Dexamethasone (RVd) in Subjects With Newly Diagnosed Multiple Myeloma",
+  "checked": "2026-12-31",
+  "status": "COMPLETED",
+  "lastKnown": "",
+  "verified": "2025-01",
+  "sponsor": "Janssen Research & Development, LLC",
+  "collaborators": [],
+  "design": [
+   "PHASE2",
+   "RANDOMIZED",
+   "PARALLEL",
+   "NONE"
+  ],
+  "enrollment": 224,
+  "enrollmentType": "ACTUAL",
+  "dates": [
+   {
+    "label": "Submitted",
+    "date": "2016-08-01",
+    "type": ""
+   },
+   {
+    "label": "Passed initial quality checks",
+    "date": "2016-08-17",
+    "type": ""
+   },
+   {
+    "label": "Posted",
+    "date": "2016-08-22",
+    "type": "ESTIMATED"
+   },
+   {
+    "label": "Started",
+    "date": "2016-08-29",
+    "type": "ACTUAL"
+   },
+   {
+    "label": "Primary completion",
+    "date": "2019-01-25",
+    "type": "ACTUAL"
+   },
+   {
+    "label": "Completed",
+    "date": "2022-04-08",
+    "type": "ACTUAL"
+   },
+   {
+    "label": "First results posted",
+    "date": "2020-02-07",
+    "type": "ACTUAL"
+   },
+   {
+    "label": "Record updated",
+    "date": "2025-02-04",
+    "type": "ACTUAL"
+   }
+  ],
+  "interventions": [
+   "Lenalidomide",
+   "Bortezomib",
+   "Dexamethasone",
+   "Daratumumab"
+  ],
+  "hasResults": true,
+  "results": [
+   {
+    "tier": "PRIMARY",
+    "title": "Percentage of Participants With Stringent Complete Response (sCR)",
+    "time": "From randomization to post-ASCT consolidation (after Cycle 6) before maintenance treatment (up to 10 months)",
+    "counts": [
+     {
+      "label": "Randomized: Lenalidomide+Bortezomib+Dexamethasone (RVd)",
+      "value": "97",
+      "units": "Participants"
+     },
+     {
+      "label": "Randomized: Daratumumab+RVd (D-RVd)",
+      "value": "99",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Percentage of Participants With Complete Response (CR) or Better",
+    "time": "From randomization to end of following: induction treatment, ASCT, post-ASCT consolidation (after Cycle 6) and at the end of maintenance period of 24 months (overall duration up to 34 months)",
+    "counts": [
+     {
+      "label": "Randomized: Lenalidomide+Bortezomib+Dexamethasone (RVd)",
+      "value": "98",
+      "units": "Participants"
+     },
+     {
+      "label": "Randomized: Daratumumab+RVd (D-RVd)",
+      "value": "100",
+      "units": "Participants"
+     },
+     {
+      "label": "Safety Run-in: D-RVd",
+      "value": "16",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Percentage of Participants With Overall Stringent Complete Response (sCR)",
+    "time": "From randomization to end of following: induction treatment, ASCT, post-ASCT consolidation (after Cycle 6) and at the end of maintenance treatment of 24 months (overall duration up to 34 months)",
+    "counts": [
+     {
+      "label": "Randomized: Lenalidomide+Bortezomib+Dexamethasone (RVd)",
+      "value": "98",
+      "units": "Participants"
+     },
+     {
+      "label": "Randomized: Daratumumab+RVd (D-RVd)",
+      "value": "100",
+      "units": "Participants"
+     },
+     {
+      "label": "Safety Run-in: D-RVd",
+      "value": "16",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Percentage of Participants With Overall Response Rate (ORR)",
+    "time": "From randomization to end of following: induction treatment, ASCT, post-ASCT consolidation (after Cycle 6) and at the end of maintenance treatment of 24 months (overall duration up to 34 months)",
+    "counts": [
+     {
+      "label": "Randomized: Lenalidomide+Bortezomib+Dexamethasone (RVd)",
+      "value": "98",
+      "units": "Participants"
+     },
+     {
+      "label": "Randomized: Daratumumab+RVd (D-RVd)",
+      "value": "100",
+      "units": "Participants"
+     },
+     {
+      "label": "Safety Run-in: D-RVd",
+      "value": "16",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Percentage of Participants Who Achieved Very Good Partial Response (VGPR) or Better",
+    "time": "From randomization to end of following: induction treatment, ASCT, post-ASCT consolidation (after Cycle 6) and at the end of maintenance period of 24 months (overall duration up to 34 months)",
+    "counts": [
+     {
+      "label": "Randomized: Lenalidomide+Bortezomib+Dexamethasone (RVd)",
+      "value": "98",
+      "units": "Participants"
+     },
+     {
+      "label": "Randomized: Daratumumab+RVd (D-RVd)",
+      "value": "100",
+      "units": "Participants"
+     },
+     {
+      "label": "Safety Run-in: D-RVd",
+      "value": "16",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Percentage of Participants With Negative Minimal Residual Disease (MRD)",
+    "time": "From randomization to end of following: induction treatment, post-ASCT consolidation (after Cycle 6) (up to 4.5 months), and at the end of maintenance period of 24 months (overall duration up to 34 months)",
+    "counts": [
+     {
+      "label": "Randomized: Lenalidomide+Bortezomib+Dexamethasone (RVd)",
+      "value": "103",
+      "units": "Participants"
+     },
+     {
+      "label": "Randomized: Daratumumab+RVd (D-RVd)",
+      "value": "104",
+      "units": "Participants"
+     },
+     {
+      "label": "Safety Run-in: D-RVd",
+      "value": "16",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Duration of Complete Response or Better",
+    "time": "From randomization to the date of first documented evidence of progressive disease or relapse from CR (up to 5 years)",
+    "counts": [
+     {
+      "label": "Randomized: Lenalidomide+Bortezomib+Dexamethasone (RVd)",
+      "value": "90",
+      "units": "Participants"
+     },
+     {
+      "label": "Randomized: Daratumumab+RVd (D-RVd)",
+      "value": "99",
+      "units": "Participants"
+     },
+     {
+      "label": "Safety Run-in: D-RVd",
+      "value": "16",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Duration of Stringent Complete Response (sCR)",
+    "time": "From randomization to the date of first documented evidence of progressive disease or relapse from sCR (up to 5 years)",
+    "counts": [
+     {
+      "label": "Randomized: Lenalidomide+Bortezomib+Dexamethasone (RVd)",
+      "value": "90",
+      "units": "Participants"
+     },
+     {
+      "label": "Randomized: Daratumumab+RVd (D-RVd)",
+      "value": "99",
+      "units": "Participants"
+     },
+     {
+      "label": "Safety Run-in: D-RVd",
+      "value": "16",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Time to Stringent Complete Response (sCR)",
+    "time": "From randomization to the date of initial documentation of sCR (up to 5 years)",
+    "counts": [
+     {
+      "label": "Randomized: Lenalidomide+Bortezomib+Dexamethasone (RVd)",
+      "value": "98",
+      "units": "Participants"
+     },
+     {
+      "label": "Randomized: Daratumumab+RVd (D-RVd)",
+      "value": "100",
+      "units": "Participants"
+     },
+     {
+      "label": "Safety Run-in: D-RVd",
+      "value": "16",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Time to Complete Response or Better",
+    "time": "From randomization to the date of initial documentation of CR (up to 5 years)",
+    "counts": [
+     {
+      "label": "Randomized: Lenalidomide+Bortezomib+Dexamethasone (RVd)",
+      "value": "98",
+      "units": "Participants"
+     },
+     {
+      "label": "Randomized: Daratumumab+RVd (D-RVd)",
+      "value": "100",
+      "units": "Participants"
+     },
+     {
+      "label": "Safety Run-in: D-RVd",
+      "value": "16",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Time to Very Good Partial Response (VGPR) or Better",
+    "time": "From randomization to the date of initial documentation of VGPR or better (up to 5 years)",
+    "counts": [
+     {
+      "label": "Randomized: Lenalidomide+Bortezomib+Dexamethasone (RVd)",
+      "value": "98",
+      "units": "Participants"
+     },
+     {
+      "label": "Randomized: Daratumumab+RVd (D-RVd)",
+      "value": "100",
+      "units": "Participants"
+     },
+     {
+      "label": "Safety Run-in: D-RVd",
+      "value": "16",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Time to Partial Response (PR) or Better",
+    "time": "From randomization to the date of initial documentation of PR or better (up to 5 years)",
+    "counts": [
+     {
+      "label": "Randomized: Lenalidomide+Bortezomib+Dexamethasone (RVd)",
+      "value": "98",
+      "units": "Participants"
+     },
+     {
+      "label": "Randomized: Daratumumab+RVd (D-RVd)",
+      "value": "100",
+      "units": "Participants"
+     },
+     {
+      "label": "Safety Run-in: D-RVd",
+      "value": "16",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Progression-free Survival (PFS)",
+    "time": "From randomization to the date of first documented evidence of progressive disease or death (up to 5 years)",
+    "counts": [
+     {
+      "label": "Randomized: Lenalidomide+Bortezomib+Dexamethasone (RVd)",
+      "value": "103",
+      "units": "Participants"
+     },
+     {
+      "label": "Randomized: Daratumumab+RVd (D-RVd)",
+      "value": "104",
+      "units": "Participants"
+     },
+     {
+      "label": "Safety Run-in: D-RVd",
+      "value": "16",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Overall Survival (OS)",
+    "time": "From randomization to the date of initial documentation of participant's death (up to 5 years)",
+    "counts": [
+     {
+      "label": "Randomized: Lenalidomide+Bortezomib+Dexamethasone (RVd)",
+      "value": "103",
+      "units": "Participants"
+     },
+     {
+      "label": "Randomized: Daratumumab+RVd (D-RVd)",
+      "value": "104",
+      "units": "Participants"
+     },
+     {
+      "label": "Safety Run-in: D-RVd",
+      "value": "16",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Time to Progression (TTP)",
+    "time": "From randomization to the date of first documented evidence of progressive disease (up to 5 years)",
+    "counts": [
+     {
+      "label": "Randomized: Lenalidomide+Bortezomib+Dexamethasone (RVd)",
+      "value": "103",
+      "units": "Participants"
+     },
+     {
+      "label": "Randomized: Daratumumab+RVd (D-RVd)",
+      "value": "104",
+      "units": "Participants"
+     },
+     {
+      "label": "Safety Run-in: D-RVd",
+      "value": "16",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Duration of Response",
+    "time": "From the date of initial documentation of a response (PR or better) to the date of first documented evidence of progressive (up to 5 years)",
+    "counts": [
+     {
+      "label": "Randomized: Lenalidomide+Bortezomib+Dexamethasone (RVd)",
+      "value": "90",
+      "units": "Participants"
+     },
+     {
+      "label": "Randomized: Daratumumab+RVd (D-RVd)",
+      "value": "99",
+      "units": "Participants"
+     },
+     {
+      "label": "Safety Run-in: D-RVd",
+      "value": "16",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   }
+  ],
+  "outcomes": [
+   {
+    "tier": "PRIMARY",
+    "title": "Percentage of Participants With Stringent Complete Response (sCR)",
+    "time": "From randomization to post-ASCT consolidation (after Cycle 6) before maintenance treatment (up to 10 months)"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Percentage of Participants With Complete Response (CR) or Better",
+    "time": "From randomization to end of following: induction treatment, ASCT, post-ASCT consolidation (after Cycle 6) and at the end of maintenance period of 24 months (overall duration up to 34 months)"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Percentage of Participants With Overall Stringent Complete Response (sCR)",
+    "time": "From randomization to end of following: induction treatment, ASCT, post-ASCT consolidation (after Cycle 6) and at the end of maintenance treatment of 24 months (overall duration up to 34 months)"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Percentage of Participants With Overall Response Rate (ORR)",
+    "time": "From randomization to end of following: induction treatment, ASCT, post-ASCT consolidation (after Cycle 6) and at the end of maintenance treatment of 24 months (overall duration up to 34 months)"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Percentage of Participants Who Achieved Very Good Partial Response (VGPR) or Better",
+    "time": "From randomization to end of following: induction treatment, ASCT, post-ASCT consolidation (after Cycle 6) and at the end of maintenance period of 24 months (overall duration up to 34 months)"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Percentage of Participants With Negative Minimal Residual Disease (MRD)",
+    "time": "From randomization to end of following: induction treatment, post-ASCT consolidation (after Cycle 6) (up to 4.5 months), and at the end of maintenance period of 24 months (overall duration up to 34 months)"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Duration of Complete Response or Better",
+    "time": "From randomization to the date of first documented evidence of progressive disease or relapse from CR (up to 5 years)"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Duration of Stringent Complete Response (sCR)",
+    "time": "From randomization to the date of first documented evidence of progressive disease or relapse from sCR (up to 5 years)"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Time to Stringent Complete Response (sCR)",
+    "time": "From randomization to the date of initial documentation of sCR (up to 5 years)"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Time to Complete Response or Better",
+    "time": "From randomization to the date of initial documentation of CR (up to 5 years)"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Time to Very Good Partial Response (VGPR) or Better",
+    "time": "From randomization to the date of initial documentation of VGPR or better (up to 5 years)"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Time to Partial Response (PR) or Better",
+    "time": "From randomization to the date of initial documentation of PR or better (up to 5 years)"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Progression-free Survival (PFS)",
+    "time": "From randomization to the date of first documented evidence of progressive disease or death (up to 5 years)"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Overall Survival (OS)",
+    "time": "From randomization to the date of initial documentation of participant's death (up to 5 years)"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Time to Progression (TTP)",
+    "time": "From randomization to the date of first documented evidence of progressive disease (up to 5 years)"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Duration of Response",
+    "time": "From the date of initial documentation of a response (PR or better) to the date of first documented evidence of progressive (up to 5 years)"
+   }
+  ],
+  "references": [
+   {
+    "pmid": "39452950",
+    "type": "DERIVED"
+   },
+   {
+    "pmid": "39287147",
+    "type": "DERIVED"
+   },
+   {
+    "pmid": "38977707",
+    "type": "DERIVED"
+   },
+   {
+    "pmid": "38649340",
+    "type": "DERIVED"
+   },
+   {
+    "pmid": "38622840",
+    "type": "DERIVED"
+   },
+   {
+    "pmid": "38504552",
+    "type": "DERIVED"
+   },
+   {
+    "pmid": "37708911",
+    "type": "DERIVED"
+   },
+   {
+    "pmid": "36799429",
+    "type": "DERIVED"
+   },
+   {
+    "pmid": "36111391",
+    "type": "DERIVED"
+   },
+   {
+    "pmid": "35985959",
+    "type": "DERIVED"
+   },
+   {
+    "pmid": "33606004",
+    "type": "DERIVED"
+   },
+   {
+    "pmid": "32325490",
+    "type": "DERIVED"
+   }
+  ],
+  "sha256": "867ecc99c5a9fb37732c2299f13df3b52e7f9b7f5d31e332b9cd4f3189dc2876",
+  "notes": "Selected fields. Flow notes paraphrased. See the registry for complete outcome definitions."
+ },
+ {
+  "flow": {
+   "periods": [
+    {
+     "title": "Overall Study",
+     "counts": [
+      {
+       "id": "FG000",
+       "name": "Velcade Lenalidomide Dexamethasone (VRd)",
+       "started": 354,
+       "completed": 295,
+       "unfinished": 59,
+       "cells": [
+        {
+         "name": "STARTED",
+         "count": 354,
+         "comment": ""
+        },
+        {
+         "name": "COMPLETED",
+         "count": 295,
+         "comment": "Includes participants still in follow-up."
+        },
+        {
+         "name": "NOT COMPLETED",
+         "count": 59,
+         "comment": ""
+        }
+       ],
+       "reasons": [
+        {
+         "name": "Adverse Event",
+         "count": 1
+        },
+        {
+         "name": "Death",
+         "count": 44
+        },
+        {
+         "name": "Lost to Follow-up",
+         "count": 3
+        },
+        {
+         "name": "Withdrawal by Subject",
+         "count": 11
+        }
+       ],
+       "reasonTotal": 59,
+       "gap": 0,
+       "reasonGap": 0
+      },
+      {
+       "id": "FG001",
+       "name": "Daratumumab + VRd (D-VRd)",
+       "started": 355,
+       "completed": 306,
+       "unfinished": 49,
+       "cells": [
+        {
+         "name": "STARTED",
+         "count": 355,
+         "comment": ""
+        },
+        {
+         "name": "COMPLETED",
+         "count": 306,
+         "comment": "Includes participants still in follow-up."
+        },
+        {
+         "name": "NOT COMPLETED",
+         "count": 49,
+         "comment": ""
+        }
+       ],
+       "reasons": [
+        {
+         "name": "Adverse Event",
+         "count": 0
+        },
+        {
+         "name": "Death",
+         "count": 34
+        },
+        {
+         "name": "Lost to Follow-up",
+         "count": 5
+        },
+        {
+         "name": "Withdrawal by Subject",
+         "count": 10
+        }
+       ],
+       "reasonTotal": 49,
+       "gap": 0,
+       "reasonGap": 0
+      }
+     ],
+     "unknown": false
+    }
+   ],
+   "recruitment": "",
+   "assignment": ""
+  },
+  "id": "NCT03710603",
+  "title": "Daratumumab, VELCADE (Bortezomib), Lenalidomide and Dexamethasone Compared to VELCADE, Lenalidomide and Dexamethasone in Subjects With Previously Untreated Multiple Myeloma",
+  "checked": "2026-12-31",
+  "status": "ACTIVE_NOT_RECRUITING",
+  "lastKnown": "",
+  "verified": "2026-01",
+  "sponsor": "Stichting European Myeloma Network",
+  "collaborators": [
+   "Janssen Research & Development, LLC"
+  ],
+  "design": [
+   "PHASE3",
+   "RANDOMIZED",
+   "PARALLEL",
+   "NONE"
+  ],
+  "enrollment": 709,
+  "enrollmentType": "ACTUAL",
+  "dates": [
+   {
+    "label": "Submitted",
+    "date": "2018-10-08",
+    "type": ""
+   },
+   {
+    "label": "Passed initial quality checks",
+    "date": "2018-10-15",
+    "type": ""
+   },
+   {
+    "label": "Posted",
+    "date": "2018-10-18",
+    "type": "ACTUAL"
+   },
+   {
+    "label": "Started",
+    "date": "2018-12-14",
+    "type": "ACTUAL"
+   },
+   {
+    "label": "Primary completion",
+    "date": "2023-08-01",
+    "type": "ACTUAL"
+   },
+   {
+    "label": "Completed",
+    "date": "2029-11",
+    "type": "ESTIMATED"
+   },
+   {
+    "label": "First results posted",
+    "date": "2024-12-24",
+    "type": "ACTUAL"
+   },
+   {
+    "label": "Record updated",
+    "date": "2026-02-10",
+    "type": "ACTUAL"
+   }
+  ],
+  "interventions": [
+   "Daratumumab",
+   "Velcade",
+   "Lenalidomide",
+   "dexamethasone"
+  ],
+  "hasResults": true,
+  "results": [
+   {
+    "tier": "PRIMARY",
+    "title": "Progression Free Survival (PFS)",
+    "time": "From the date of randomization to either progressive disease or death whichever occurred first, up to a maximum follow-up time of 54.41 months.",
+    "counts": [
+     {
+      "label": "Velcade Lenalidomide Dexamethasone (VRd)",
+      "value": "354",
+      "units": "Participants"
+     },
+     {
+      "label": "Daratumumab + VRd (D-VRd)",
+      "value": "355",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Overall MRD Negativity Rate",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months.",
+    "counts": [
+     {
+      "label": "Velcade Lenalidomide Dexamethasone (VRd)",
+      "value": "354",
+      "units": "Participants"
+     },
+     {
+      "label": "Daratumumab + VRd (D-VRd)",
+      "value": "355",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Percentage of Participants With Overall Response Rate (ORR)",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months",
+    "counts": [
+     {
+      "label": "Velcade Lenalidomide Dexamethasone (VRd)",
+      "value": "354",
+      "units": "Participants"
+     },
+     {
+      "label": "Daratumumab + VRd (D-VRd)",
+      "value": "355",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Percentage of Participants With Overall Complete Response (CR) or Better",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months",
+    "counts": [
+     {
+      "label": "Velcade Lenalidomide Dexamethasone (VRd)",
+      "value": "354",
+      "units": "Participants"
+     },
+     {
+      "label": "Daratumumab + VRd (D-VRd)",
+      "value": "355",
+      "units": "Participants"
+     }
+    ],
+    "status": "POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Progression-free Survival on the Next Line of Therapy (PFS2)",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months",
+    "counts": [],
+    "status": "NOT_POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Overall Survival (OS)",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months",
+    "counts": [],
+    "status": "NOT_POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Time to Response",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months",
+    "counts": [],
+    "status": "NOT_POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Duration of Response",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months",
+    "counts": [],
+    "status": "NOT_POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Pharmacokinetic Concentrations of Daratumumab",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months",
+    "counts": [],
+    "status": "NOT_POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Determine the Incidence of Anti-daratumumab Antibodies (Immunogenicity) for All Subjects Who Receive at Least 1 Dose of Daratumumab and Determine the Incidence of Anti-rHuPH20 Antibodies",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months",
+    "counts": [],
+    "status": "NOT_POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Change in European Organization for Research and Treatment of Cancer Quality of Life Questionnaire 30-item Core Module (EORTC QLQ-C30) Score and the Difference Between-treatment Arms",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months",
+    "counts": [],
+    "status": "NOT_POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Change in EORTC QLQ- 20-item Multiple Myeloma Module (MY-20) Score and the Difference Between-treatment Arms",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months",
+    "counts": [],
+    "status": "NOT_POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "EQ-5D-5L Health Utility Values and the Difference Between-treatment Arms",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months",
+    "counts": [],
+    "status": "NOT_POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Stem Cell Yield After Mobilization",
+    "time": "From randomization to the clinical cutoff date.",
+    "counts": [],
+    "status": "NOT_POSTED",
+    "population": ""
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Time to Engraftment Post-ASCT",
+    "time": "From randomization to the clinical cutoff date.",
+    "counts": [],
+    "status": "NOT_POSTED",
+    "population": ""
+   }
+  ],
+  "outcomes": [
+   {
+    "tier": "PRIMARY",
+    "title": "Progression Free Survival (PFS)",
+    "time": "From the date of randomization to either progressive disease or death whichever occurred first, up to a maximum follow-up time of 54.41 months."
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Overall MRD Negativity Rate",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months."
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Percentage of Participants With Overall Response Rate (ORR)",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Percentage of Participants With Overall Complete Response (CR) or Better",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Progression-free Survival on the Next Line of Therapy (PFS2)",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Overall Survival (OS)",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Time to Response",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Duration of Response",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Pharmacokinetic Concentrations of Daratumumab",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Determine the Incidence of Anti-daratumumab Antibodies (Immunogenicity) for All Subjects Who Receive at Least 1 Dose of Daratumumab and Determine the Incidence of Anti-rHuPH20 Antibodies",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Change in European Organization for Research and Treatment of Cancer Quality of Life Questionnaire 30-item Core Module (EORTC QLQ-C30) Score and the Difference Between-treatment Arms",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Change in EORTC QLQ- 20-item Multiple Myeloma Module (MY-20) Score and the Difference Between-treatment Arms",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "EQ-5D-5L Health Utility Values and the Difference Between-treatment Arms",
+    "time": "From randomization to the clinical cutoff date. Maximum follow up was 54.41 months"
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Stem Cell Yield After Mobilization",
+    "time": "From randomization to the clinical cutoff date."
+   },
+   {
+    "tier": "SECONDARY",
+    "title": "Time to Engraftment Post-ASCT",
+    "time": "From randomization to the clinical cutoff date."
+   }
+  ],
+  "references": [
+   {
+    "pmid": "43002730",
+    "type": "DERIVED"
+   },
+   {
+    "pmid": "41060326",
+    "type": "DERIVED"
+   },
+   {
+    "pmid": "40171013",
+    "type": "DERIVED"
+   },
+   {
+    "pmid": "38084760",
+    "type": "DERIVED"
+   },
+   {
+    "pmid": "35985959",
+    "type": "DERIVED"
+   }
+  ],
+  "sha256": "2dad83a8229de48a29c0cf1088aa3a57f94de4b1529d7396fbdc400e71a9a0ef",
+  "notes": "Selected fields. Flow notes paraphrased. See the registry for complete outcome definitions."
+ }
+]

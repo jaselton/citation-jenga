@@ -1,0 +1,143 @@
+{
+  "PMC10772746": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10772746.1/PMC10772746.1.pdf",
+    "sha256": "f7044bac789ebb079d6ba355e5dfcdd56eabcdf3030c7fa9d7fbf5ed10782b09",
+    "hits": [
+      {
+        "search": "Figure 4",
+        "printed": "Figure 4",
+        "named": [],
+        "page": 4,
+        "rect": [
+          161.8,
+          559.71,
+          198.2,
+          573.18
+        ],
+        "destinations": []
+      },
+      {
+        "search": "Figure 5",
+        "printed": "Figure 5",
+        "named": [],
+        "page": 4,
+        "rect": [
+          121.69,
+          631.71,
+          155.3,
+          645.18
+        ],
+        "destinations": []
+      },
+      {
+        "search": "Figure 4",
+        "printed": "Figure 4",
+        "named": [],
+        "page": 5,
+        "rect": [
+          70.87,
+          236.64,
+          104.63,
+          250.11
+        ],
+        "destinations": []
+      },
+      {
+        "search": "Figure 4",
+        "printed": "Figure 4",
+        "named": [],
+        "page": 5,
+        "rect": [
+          71.15,
+          649.93,
+          104.66,
+          663.4
+        ],
+        "destinations": []
+      }
+    ],
+    "caution": "Check every rectangle against the PDF. Substrings, split lines and alternate encodings may give extra or missing hits. Destinations are overlapping local page links. A shared page is insufficient to verify the linked panel."
+  },
+  "PMC12121179": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12121179.1/PMC12121179.1.pdf",
+    "sha256": "d00d8fc479b179b1a9fcf3b7b248cff56b075ae3e0235a8bcfe2318024b9ba1a",
+    "hits": [
+      {
+        "search": "Fig. 2b",
+        "printed": "Fig.\u00a02b",
+        "named": [
+          "41065_2025_459_Article.indd:Fig3-DES:141"
+        ],
+        "page": 4,
+        "rect": [
+          115.87,
+          638.69,
+          144.35,
+          653.22
+        ],
+        "destinations": [
+          6
+        ]
+      },
+      {
+        "search": "Fig. 3a",
+        "printed": "Fig.\u00a03a",
+        "named": [
+          "41065_2025_459_Article.indd:Fig4-DES:143"
+        ],
+        "page": 4,
+        "rect": [
+          337.55,
+          578.69,
+          364.21,
+          593.22
+        ],
+        "destinations": [
+          7
+        ]
+      }
+    ],
+    "caution": "Check every rectangle against the PDF. Substrings, split lines and alternate encodings may give extra or missing hits. Destinations are overlapping local page links. A shared page is insufficient to verify the linked panel."
+  },
+  "PMC11321637": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11321637.1/PMC11321637.1.pdf",
+    "sha256": "c460989317547093a771ac8235af740e7d8ab5db5f836b2ff0c83abf34f169a2",
+    "hits": [
+      {
+        "search": "6G,H",
+        "printed": "6G,H",
+        "named": [
+          "advs202309387-fig-0005"
+        ],
+        "page": 9,
+        "rect": [
+          243.11,
+          185.57,
+          264.03,
+          194.62
+        ],
+        "destinations": [
+          10
+        ]
+      },
+      {
+        "search": "6G,H",
+        "printed": "6G,H",
+        "named": [
+          "advs202309387-fig-0006"
+        ],
+        "page": 9,
+        "rect": [
+          241.42,
+          207.49,
+          262.34,
+          216.54
+        ],
+        "destinations": [
+          12
+        ]
+      }
+    ],
+    "caution": "Check every rectangle against the PDF. Substrings, split lines and alternate encodings may give extra or missing hits. Destinations are overlapping local page links. A shared page is insufficient to verify the linked panel."
+  }
+}

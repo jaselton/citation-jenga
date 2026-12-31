@@ -1,0 +1,148 @@
+[
+  {
+    "DOI": "10.1080/10428194.2023.2209682",
+    "updated-by": [
+      {
+        "DOI": "10.1080/10428194.2023.2215574",
+        "type": "correction",
+        "label": "Correction",
+        "source": "publisher",
+        "updated": {
+          "date-parts": [
+            [
+              2023,
+              6,
+              6
+            ]
+          ],
+          "date-time": "2023-06-06T00:00:00Z",
+          "timestamp": 1686009600000
+        }
+      }
+    ]
+  },
+  {
+    "DOI": "10.1080/10428194.2023.2215574",
+    "update-to": [
+      {
+        "DOI": "10.1080/10428194.2023.2209682",
+        "type": "correction",
+        "label": "Correction",
+        "source": "publisher",
+        "updated": {
+          "date-parts": [
+            [
+              2023,
+              6,
+              6
+            ]
+          ],
+          "date-time": "2023-06-06T00:00:00Z",
+          "timestamp": 1686009600000
+        }
+      }
+    ]
+  },
+  {
+    "DOI": "10.3389/fnume.2026.1784215",
+    "updated-by": [
+      {
+        "DOI": "10.3389/fnume.2026.2083326",
+        "type": "retraction",
+        "label": "Retraction",
+        "source": "publisher",
+        "updated": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              11
+            ]
+          ],
+          "date-time": "2026-12-11T00:00:00Z",
+          "timestamp": 1796947200000
+        }
+      }
+    ]
+  },
+  {
+    "DOI": "10.1038/leu.2015.240",
+    "updated-by": [
+      {
+        "DOI": "10.1038/s41375-024-02443-z",
+        "type": "retraction",
+        "label": "Retraction",
+        "source": "retraction-watch",
+        "updated": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              22
+            ]
+          ],
+          "date-time": "2024-10-22T00:00:00Z",
+          "timestamp": 1729555200000
+        },
+        "record-id": "58036"
+      },
+      {
+        "DOI": "10.1038/s41375-024-02443-z",
+        "type": "retraction",
+        "label": "Retraction",
+        "source": "publisher",
+        "updated": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              22
+            ]
+          ],
+          "date-time": "2024-10-22T00:00:00Z",
+          "timestamp": 1729555200000
+        }
+      }
+    ]
+  },
+  {
+    "DOI": "10.1038/s41375-024-02443-z",
+    "update-to": [
+      {
+        "DOI": "10.1038/leu.2015.240",
+        "type": "retraction",
+        "label": "Retraction",
+        "source": "retraction-watch",
+        "updated": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              22
+            ]
+          ],
+          "date-time": "2024-10-22T00:00:00Z",
+          "timestamp": 1729555200000
+        },
+        "record-id": "58036"
+      },
+      {
+        "DOI": "10.1038/leu.2015.240",
+        "type": "retraction",
+        "label": "Retraction",
+        "source": "publisher",
+        "updated": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              22
+            ]
+          ],
+          "date-time": "2024-10-22T00:00:00Z",
+          "timestamp": 1729555200000
+        }
+      }
+    ]
+  }
+]

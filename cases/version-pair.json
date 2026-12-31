@@ -1,0 +1,168 @@
+[
+  {
+    "DOI": "10.1101/2020.12.14.20238311",
+    "relation": {
+      "is-preprint-of": [
+        {
+          "id-type": "doi",
+          "id": "10.1080/16078454.2021.1918916",
+          "asserted-by": "subject"
+        }
+      ]
+    },
+    "title": [
+      "2-mercaptoethanol (2-ME)-based IATs or polybrene method mitigates the interference of anti-CD38 immunotherapy on blood compatibility tests"
+    ],
+    "reference-count": 17,
+    "type": "posted-content",
+    "reference": [
+      {
+        "DOI": "10.1111/imr.12389"
+      },
+      {
+        "DOI": "10.4049/jimmunol.1003032"
+      },
+      {
+        "DOI": "10.3389/fimmu.2018.02722",
+        "year": "2018",
+        "journal-title": "Front Immunol"
+      },
+      {
+        "DOI": "10.1080/10245330701383841"
+      },
+      {
+        "DOI": "10.1096/fasebj.10.12.8903511"
+      },
+      {
+        "DOI": "10.1006/bbrc.1993.2416"
+      },
+      {
+        "year": "2015",
+        "journal-title": "Transfusion"
+      },
+      {
+        "DOI": "10.1111/imj.13707",
+        "year": "2018",
+        "journal-title": "Intern Med J"
+      },
+      {
+        "DOI": "10.1111/trf.13069"
+      },
+      {
+        "DOI": "10.1093/labmed/lmw055"
+      },
+      {
+        "DOI": "10.1111/trf.15341",
+        "year": "2019",
+        "journal-title": "Transfusion"
+      },
+      {
+        "year": "2020",
+        "journal-title": "Chinese Journal of Blood Transfusion"
+      },
+      {},
+      {
+        "DOI": "10.3389/fimmu.2018.02616",
+        "year": "2018",
+        "journal-title": "Front Immunol"
+      },
+      {},
+      {
+        "year": "2008",
+        "journal-title": "J Clin Transfus Lab Med"
+      },
+      {}
+    ]
+  },
+  {
+    "DOI": "10.1080/16078454.2021.1918916",
+    "relation": {
+      "has-preprint": [
+        {
+          "id-type": "doi",
+          "id": "10.1101/2020.12.14.20238311",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "title": [
+      "2-Mercaptoethanol (2-ME)-based IATs or Polybrene method mitigates the interference of daratumumab on blood compatibility tests"
+    ],
+    "reference-count": 22,
+    "type": "journal-article",
+    "reference": [
+      {
+        "DOI": "10.4049/jimmunol.1003032"
+      },
+      {
+        "DOI": "10.1080/10245330701383841"
+      },
+      {
+        "DOI": "10.1096/fasebj.10.12.8903511"
+      },
+      {
+        "DOI": "10.1006/bbrc.1993.2416"
+      },
+      {
+        "DOI": "10.1111/trf.13150"
+      },
+      {
+        "DOI": "10.1111/imj.13707"
+      },
+      {
+        "DOI": "10.1111/trf.13069"
+      },
+      {
+        "DOI": "10.1111/trf.13789"
+      },
+      {
+        "DOI": "10.1111/trf.15341"
+      },
+      {
+        "DOI": "10.1046/j.1432-1033.2000.01329.x"
+      },
+      {
+        "DOI": "10.1093/labmed/lmw055"
+      },
+      {
+        "DOI": "10.1056/NEJMc1804751"
+      },
+      {
+        "DOI": "10.1159/000495773"
+      },
+      {
+        "DOI": "10.1046/j.1537-2995.1980.20280169962.x"
+      },
+      {
+        "DOI": "10.1046/j.1537-2995.1985.25285169208.x"
+      },
+      {
+        "DOI": "10.1046/j.1537-2995.1984.24685066830.x"
+      },
+      {
+        "author": "Xin Y",
+        "year": "2020",
+        "journal-title": "Chinese Journal of Blood Transfusion"
+      },
+      {
+        "volume-title": "AABB technical manual",
+        "author": "Fung MK",
+        "year": "2017"
+      },
+      {
+        "DOI": "10.3389/fimmu.2018.02616"
+      },
+      {
+        "DOI": "10.1002/9781118493595"
+      },
+      {
+        "author": "Lingling W",
+        "year": "2008",
+        "journal-title": "J Clin Transfus Lab Med"
+      },
+      {
+        "DOI": "10.1002/9781118689943"
+      }
+    ]
+  }
+]

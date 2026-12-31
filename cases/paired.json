@@ -1,0 +1,1401 @@
+[
+ {
+  "id": "0qar",
+  "doi": "10.1016/j.cognition.2017.12.004",
+  "title": "Cognitive Capacity Limitations And Need For Cognition Differentially Predict Reward-Induced Cognitive Effort Expenditure",
+  "a": 4,
+  "b": 1,
+  "related": [
+   [
+    "0qar_m6y8d5",
+    "0qar_single-trace",
+    "same",
+    [
+     "=",
+     0.008
+    ],
+    [
+     "=",
+     0.008
+    ]
+   ]
+  ],
+  "exact": []
+ },
+ {
+  "id": "1574",
+  "doi": "10.3982/ecta8852",
+  "title": "An Experimental Study Of Collective Deliberation",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "1574_single-trace",
+    "precise",
+    true,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "2GKO",
+  "doi": "10.1016/j.worlddev.2010.05.011",
+  "title": "Sources Of External Technology, Absorptive Capacity, And Innovation Capability In Chinese State-Owned High-Tech Enterprises",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "2GKO_single-trace",
+    "not",
+    false,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "2lb5",
+  "doi": "10.1257/aer.20130267",
+  "title": "Price Subsidies, Diagnostic Tests, And Targeting Of Malaria Treatment: Evidence From A Randomized Controlled Trial",
+  "a": 9,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "2lb5_single-trace",
+    "push button",
+    true,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "3aPw",
+  "doi": "10.1007/s13524-013-0261-x",
+  "title": "Cumulative Childhood Adversity, Educational Attainment, And Active Life Expectancy Among U.s. Adults",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "3aPw_single-trace",
+    "not",
+    true,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "4q0L",
+  "doi": "10.1093/sf/soy014",
+  "title": "Working Hours And Carbon Dioxide Emissions In The United States, 2007–2013",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "4q0L_single-trace",
+    "not",
+    true,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "5Awm",
+  "doi": "10.1016/j.learninstruc.2014.12.001",
+  "title": "The Effect Of Speaking A Minority Language At Home On Foreign Language Learning",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "5Awm_single-trace",
+    "not",
+    true,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "5KrD",
+  "doi": "10.5465/amj.2016.0086",
+  "title": "The Paradox Of Family Structure And Plans After Work: Why Single Childless Employees May Be The Least Absorbed At Work",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "5KrD_single-trace",
+    "push button",
+    false,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "7WjP",
+  "doi": "10.1111/j.1467-9280.2009.02447.x",
+  "title": "Asymmetrical Body Perception",
+  "a": 3,
+  "b": 1,
+  "related": [
+   [
+    "7WjP_g42d91",
+    "7WjP_single-trace",
+    "unavailable",
+    null,
+    [
+     "=",
+     0.03805555
+    ]
+   ]
+  ],
+  "exact": []
+ },
+ {
+  "id": "7X54",
+  "doi": "10.1177/0003122414558919",
+  "title": "Traditional, Modern, And Post-Secular Perspectives On Science And Religion In The United States",
+  "a": 2,
+  "b": 2,
+  "related": [],
+  "exact": [
+   [
+    "7X54_m6qkxx",
+    "approximate",
+    false,
+    "secondary data"
+   ],
+   [
+    "7X54_single-trace",
+    "approximate",
+    true,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "88xa",
+  "doi": "10.1177/0956797609359908",
+  "title": "What Counts As A Choice?",
+  "a": 5,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "88xa_single-trace",
+    "approximate",
+    true,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "8R9d",
+  "doi": "10.1002/per.2157",
+  "title": "Remotely Close Associations: Openness To Experience And Semantic Memory Structure",
+  "a": 20,
+  "b": 1,
+  "related": [
+   [
+    "8R9d_mvwky9",
+    "8R9d_single-trace",
+    "compatible",
+    [
+     "<",
+     0.001
+    ],
+    [
+     "=",
+     5.621371999991373e-306
+    ]
+   ]
+  ],
+  "exact": []
+ },
+ {
+  "id": "9OK1",
+  "doi": "10.1257/app.20150517",
+  "title": "The Effect Of Labor Migration On The Diffusion Of Democracy: Evidence From A Former Soviet Republic",
+  "a": 18,
+  "b": 4,
+  "related": [],
+  "exact": [
+   [
+    "9OK1_3n2npq",
+    "not",
+    false,
+    "secondary data"
+   ],
+   [
+    "9OK1_w7d7ly",
+    "not",
+    false,
+    "secondary data"
+   ],
+   [
+    "9OK1_ppwpjr",
+    "not",
+    false,
+    "secondary data"
+   ],
+   [
+    "9OK1_q7q7np",
+    "not",
+    false,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "9ey",
+  "doi": "10.1093/jcr/ucw044",
+  "title": "Is Eco-Friendly Unmanly? The Green-Feminine Stereotype And Its Effect On Sustainable Consumption",
+  "a": 2,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "9ey_single-trace",
+    "approximate",
+    true,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "AgO1",
+  "doi": "10.1007/s10683-011-9295-3",
+  "title": "Self-Interest And Fairness: Self-Serving Choices Of Justice Principles",
+  "a": 1,
+  "b": 8,
+  "related": [],
+  "exact": [
+   [
+    "AgO1_single-trace",
+    "precise",
+    true,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "AqDO",
+  "doi": "10.1016/j.socscimed.2015.11.051",
+  "title": "Education, Individual Time Preferences, And Asymptomatic Disease Detection",
+  "a": 5,
+  "b": 2,
+  "related": [],
+  "exact": [
+   [
+    "AqDO_single-trace",
+    "not",
+    true,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "AvOr",
+  "doi": "10.1177/0956797618756862",
+  "title": "A Cognitive-Ecological Explanation Of Intergroup Biases",
+  "a": 4,
+  "b": 3,
+  "related": [
+   [
+    "AvOr_gdyrdr",
+    "AvOr_single-trace",
+    "same",
+    [
+     "=",
+     0.000526327
+    ],
+    [
+     "=",
+     0.000526327
+    ]
+   ]
+  ],
+  "exact": [
+   [
+    "AvOr_b7dlq4",
+    "precise",
+    false,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "Blxd",
+  "doi": "10.3102/0002831209350493",
+  "title": "Big-Fish-Little-Pond Effect",
+  "a": 1,
+  "b": 5,
+  "related": [],
+  "exact": [
+   [
+    "Blxd_single-trace",
+    "approximate",
+    true,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "BrGp",
+  "doi": "10.1037/xge0000157",
+  "title": "Selection Bias, Vote Counting, And Money-Priming Effects: A Comment On Rohrer, Pashler, And Harris (2015) And Vohs (2015).",
+  "a": 6,
+  "b": 8,
+  "related": [],
+  "exact": [
+   [
+    "BrGp_blv93q",
+    "precise",
+    true,
+    "secondary data"
+   ],
+   [
+    "BrGp_g3ov8l",
+    "precise",
+    false,
+    "secondary data"
+   ],
+   [
+    "BrGp_y3kqy7",
+    "precise",
+    true,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "D2LY",
+  "doi": "10.1111/j.1741-3737.2012.00990.x",
+  "title": "Young Adults' Fertility Expectations And Events: Associations With College Enrollment And Persistence",
+  "a": 1,
+  "b": 4,
+  "related": [
+   [
+    "D2LY_single-trace",
+    "D2LY_g81lpo",
+    "compatible",
+    [
+     "<",
+     0.01
+    ],
+    [
+     "=",
+     5.733031e-07
+    ]
+   ]
+  ],
+  "exact": []
+ },
+ {
+  "id": "DEqr",
+  "doi": "10.1017/xps.2014.22",
+  "title": "Displacing Misinformation About Events: An Experimental Test Of Causal Corrections",
+  "a": 6,
+  "b": 1,
+  "related": [
+   [
+    "DEqr_gpjxk5",
+    "DEqr_single-trace",
+    "compatible",
+    [
+     "<",
+     0.01
+    ],
+    [
+     "=",
+     5.000186e-07
+    ]
+   ]
+  ],
+  "exact": []
+ },
+ {
+  "id": "E5qr",
+  "doi": "10.1016/j.worlddev.2016.03.006",
+  "title": "Government Impartiality And Sustained Growth In Sub-Saharan Africa",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "E5qr_single-trace",
+    "not",
+    false,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "EKBZ",
+  "doi": "10.1509/jmkr.47.2.348",
+  "title": "Branding Alters Attitude Functions And Reduces The Advantage Of Function-Matching Persuasive Appeals",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "EKBZ_single-trace",
+    "push button",
+    true,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "EQxa",
+  "doi": "10.1016/j.cognition.2012.11.003",
+  "title": "To Push Or Not To Push? Affective Influences On Moral Judgment Depend On Decision Frame",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "EQxa_single-trace",
+    "approximate",
+    false,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "G1Lr",
+  "doi": "10.1509/jmr.12.0430",
+  "title": "Framing Influences Willingness To Pay But Not Willingness To Accept",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "G1Lr_single-trace",
+    "precise",
+    true,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "JRpA",
+  "doi": "10.1017/s0007123412000191",
+  "title": "Violence And Election Fraud: Evidence From Afghanistan",
+  "a": 6,
+  "b": 5,
+  "related": [
+   [
+    "JRpA_7oy1jv",
+    "JRpA_single-trace",
+    "same",
+    [
+     "=",
+     0.003583049
+    ],
+    [
+     "=",
+     0.003583049
+    ]
+   ]
+  ],
+  "exact": [
+   [
+    "JRpA_7oy1jv",
+    "push button",
+    true,
+    "secondary data"
+   ],
+   [
+    "JRpA_zxz13n",
+    "push button",
+    true,
+    "secondary data"
+   ],
+   [
+    "JRpA_l8j9xn",
+    "approximate",
+    false,
+    "secondary data"
+   ],
+   [
+    "JRpA_6ryjx7",
+    "push button",
+    false,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "Kj9d",
+  "doi": "10.1016/j.cognition.2016.03.003",
+  "title": "A Helping Hand Putting In Order: Visuomotor Routines Organize Numerical And Non-Numerical Sequences In Space",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "Kj9d_single-trace",
+    "not",
+    false,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "LbEB",
+  "doi": "10.1037/xge0000466",
+  "title": "The Limits Of Learning: Exploration, Generalization, And The Development Of Learning Traps.",
+  "a": 5,
+  "b": 1,
+  "related": [
+   [
+    "LbEB_g44qqk",
+    "LbEB_single-trace",
+    "unavailable",
+    null,
+    [
+     "=",
+     0.004502746
+    ]
+   ]
+  ],
+  "exact": []
+ },
+ {
+  "id": "OYX0",
+  "doi": "10.1037/a0018983",
+  "title": "Reading Achievement Across Three Language Groups: Growth Estimates For Overall Reading And Reading Subskills Obtained With The Early Childhood Longitudinal Survey.",
+  "a": 9,
+  "b": 5,
+  "related": [
+   [
+    "OYX0_2n1rrj",
+    "OYX0_single-trace",
+    "same",
+    [
+     "=",
+     0.0005684714
+    ],
+    [
+     "=",
+     0.0005684714
+    ]
+   ]
+  ],
+  "exact": [
+   [
+    "OYX0_y5wnn9",
+    "approximate",
+    true,
+    "secondary data"
+   ],
+   [
+    "OYX0_5o9y12",
+    "approximate",
+    false,
+    "secondary data"
+   ],
+   [
+    "OYX0_ywd1y9",
+    "approximate",
+    false,
+    "secondary data"
+   ],
+   [
+    "OYX0_2n1rrj",
+    "approximate",
+    false,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "OeGv",
+  "doi": "10.1017/s0003055410000262",
+  "title": "Political Polarization And The Size Of Government",
+  "a": 6,
+  "b": 5,
+  "related": [
+   [
+    "OeGv_bnxon4",
+    "OeGv_single-trace",
+    "same",
+    [
+     "=",
+     0.01
+    ],
+    [
+     "=",
+     0.01
+    ]
+   ]
+  ],
+  "exact": [
+   [
+    "OeGv_bnxon4",
+    "push button",
+    false,
+    "secondary data"
+   ],
+   [
+    "OeGv_br469p",
+    "push button",
+    true,
+    "secondary data"
+   ],
+   [
+    "OeGv_gv8q78",
+    "push button",
+    false,
+    "secondary data"
+   ],
+   [
+    "OeGv_8vrpd2",
+    "push button",
+    false,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "Ovkm",
+  "doi": "10.1002/per.2062",
+  "title": "Distinguishing Subgroups Of Narcissists With Latent Class Analysis",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "Ovkm_single-trace",
+    "precise",
+    false,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "P1rY",
+  "doi": "10.1111/1745-9125.12035",
+  "title": "The Pragmatic American: Empirical Reality Or Methodological Artifact?",
+  "a": 12,
+  "b": 1,
+  "related": [
+   [
+    "P1rY_m9vv75",
+    "P1rY_single-trace",
+    "compatible",
+    [
+     "<",
+     0.01
+    ],
+    [
+     "=",
+     0.000539943571554
+    ]
+   ]
+  ],
+  "exact": []
+ },
+ {
+  "id": "Q1dl",
+  "doi": "10.1002/job.2118",
+  "title": "The Workplace Intergenerational Climate Scale (Wics): A Self-Report Instrument Measuring Ageism In The Workplace",
+  "a": 7,
+  "b": 1,
+  "related": [
+   [
+    "Q1dl_bx3d65",
+    "Q1dl_single-trace",
+    "compatible",
+    [
+     "<",
+     0.015
+    ],
+    [
+     "=",
+     0.01490181
+    ]
+   ]
+  ],
+  "exact": []
+ },
+ {
+  "id": "QYNq",
+  "doi": "10.3982/ecta14370",
+  "title": "Measuring Ambiguity Attitudes For All (Natural) Events",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "QYNq_single-trace",
+    "not attemptable",
+    true,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "RYKv",
+  "doi": "10.1017/s0003055412000299",
+  "title": "Crime Victimization And Political Participation",
+  "a": 6,
+  "b": 6,
+  "related": [
+   [
+    "RYKv_g41jx8",
+    "RYKv_single-trace",
+    "same",
+    [
+     "=",
+     4.0457970000000003e-25
+    ],
+    [
+     "=",
+     4.0457970000000003e-25
+    ]
+   ]
+  ],
+  "exact": [
+   [
+    "RYKv_g41jx8",
+    "not",
+    true,
+    "secondary data"
+   ],
+   [
+    "RYKv_6xnk65",
+    "precise",
+    true,
+    "secondary data"
+   ],
+   [
+    "RYKv_3w5kdk",
+    "precise",
+    true,
+    "secondary data"
+   ],
+   [
+    "RYKv_wzn69v",
+    "precise",
+    true,
+    "secondary data"
+   ],
+   [
+    "RYKv_p5o238",
+    "precise",
+    true,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "WLkV",
+  "doi": "10.1086/662130",
+  "title": "Promotions And Incentives: The Case Of Multistage Elimination Tournaments",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "WLkV_single-trace",
+    "not attemptable",
+    false,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "Wre",
+  "doi": "10.1016/j.jesp.2010.11.006",
+  "title": "Narrowing Down To Open Up For Other People's Concerns: Empathic Concern Can Be Enhanced By Inducing Detailed Processing",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "Wre_single-trace",
+    "push button",
+    false,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "YpZZ",
+  "doi": "10.1016/j.jenvp.2014.10.008",
+  "title": "How Far Is Your Money From Your Mouth? The Effects Of Intrinsic Relative To Extrinsic Values On Willingness To Pay And Protect The Environment",
+  "a": 2,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "YpZZ_single-trace",
+    "approximate",
+    true,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "amYY",
+  "doi": "10.1007/s10683-016-9484-1",
+  "title": "Does Decision Error Decrease With Risk Aversion?",
+  "a": 6,
+  "b": 1,
+  "related": [
+   [
+    "amYY_b65wxy",
+    "amYY_single-trace",
+    "same",
+    [
+     "=",
+     0.0
+    ],
+    [
+     "=",
+     0.0
+    ]
+   ]
+  ],
+  "exact": []
+ },
+ {
+  "id": "bLe8",
+  "doi": "10.1257/app.3.1.239",
+  "title": "Caste As An Impediment To Trade",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "bLe8_single-trace",
+    "push button",
+    false,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "eg1q",
+  "doi": "10.1086/597030",
+  "title": "Enhancing The Television-Viewing Experience Through Commercial Interruptions",
+  "a": 2,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "eg1q_single-trace",
+    "approximate",
+    false,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "jDWN",
+  "doi": "10.1016/j.obhdp.2016.08.001",
+  "title": "Motivational Mechanisms Of Employee Creativity: A Meta-Analytic Examination And Theoretical Extension Of The Creativity Literature",
+  "a": 3,
+  "b": 1,
+  "related": [
+   [
+    "jDWN_m7447x",
+    "jDWN_single-trace",
+    "compatible",
+    [
+     "<",
+     0.01
+    ],
+    [
+     "=",
+     9.642624e-08
+    ]
+   ]
+  ],
+  "exact": []
+ },
+ {
+  "id": "kXp8",
+  "doi": "10.1287/orsc.1080.0377",
+  "title": "Third-World Copycats To Emerging Multinationals: Institutional Changes And Organizational Transformation In The Indian Pharmaceutical Industry",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "kXp8_single-trace",
+    "not",
+    true,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "mrZ",
+  "doi": "10.1086/680670",
+  "title": "To Know And To Care: How Awareness And Valuation Of The Future Jointly Shape Consumer Spending",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "mrZ_single-trace",
+    "push button",
+    false,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "q8xv",
+  "doi": "10.1086/698750",
+  "title": "Demographics And Entrepreneurship",
+  "a": 6,
+  "b": 5,
+  "related": [
+   [
+    "q8xv_single-trace",
+    "q8xv_l88v4q",
+    "same",
+    [
+     "=",
+     1.783842e-07
+    ],
+    [
+     "=",
+     1.783842e-07
+    ]
+   ]
+  ],
+  "exact": [
+   [
+    "q8xv_524ll2",
+    "not",
+    false,
+    "secondary data"
+   ],
+   [
+    "q8xv_22jnnj",
+    "not",
+    false,
+    "secondary data"
+   ],
+   [
+    "q8xv_827ww4",
+    "not",
+    false,
+    "secondary data"
+   ],
+   [
+    "q8xv_single-trace",
+    "push button",
+    true,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "qXX2",
+  "doi": "10.1093/esr/jcw008",
+  "title": "Does The Eu Economic Crisis Undermine Subjective Europeanization? Assessing The Dynamics Of Citizens' Eu Framing Between 2004 And 2013",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "qXX2_single-trace",
+    "not",
+    false,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "qgWj",
+  "doi": "10.1017/s0007123411000421",
+  "title": "Emancipative Values And Non-Violent Protest: The Importance Of ‘Ecological’ Effects",
+  "a": 6,
+  "b": 6,
+  "related": [
+   [
+    "qgWj_x61xpy",
+    "qgWj_single-trace",
+    "same",
+    [
+     "<",
+     0.01
+    ],
+    [
+     "<",
+     0.01
+    ]
+   ]
+  ],
+  "exact": [
+   [
+    "qgWj_pplx84",
+    "not",
+    true,
+    "secondary data"
+   ],
+   [
+    "qgWj_q76z8j",
+    "not",
+    true,
+    "secondary data"
+   ],
+   [
+    "qgWj_x61xpy",
+    "not",
+    true,
+    "secondary data"
+   ],
+   [
+    "qgWj_j6qlvv",
+    "not",
+    true,
+    "secondary data"
+   ],
+   [
+    "qgWj_9olz6z",
+    "not",
+    true,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "rjb",
+  "doi": "10.1016/j.jesp.2015.11.008",
+  "title": "Ambivalence And Certainty Can Interact To Predict Attitude Stability Over Time",
+  "a": 3,
+  "b": 1,
+  "related": [
+   [
+    "rjb_m71nkm",
+    "rjb_single-trace",
+    "same",
+    [
+     "=",
+     0.02
+    ],
+    [
+     "=",
+     0.02
+    ]
+   ]
+  ],
+  "exact": []
+ },
+ {
+  "id": "wRvv",
+  "doi": "10.1017/s0043887112000032",
+  "title": "The Cultural Divide In Europe: Migration, Multiculturalism, And Political Trust",
+  "a": 5,
+  "b": 6,
+  "related": [
+   [
+    "wRvv_m7zd6r",
+    "wRvv_single-trace",
+    "same",
+    [
+     "=",
+     0.0
+    ],
+    [
+     "=",
+     0.0
+    ]
+   ]
+  ],
+  "exact": [
+   [
+    "wRvv_m7zd6r",
+    "not",
+    true,
+    "secondary data"
+   ],
+   [
+    "wRvv_bz6lqp",
+    "not",
+    true,
+    "secondary data"
+   ],
+   [
+    "wRvv_gld3y5",
+    "not",
+    true,
+    "secondary data"
+   ],
+   [
+    "wRvv_m328ro",
+    "not",
+    true,
+    "secondary data"
+   ],
+   [
+    "wRvv_gxvxw2",
+    "not",
+    true,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "xYbO",
+  "doi": "10.1017/xps.2017.21",
+  "title": "Gender Differences In Political Knowledge: Bringing Situation Back In",
+  "a": 5,
+  "b": 1,
+  "related": [
+   [
+    "xYbO_gwl88w",
+    "xYbO_single-trace",
+    "same",
+    [
+     "=",
+     0.002
+    ],
+    [
+     "=",
+     0.002
+    ]
+   ]
+  ],
+  "exact": []
+ },
+ {
+  "id": "yAPR",
+  "doi": "10.1007/s13524-018-0725-0",
+  "title": "Subjective Well-Being And Partnership Dynamics: Are Same-Sex Relationships Different?",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "yAPR_single-trace",
+    "push button",
+    false,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "yJwG",
+  "doi": "10.1016/j.cognition.2017.04.004",
+  "title": "The Effect Of Phasic Auditory Alerting On Visual Perception",
+  "a": 5,
+  "b": 1,
+  "related": [
+   [
+    "yJwG_mjqwop",
+    "yJwG_single-trace",
+    "compatible",
+    [
+     "<",
+     0.001
+    ],
+    [
+     "=",
+     6.640301e-05
+    ]
+   ]
+  ],
+  "exact": []
+ },
+ {
+  "id": "yQeR",
+  "doi": "10.1086/676333",
+  "title": "“A” Business By Any Other Name: Firm Name Choice As A Signal Of Firm Quality",
+  "a": 6,
+  "b": 1,
+  "related": [
+   [
+    "yQeR_j66kzq",
+    "yQeR_single-trace",
+    "unavailable",
+    null,
+    [
+     "=",
+     1.423721e-11
+    ]
+   ]
+  ],
+  "exact": []
+ },
+ {
+  "id": "yypJ",
+  "doi": "10.1016/j.evolhumbehav.2016.06.001",
+  "title": "Life History Strategies And Psychopathology: The Faster The Life Strategies, The More Symptoms Of Psychopathology",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "yypJ_single-trace",
+    "push button",
+    false,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "z4dO",
+  "doi": "10.1017/s0043887117000107",
+  "title": "Solidaristic Unionism And Support For Redistribution In Contemporary Europe",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "z4dO_single-trace",
+    "not",
+    true,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "zK2",
+  "doi": "10.1016/j.jesp.2018.08.007",
+  "title": "Simultaneous Ingroup And Outgroup Favoritism In Implicit Social Cognition",
+  "a": 13,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "zK2_single-trace",
+    "push button",
+    true,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "zb3Y",
+  "doi": "10.3102/0002831208323278",
+  "title": "Racial Diversity Matters: The Impact Of Diversity-Related Student Engagement And Institutional Context",
+  "a": 7,
+  "b": 8,
+  "related": [
+   [
+    "zb3Y_b66y26",
+    "zb3Y_single-trace",
+    "same",
+    [
+     "<",
+     0.001
+    ],
+    [
+     "<",
+     0.001
+    ]
+   ]
+  ],
+  "exact": [
+   [
+    "zb3Y_bzyz9k",
+    "not",
+    true,
+    "secondary data"
+   ],
+   [
+    "zb3Y_gl7j22",
+    "not",
+    true,
+    "secondary data"
+   ],
+   [
+    "zb3Y_b66y26",
+    "not",
+    true,
+    "secondary data"
+   ],
+   [
+    "zb3Y_m3dy4j",
+    "not",
+    true,
+    "secondary data"
+   ],
+   [
+    "zb3Y_mw9jx3",
+    "not",
+    true,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "zlBL",
+  "doi": "10.1177/0956797615581491",
+  "title": "Variability Modifies Life Satisfaction’s Association With Mortality Risk In Older Adults",
+  "a": 1,
+  "b": 6,
+  "related": [],
+  "exact": [
+   [
+    "zlBL_single-trace",
+    "precise",
+    false,
+    "secondary data"
+   ]
+  ]
+ },
+ {
+  "id": "zlm2",
+  "doi": "10.1016/j.evolhumbehav.2014.02.004",
+  "title": "It's The Attention That Counts: Interpersonal Attention Fosters Intimacy And Social Exchange",
+  "a": 1,
+  "b": 1,
+  "related": [],
+  "exact": [
+   [
+    "zlm2_single-trace",
+    "precise",
+    false,
+    "new data"
+   ]
+  ]
+ },
+ {
+  "id": "zmYY",
+  "doi": "10.1111/1745-9125.12008",
+  "title": "When The Ties That Bind Unwind: Examining The Enduring And Situational Processes Of Change Behind The Marriage Effect",
+  "a": 2,
+  "b": 3,
+  "related": [
+   [
+    "zmYY_g82z5k",
+    "zmYY_single-trace",
+    "same",
+    [
+     "<",
+     0.001
+    ],
+    [
+     "<",
+     0.001
+    ]
+   ]
+  ],
+  "exact": [
+   [
+    "zmYY_g82z5k",
+    "approximate",
+    true,
+    "secondary data"
+   ],
+   [
+    "zmYY_moyz3d",
+    "approximate",
+    true,
+    "secondary data"
+   ]
+  ]
+ }
+]

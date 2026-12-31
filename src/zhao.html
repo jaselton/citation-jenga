@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Check the counts · Citation Jenga</title>
+<style>/*SHARED*/
+#choices{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0}
+#choices button{font-size:14px}button[aria-pressed=true]{background:var(--gold);color:#161619}
+#shares{display:flex;gap:22px;align-items:end;justify-content:space-around;min-height:168px;margin:18px 0}
+#shares>div{flex:1;text-align:center}
+#shares b{font-size:14px;font-weight:500}
+#shares span{display:block;min-width:4px;width:40%;max-width:60px;border-radius:4px 4px 0 0}
+#shares div div{display:flex;justify-content:center;align-items:end;gap:4px}
+#shares i{display:block;font-size:12px;font-style:normal;white-space:nowrap}
+#numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:20px 0}
+#numbers b{display:block;font-size:clamp(17px,3.8vw,31px);color:var(--gold)}
+#numbers small{font-size:11px;letter-spacing:0}
+textarea{min-width:0;width:100%;font:16px/1.6 monospace;margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;text-align:right}
+td,th{padding:8px 4px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+td:last-child{color:var(--gold)}
+@media(max-width:550px){#shares{gap:5px}#shares i{font-size:11px}table{font-size:12px}th,td{padding:7px 2px}#numbers small{font-size:10px}}
+</style><main>
+<nav><a href="./index.html?pmid=30936716">← Zhao tower</a><a href="./lab.html">Data review →</a><a href="./tools.html">All tools →</a></nav>
+<h1>Do the counts support the claim?</h1>
+<p>Zhao and colleagues reported that clinical stage was strongly associated with a marker in breast cancer. The article was <a href="https://pubmed.ncbi.nlm.nih.gov/38919548/">retracted in 2024 over image concerns</a>. Here’s a separate check using the counts on <a href="https://pdfs.semanticscholar.org/24a4/668a59945791ba3a961c064189112c3d2ce3.pdf#page=5">page 5 of the paper</a>.</p>
+<section>
+<small>Table 1 · Choose a comparison</small><div id="choices"></div>
+<h2 id="topic"></h2>
+<div id="legend"></div><div id="shares"></div>
+<div id="numbers"></div><p id="interpret"></p>
+<p id="warning"></p>
+<details><summary>Check the counts or paste your own</summary>
+<p>Enter two groups as columns, one category per row. Use raw counts, with each observation counted once. Select a comparison above to restore its values.</p>
+<textarea id="edit" rows="5" aria-label="Observed counts"></textarea>
+<button id="run">Recalculate</button><p role="status" id="error"></p>
+</details>
+</section>
+<h2>Eight checks, eight discrepancies</h2>
+<p>Across all eight comparisons the standard Pearson test gives a different p-value from the one printed. Seven cross 0.05, including one in the opposite direction. This threshold is a reading aid. It does not establish whether an effect matters.</p>
+<table><thead><tr><th>Measure</th><th>Printed</th><th>Pearson</th><th>Exact</th></tr></thead><tbody id="all"></tbody></table>
+<details><summary>How the calculations work</summary>
+<p>The authors specify a chi-square test. We use two columns and the categories as printed, without a continuity correction. The exact test holds both margins fixed and sums the probabilities of all tables at most as likely as the observed table. It handles sparse cells. The printed value 0.000 is rounded. It does not mean zero probability.</p>
+<p>Exact enumeration is available for at most 300 observations, eight rows and 300,000 feasible tables. Both tests assume independent observations. Different groupings or unpublished analyses could produce different numbers. Individual data and analysis code would help resolve the discrepancies.</p></details>
+<section><small>Table 2 · Internal consistency</small>
+<h2>Does each coefficient give the printed risk ratio?</h2>
+<p>For the same contrast in a standard Cox model, exponentiating the coefficient gives the hazard ratio. The paper labels its estimates “relative risk.” The four printed ratios differ from that calculation.</p>
+<table><thead><tr><th>Measure</th><th>Coefficient</th><th>Printed ratio</th><th>exp(β)</th></tr></thead><tbody id="risk"></tbody></table>
+<p>These are consistency checks. Without the original survival times, censoring and model coding, we cannot refit the model or establish which column is correct.</p>
+<button id="save">Save all calculations ↓</button></section>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6421877/#t1-ott-12-1965">Read both published tables ↗</a> · <a href="./batch.html">Explore the citing review →</a></p>
+</main><script>/*ZHAO*/</script></html>

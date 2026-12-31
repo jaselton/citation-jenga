@@ -1,0 +1,1110 @@
+{
+ "compiled": "2026-12-31",
+ "queries": [
+  "NCT04552795",
+  "NCT04500847"
+ ],
+ "docs": {
+  "PMC/PMC12739596": {
+   "title": "Pharmacological targeting of tau‐induced retrotransposon activation",
+   "doi": "",
+   "pmc": "PMC12739596",
+   "year": "2025",
+   "sha256": "72af92261a91ed8a79ee432064c42479f7888a066ca94b5d051ac9ca53a1a002"
+  },
+  "MED/42903974": {
+   "title": "Aging and human endogenous retroviruses.",
+   "doi": "10.1016/j.hlife.2025.07.002",
+   "pmc": "PMC13681607",
+   "year": "2026",
+   "sha256": "869d718026f1eca3b34bb73e75c7624f0d2cfb0408210d80a1cca3c33a98188c"
+  },
+  "MED/40104524": {
+   "title": "A Phase IIa clinical trial to evaluate the effects of anti-retroviral therapy in Alzheimer's disease (ART-AD).",
+   "doi": "10.1038/s44400-024-00001-z",
+   "pmc": "PMC11917871",
+   "year": "2025",
+   "sha256": "5d0363aa6ae07b045ade7b9272fe5209c8c6a936aead965d4c93b8bf149ed8b4"
+  },
+  "PPR/PPR811903": {
+   "title": "A pilot study to investigate the safety and feasibility of antiretroviral therapy for Alzheimer’s disease (ART-AD)",
+   "doi": "10.1101/2024.02.26.24303316",
+   "pmc": "",
+   "year": "2024"
+  },
+  "MED/40342195": {
+   "title": "Association of nucleoside reverse transcriptase inhibitor use with reduced risk of Alzheimer's disease risk.",
+   "doi": "10.1002/alz.70180",
+   "pmc": "PMC12059996",
+   "year": "2025",
+   "sha256": "2348a257684173744a49093014118817c70774ab0005ba286370fdab93f15b2d"
+  },
+  "MED/40527696": {
+   "title": "What would it take to prove that a chronic infection is a causal agent in Alzheimer's disease?",
+   "doi": "10.1016/j.tins.2025.05.009",
+   "pmc": "PMC12350065",
+   "year": "2025",
+   "sha256": "b05b8a26896b1ec0f8ed5ae5a80c74b324e9e0faa7fc06d4596493f0ee58d5a5"
+  },
+  "MED/40062980": {
+   "title": "Novel effects of reverse transcriptase inhibitor supplementation in skeletal muscle of old mice.",
+   "doi": "10.1152/physiolgenomics.00115.2024",
+   "pmc": "PMC12139428",
+   "year": "2025",
+   "sha256": "1dc85c9698da32cf0966a4a436e62d9d7c7290af799929703adc112bfa25fb1c"
+  },
+  "MED/41133713": {
+   "title": "Tripartite Interaction of Epigenetic Regulation, Brain Aging, and Neuroinflammation: Mechanistic Insights and Therapeutic Implications.",
+   "doi": "10.3390/epigenomes9040038",
+   "pmc": "PMC12551057",
+   "year": "2025",
+   "sha256": "3ab7b783b2c08e3aa47eb65a31eb3e3b75fa634bf08a1c1c61b328a3d99d3446"
+  },
+  "MED/38735597": {
+   "title": "The reverse transcriptase inhibitor 3TC modulates hippocampal transcriptome signatures of inflammation in tauopathy model mice.",
+   "doi": "10.1016/j.exger.2024.112458",
+   "pmc": "PMC11185825",
+   "year": "2024",
+   "sha256": "6124430a9aa46baa5413bfb4546d075f9eab37f5c560024d0230d35cfe7a5d02"
+  },
+  "MED/42829380": {
+   "title": "The therapeutic potential of transposable element activity modulation.",
+   "doi": "10.1038/s44321-026-00528-z",
+   "pmc": "PMC13748579",
+   "year": "2026",
+   "sha256": "07741329e3c3f65fdde9c1668a16c9bb14cdacf226cb8c886433f056df3a45bf"
+  },
+  "MED/40165251": {
+   "title": "Immune modulation to treat Alzheimer's disease.",
+   "doi": "10.1186/s13024-025-00828-x",
+   "pmc": "PMC11956194",
+   "year": "2025",
+   "sha256": "c43fe4d1a45e32ccdfe869f9ee200f1b0d022c82d2a0c8643b6b102412fe3faa"
+  },
+  "MED/40368603": {
+   "title": "Sequence Diversity and Encoded Enzymatic Differences of Monocistronic L1 ORF2 mRNA Variants in the Aged Normal and Alzheimer's Disease Brain.",
+   "doi": "10.1523/jneurosci.2298-24.2025",
+   "pmc": "PMC12179785",
+   "year": "2025",
+   "sha256": "94c9418a09456f3b933600a334069261568bfc821af824a96e8e6fcc4d92e49d"
+  },
+  "MED/40421014": {
+   "title": "Underestimated virus impaired cognition-more evidence and more work to do.",
+   "doi": "10.3389/fimmu.2025.1550179",
+   "pmc": "PMC12104254",
+   "year": "2025",
+   "sha256": "1d669fbd6a238841d172a9c46de40a0a9684edafccd7cd24667bad9a0c632e01"
+  },
+  "MED/37446327": {
+   "title": "Lamivudine (3TC), a Nucleoside Reverse Transcriptase Inhibitor, Prevents the Neuropathological Alterations Present in Mutant Tau Transgenic Mice.",
+   "doi": "10.3390/ijms241311144",
+   "pmc": "PMC10342792",
+   "year": "2023",
+   "sha256": "ca4ab244f8811833f92943c5493dda6ad61fdb2b80961ec60a6a27895fc6f0d3"
+  },
+  "MED/35762509": {
+   "title": "Lamivudine, a reverse transcriptase inhibitor, rescues cognitive deficits in a mouse model of down syndrome.",
+   "doi": "10.1111/jcmm.17411",
+   "pmc": "PMC9344819",
+   "year": "2022",
+   "sha256": "ac76145741aecb78c800d18e6b8cc7ad12c3b6faadfa244a179161d3fedc7b83"
+  },
+  "MED/41460923": {
+   "title": "LINE-1 retrotransposition in a mouse TDP-43 model of neurodegeneration marks motor cortex neurons for cell-intrinsic and cell non-autonomous programmed cell death.",
+   "doi": "10.1371/journal.pgen.1012007",
+   "pmc": "PMC12758826",
+   "year": "2025",
+   "sha256": "7a74e18ec3612d2e03064407163b782bba6c9bcadf84738296095fb8a5ad1418"
+  },
+  "MED/38435720": {
+   "title": "New approaches for understanding the potential role of microbes in Alzheimer's disease.",
+   "doi": "10.1016/j.bbih.2024.100743",
+   "pmc": "PMC10906156",
+   "year": "2024",
+   "sha256": "9a4d15889a563c63e3725a18a7b7358af5a4d2e4c27a7cafbdb37dcb4f2ac267"
+  },
+  "MED/39790124": {
+   "title": "Recent advancements in the therapeutic approaches for Alzheimer's disease treatment: current and future perspective.",
+   "doi": "10.1039/d4md00630e",
+   "pmc": "PMC11707861",
+   "year": "2025",
+   "sha256": "6a671259bd05da01e162b79608cb28bdc98028972f5e6e2649eec711d594c4af"
+  },
+  "MED/38697121": {
+   "title": "The broken Alzheimer's disease genome.",
+   "doi": "10.1016/j.xgen.2024.100555",
+   "pmc": "PMC11099344",
+   "year": "2024",
+   "sha256": "e68b8aa284a72d2d6c1b5f0f887142d842120d10e0c7793825d9ecda9b77131b"
+  },
+  "MED/40250404": {
+   "title": "From geroscience to precision geromedicine: Understanding and managing aging.",
+   "doi": "10.1016/j.cell.2025.03.011",
+   "pmc": "PMC12037106",
+   "year": "2025",
+   "sha256": "69cf1bd5d4c5ea53d84723e36b41b8f4f3c8e915f90571ff9b006d2978dacd0d"
+  },
+  "MED/38659717": {
+   "title": "Alzheimer's disease drug development pipeline: 2024.",
+   "doi": "10.1002/trc2.12465",
+   "pmc": "PMC11040692",
+   "year": "2024",
+   "sha256": "1892c21a717d85b09eb08fed63be9cb6e8838c6403bc3b1a554360a5eb755bcf"
+  },
+  "MED/40904701": {
+   "title": "Epigenetic Regulation of Aging and its Rejuvenation.",
+   "doi": "10.1002/mco2.70369",
+   "pmc": "PMC12402629",
+   "year": "2025",
+   "sha256": "3d47366a5492d895305387aeaa4c9515de6519a192f8332e409a14155a506948"
+  },
+  "MED/37728864": {
+   "title": "Alzheimer's Disease: Novel Targets and Investigational Drugs for Disease Modification.",
+   "doi": "10.1007/s40265-023-01938-w",
+   "pmc": "PMC10582128",
+   "year": "2023",
+   "sha256": "597b00d5ca63fc0e1a24db11e431ed2c9961cc2d4652b940f3ddfe653045db68"
+  },
+  "MED/34670118": {
+   "title": "Pathogenic tau accelerates aging-associated activation of transposable elements in the mouse central nervous system.",
+   "doi": "10.1016/j.pneurobio.2021.102181",
+   "pmc": "PMC8712387",
+   "year": "2022",
+   "sha256": "43f3a7ed3ff2a117069103330bb3e79bf9a804ceca484cf6fb2fd05bd7ea626e"
+  },
+  "MED/36949552": {
+   "title": "The reverse transcriptase inhibitor 3TC protects against age-related cognitive dysfunction.",
+   "doi": "10.1111/acel.13798",
+   "pmc": "PMC10186603",
+   "year": "2023",
+   "sha256": "4758146884675e51f95cd0f8900a1b41069c84ad9b0cb7430eaf1a0ba7f83c26"
+  },
+  "MED/37251912": {
+   "title": "Alzheimer's disease drug development pipeline: 2023.",
+   "doi": "10.1002/trc2.12385",
+   "pmc": "PMC10210334",
+   "year": "2023",
+   "sha256": "e836793f66e7c744be1aef7042502ddf8cb6434d0722493103e3e97bcb75057d"
+  },
+  "MED/35516416": {
+   "title": "Alzheimer's disease drug development pipeline: 2022.",
+   "doi": "10.1002/trc2.12295",
+   "pmc": "PMC9066743",
+   "year": "2022",
+   "sha256": "b0fee017382618ab210c3e098e394ad4af16d10bc744ff595c17653f60865595"
+  },
+  "MED/37591720": {
+   "title": "Alzheimer's disease and related tauopathies: disorders of disrupted neuronal identity.",
+   "doi": "10.1016/j.tins.2023.07.006",
+   "pmc": "PMC10528597",
+   "year": "2023",
+   "sha256": "6d34d356c2035530007e39649485e2370969d7302af13eeca99a0a9a08518f15"
+  },
+  "MED/34095440": {
+   "title": "Alzheimer's disease drug development pipeline: 2021.",
+   "doi": "10.1002/trc2.12179",
+   "pmc": "PMC8145448",
+   "year": "2021",
+   "sha256": "8260e1a1a95fb2997bebeda4a42c5bb9f18a59dfbaf433e9ff3693a812776077"
+  },
+  "MED/34356087": {
+   "title": "Genomic Mosaicism Formed by Somatic Variation in the Aging and Diseased Brain.",
+   "doi": "10.3390/genes12071071",
+   "pmc": "PMC8305509",
+   "year": "2021",
+   "sha256": "a93b258339266fad1548f1b6e91d50d648292b0517a904833308939e7af98a9f"
+  },
+  "MED/34380884": {
+   "title": "Pathological mechanisms and therapeutic strategies for Alzheimer's disease.",
+   "doi": "10.4103/1673-5374.320970",
+   "pmc": "PMC8504384",
+   "year": "2022",
+   "sha256": "db60f6ff9dfc3c9d54e7dbe0948eef023fa1620b298d14c03a05f7d1cb4a1e88"
+  },
+  "MED/42095064": {
+   "title": "Alzheimer's disease drug development pipeline: 2026.",
+   "doi": "10.1002/trc2.70251",
+   "pmc": "PMC13140253",
+   "year": "2026",
+   "sha256": "26c35e063ef08aa2309feae1aae58115ac884631440b7313ae40c8311a59128a"
+  },
+  "MED/39519769": {
+   "title": "Recent Advances in Therapeutics for the Treatment of Alzheimer's Disease.",
+   "doi": "10.3390/molecules29215131",
+   "pmc": "PMC11547905",
+   "year": "2024",
+   "sha256": "0a9e0d6bcf39799023759578f4dd2bcea24d968a0798070ca40685898110e85b"
+  },
+  "MED/39448585": {
+   "title": "The role of the dynamic epigenetic landscape in senescence: orchestrating SASP expression.",
+   "doi": "10.1038/s41514-024-00172-2",
+   "pmc": "PMC11502686",
+   "year": "2024",
+   "sha256": "928a46030445ef92de3da1a6203cc41311a0fb8d65267b8d5d27a8cb5e94193f"
+  },
+  "MED/38611758": {
+   "title": "Neuroinflammation of Microglial Regulation in Alzheimer's Disease: Therapeutic Approaches.",
+   "doi": "10.3390/molecules29071478",
+   "pmc": "PMC11013124",
+   "year": "2024",
+   "sha256": "aa1c94d0743af4e481dfb2a7af7ca3152c58f34664a594d93e552610787812d1"
+  },
+  "MED/41751171": {
+   "title": "The Role of Non-LTR Retrotransposons in Sterile Inflammation: Mechanisms and Therapeutic Potential.",
+   "doi": "10.3390/biomedicines14020272",
+   "pmc": "PMC12937946",
+   "year": "2026",
+   "sha256": "7739e2638c1d57192d24965c9863e8254b5b06beceab1c00ec080e78da5278b1"
+  },
+  "MED/37332353": {
+   "title": "Alzheimer's disease and neuroinflammation: will new drugs in clinical trials pave the way to a multi-target therapy?",
+   "doi": "10.3389/fphar.2023.1196413",
+   "pmc": "PMC10272781",
+   "year": "2023",
+   "sha256": "7b15fa49c23bece27ffee6032f11218151b8157973c46c30d66930e0637b951d"
+  },
+  "MED/35186664": {
+   "title": "The Role of Chronic Infection in Alzheimer's Disease: Instigators, Co-conspirators, or Bystanders?",
+   "doi": "10.1007/s40588-021-00168-6",
+   "pmc": "PMC8849576",
+   "year": "2021",
+   "sha256": "d6cb296fc265d78a920c76c88393eeeec14c626c9e82dd845c323477ddaf67e1"
+  },
+  "MED/39065682": {
+   "title": "Targeting Microglia in Neuroinflammation: H3 Receptor Antagonists as a Novel Therapeutic Approach for Alzheimer's Disease, Parkinson's Disease, and Autism Spectrum Disorder.",
+   "doi": "10.3390/ph17070831",
+   "pmc": "PMC11279978",
+   "year": "2024",
+   "sha256": "d4f44c4be6f4d51538324915ec04a75c416eaf4264413dbebce80a28152982a6"
+  },
+  "MED/36768235": {
+   "title": "Molecular Mechanisms of Neuroinflammation in Aging and Alzheimer's Disease Progression.",
+   "doi": "10.3390/ijms24031869",
+   "pmc": "PMC9915182",
+   "year": "2023",
+   "sha256": "767eb8e1039aeb0eb9f2aeca73ccb069c24749028d85ae229b6fa2b28c34da30"
+  },
+  "MED/36358538": {
+   "title": "The Link between Oxidative Stress, Mitochondrial Dysfunction and Neuroinflammation in the Pathophysiology of Alzheimer's Disease: Therapeutic Implications and Future Perspectives.",
+   "doi": "10.3390/antiox11112167",
+   "pmc": "PMC9686795",
+   "year": "2022",
+   "sha256": "d6b72d2aaa4e48fca1581aeaa7dc7428e89c26d57579c3728cdc178dd5cae49d"
+  },
+  "MED/40903956": {
+   "title": "Neurodegenerative diseases and immune system: From pathogenic mechanism to therapy.",
+   "doi": "10.4103/nrr.nrr-d-25-00274",
+   "pmc": "PMC13452725",
+   "year": "2026",
+   "sha256": "dfd18fd1f85dcd5c2a5a94637b7bea116856d09bc4cf700e0b444dfd2bbd4f7f"
+  }
+ },
+ "paths": [
+  {
+   "nct": "NCT04552795",
+   "key": "PMC/PMC12739596",
+   "locations": [
+    {
+     "kind": "Abstract",
+     "section": "Method",
+     "anchor": "alz098658-sec-0020"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/42903974",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "TOWARD PRECISE REGULATION OF HERVS: TOOLS AND THERAPEUTIC OPPORTUNITIES",
+     "anchor": "p0100"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/40104524",
+   "locations": [
+    {
+     "kind": "Abstract",
+     "section": "",
+     "anchor": "Par1"
+    },
+    {
+     "kind": "Text",
+     "section": "Study design and intervention",
+     "anchor": "Par14"
+    },
+    {
+     "kind": "Text",
+     "section": "",
+     "anchor": ""
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "PPR/PPR811903",
+   "locations": [
+    {
+     "kind": "Indexed abstract",
+     "section": "",
+     "anchor": ""
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/40342195",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "DISCUSSION",
+     "anchor": "alz70180-sec-0180"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/40527696",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "Endogenous retroviruses and transposons in AD",
+     "anchor": "P35"
+    },
+    {
+     "kind": "Text",
+     "section": "",
+     "anchor": "P46"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/40062980",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "INTRODUCTION",
+     "anchor": "P6"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/41133713",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "5. Epigenetics-Related Therapeutic Interventions",
+     "anchor": "sec5-epigenomes-09-00038"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/38735597",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "Results and discussion",
+     "anchor": "P9"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/42829380",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "Therapeutic suppression of transposable elements across human diseases",
+     "anchor": "Par12"
+    },
+    {
+     "kind": "Table",
+     "section": "Table 1",
+     "anchor": "Tab1"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/40165251",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "Antiretrovirals (lamivudine, emtricitabine, censavudine)",
+     "anchor": "Par19"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/40368603",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "Discussion",
+     "anchor": "s4"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/40421014",
+   "locations": [
+    {
+     "kind": "Table",
+     "section": "Table 4",
+     "anchor": "T4"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/37446327",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "3. Discussion",
+     "anchor": "sec3-ijms-24-11144"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/35762509",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "INTRODUCTION",
+     "anchor": "jcmm17411-sec-0001"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/41460923",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "Discussion",
+     "anchor": "sec009"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/38435720",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "Bess Frost: activation of endogenous retroviruses in tauopathy",
+     "anchor": "p0265"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/39790124",
+   "locations": [
+    {
+     "kind": "Table",
+     "section": "Table 6",
+     "anchor": "tab6"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/38697121",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "Genomics-driven drug development",
+     "anchor": "p0185"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/40250404",
+   "locations": [
+    {
+     "kind": "Detached table",
+     "section": "Table 2:",
+     "anchor": "T2"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/38659717",
+   "locations": [
+    {
+     "kind": "Table",
+     "section": "TABLE 2",
+     "anchor": "trc212465-tbl-0002"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/40904701",
+   "locations": [
+    {
+     "kind": "Table",
+     "section": "TABLE 1",
+     "anchor": "mco270369-tbl-0001"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/37728864",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "Lamivudine (3TC)",
+     "anchor": "Par92"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/34670118",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "CONCLUSIONS",
+     "anchor": "P41"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/36949552",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "DISCUSSION",
+     "anchor": "acel13798-sec-0009"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/37251912",
+   "locations": [
+    {
+     "kind": "Table",
+     "section": "TABLE 2",
+     "anchor": "trc212385-tbl-0002"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/35516416",
+   "locations": [
+    {
+     "kind": "Table",
+     "section": "TABLE 2",
+     "anchor": "trc212295-tbl-0002"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/37591720",
+   "locations": [
+    {
+     "kind": "Reference",
+     "section": "",
+     "anchor": "R201"
+    },
+    {
+     "kind": "Cited registry reference",
+     "section": "Tau-induced activation of transposable elements.",
+     "anchor": "P28"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/34095440",
+   "locations": [
+    {
+     "kind": "Table",
+     "section": "TABLE 2",
+     "anchor": "trc212179-tbl-0002"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/34356087",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "8. Future Technologies, Research, & Therapeutics",
+     "anchor": "sec8-genes-12-01071"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04552795",
+   "key": "MED/34380884",
+   "locations": [
+    {
+     "kind": "Table",
+     "section": "Additional Table 5",
+     "anchor": "T5"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/42903974",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "TOWARD PRECISE REGULATION OF HERVS: TOOLS AND THERAPEUTIC OPPORTUNITIES",
+     "anchor": "p0100"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/40342195",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "DISCUSSION",
+     "anchor": "alz70180-sec-0180"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/42095064",
+   "locations": [
+    {
+     "kind": "Table",
+     "section": "TABLE 3",
+     "anchor": "trc270251-tbl-0003"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/40527696",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "Endogenous retroviruses and transposons in AD",
+     "anchor": "P35"
+    },
+    {
+     "kind": "Text",
+     "section": "",
+     "anchor": "P45"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/38735597",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "Results and discussion",
+     "anchor": "P9"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/40104524",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "Discussion",
+     "anchor": "Par33"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/40368603",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "Discussion",
+     "anchor": "s4"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/40165251",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "Antiretrovirals (lamivudine, emtricitabine, censavudine)",
+     "anchor": "Par19"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/39519769",
+   "locations": [
+    {
+     "kind": "Detached table",
+     "section": "Table 3",
+     "anchor": "molecules-29-05131-t003"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/41460923",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "Discussion",
+     "anchor": "sec009"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/39790124",
+   "locations": [
+    {
+     "kind": "Table",
+     "section": "Table 6",
+     "anchor": "tab6"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/39448585",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "Histone H3 lysine modifications and pioneer transcription factors play a pivotal role in regulating SASP",
+     "anchor": "Par17"
+    },
+    {
+     "kind": "Table",
+     "section": "Table 1",
+     "anchor": "Tab1"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/40250404",
+   "locations": [
+    {
+     "kind": "Detached table",
+     "section": "Table 2:",
+     "anchor": "T2"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/38611758",
+   "locations": [
+    {
+     "kind": "Detached table",
+     "section": "Table 1",
+     "anchor": "molecules-29-01478-t001"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/38659717",
+   "locations": [
+    {
+     "kind": "Table",
+     "section": "TABLE 3",
+     "anchor": "trc212465-tbl-0003"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/41751171",
+   "locations": [
+    {
+     "kind": "Detached table",
+     "section": "Table 1",
+     "anchor": "biomedicines-14-00272-t001"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/34670118",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "CONCLUSIONS",
+     "anchor": "P41"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/36949552",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "DISCUSSION",
+     "anchor": "acel13798-sec-0009"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/40904701",
+   "locations": [
+    {
+     "kind": "Table",
+     "section": "TABLE 1",
+     "anchor": "mco270369-tbl-0001"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/37332353",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "5.4.1.2 Emtricitabine",
+     "anchor": "s5-4-1-2"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/35186664",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "Evidence from Pharmaco-Epidemiological Studies and Clinical Trials",
+     "anchor": "P36"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/39065682",
+   "locations": [
+    {
+     "kind": "Detached table",
+     "section": "Table 1",
+     "anchor": "pharmaceuticals-17-00831-t001"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/35516416",
+   "locations": [
+    {
+     "kind": "Table",
+     "section": "TABLE 3",
+     "anchor": "trc212295-tbl-0003"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/37251912",
+   "locations": [
+    {
+     "kind": "Table",
+     "section": "TABLE 3",
+     "anchor": "trc212385-tbl-0003"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/37728864",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "Inflammation",
+     "anchor": "Par6"
+    },
+    {
+     "kind": "Table",
+     "section": "Table 1",
+     "anchor": "Tab1"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/37591720",
+   "locations": [
+    {
+     "kind": "Reference",
+     "section": "",
+     "anchor": "R202"
+    },
+    {
+     "kind": "Cited registry reference",
+     "section": "Tau-induced activation of transposable elements.",
+     "anchor": "P28"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/34095440",
+   "locations": [
+    {
+     "kind": "Table",
+     "section": "TABLE 3",
+     "anchor": "trc212179-tbl-0003"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/36768235",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "4.2.5. Other Anti-Inflammatory Strategies",
+     "anchor": "sec4dot2dot5-ijms-24-01869"
+    },
+    {
+     "kind": "Detached table",
+     "section": "Table 4",
+     "anchor": "ijms-24-01869-t004"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/34380884",
+   "locations": [
+    {
+     "kind": "Table",
+     "section": "Additional Table 5",
+     "anchor": "T5"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/36358538",
+   "locations": [
+    {
+     "kind": "Detached table",
+     "section": "Table 3",
+     "anchor": "antioxidants-11-02167-t003"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/40903956",
+   "locations": [
+    {
+     "kind": "Table",
+     "section": "Additional Table 4",
+     "anchor": "NRR.NRR-D-25-00274-T9"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "nct": "NCT04500847",
+   "key": "MED/34356087",
+   "locations": [
+    {
+     "kind": "Text",
+     "section": "8. Future Technologies, Research, & Therapeutics",
+     "anchor": "sec8-genes-12-01071"
+    }
+   ],
+   "issue": ""
+  }
+ ]
+}

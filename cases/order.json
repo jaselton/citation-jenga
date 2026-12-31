@@ -1,0 +1,15 @@
+{
+  "citing": "10.1073/pnas.2007598117",
+  "cited": "10.1038/s41388-018-0425-7",
+  "europe_pmc_positions": [
+    54
+  ],
+  "crossref_matches": [
+    {
+      "position": 37,
+      "key": "e_1_3_4_37_2",
+      "asserted": "publisher"
+    }
+  ],
+  "check": "Compare with printed markers"
+}

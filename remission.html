@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Which reports count? · Citation Jenga</title>
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}html{color-scheme:dark;--gold:#ffdf37;--muted:#bab9b6;--line:#ffffff26;--cream:#fff5eb;background:#111115;color:var(--cream);font:16px/1.55 system-ui,sans-serif}
+body{margin:0;background:radial-gradient(ellipse at 85% 0%,#3e382b70,transparent 42%),linear-gradient(124deg,#18191f,transparent 60%);min-height:100vh}
+main{max-width:1120px;margin:auto;padding:24px clamp(16px,4vw,52px) 80px}
+nav,.flex{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+nav{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:40px}
+nav a{text-decoration:none;color:inherit;font-weight:650}nav b{color:var(--gold);letter-spacing:2px}
+small,.tag{color:var(--muted);font:12px/1.6 ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase}
+h1,h2,h3,p{margin:0 0 14px}h1{font-size:clamp(33px,5.5vw,59px);letter-spacing:-.055em;line-height:1.03;max-width:760px}
+h2{font-size:25px;letter-spacing:-.035em;line-height:1.2}h3{font-size:18px;letter-spacing:-.01em}p{color:#d0ceca;max-width:72ch}
+a,summary{color:var(--gold);cursor:pointer}a{text-underline-offset:4px}button,select,input,textarea{border-radius:7px;padding:10px 13px;background:#202125;border:1px solid #ffffff42;color:inherit;font:inherit;max-width:100%;min-height:44px}
+button{cursor:pointer;font-weight:600}button:hover{border-color:var(--gold)}.go{background:var(--gold);color:#161512;border-color:transparent}
+:focus-visible{outline:3px solid #a8caff;outline-offset:3px}
+section,article{padding:clamp(16px,3vw,30px);border:1px solid var(--line);border-radius:16px;background:linear-gradient(135deg,#ffffff0a,#ffffff03);margin:22px 0;overflow-wrap:anywhere;min-width:0}
+section>article{background:#121318;padding:16px}article:last-child{margin-bottom:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.grid>*{min-width:0;margin:0}
+.dotgrid{display:grid;grid-template-columns:repeat(36,minmax(0,1fr));gap:clamp(2px,.44vw,5px);margin:18px 0 12px;max-width:580px}
+.dotgrid i{aspect-ratio:1;border-radius:50%;background:#ffdf37}
+.big{font-size:clamp(32px,5vw,60px);font-weight:550;letter-spacing:-.06em;line-height:1.12;color:var(--gold);font-variant-numeric:tabular-nums}
+label{display:block;margin:.75em 0 .35em}textarea{display:block;resize:vertical;width:100%;font:14px/1.5 ui-monospace,monospace}
+#fields{display:flex;gap:4px 16px;flex-wrap:wrap;max-height:200px;overflow:auto}
+#fields label{margin:0;padding:6px 0}input[type=checkbox]{min-height:auto;accent-color:var(--gold)}
+details{margin:14px 0}summary{padding:.3em 0}button:disabled{opacity:.55}output{display:block;margin-top:16px}
+[role=alert]{color:#ffb89d}code{font-size:13px;color:#dcd6cf}hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+@media(max-width:700px){.grid{grid-template-columns:1fr}nav{margin-bottom:26px}section{border-radius:12px}.flex{justify-content:flex-start}input[type=file]{width:100%}}
+
+nav{margin-bottom:25px}h1{margin:10px 0 18px}
+#deck{display:grid;grid-template-columns:1fr 1fr;gap:35px;margin:28px 0}
+#deck>div{min-width:0}
+#list{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:13px 0}
+#list button{min-width:0;display:flex;align-items:center;justify-content:space-between;font-size:14px;gap:5px;text-align:left;padding:7px 10px;background:linear-gradient(90deg,#ffdf372c var(--weight),#ffffff06 var(--weight));border-color:#fff3;transition:opacity .25s}
+#list button[aria-pressed=false]{text-decoration:line-through;color:var(--muted);background:#111115}
+#list span{font:12px ui-monospace,monospace;color:var(--gold);white-space:nowrap}
+#buttons{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+#buttons button{font-size:14px}
+#numbers{font-variant-numeric:tabular-nums}
+.estimate{font-size:clamp(32px,3.7vw,48px);letter-spacing:-.055em;line-height:1.25}
+.estimate strong{color:var(--gold);font-weight:550}
+.track{height:45px;background:repeating-linear-gradient(90deg,#ffffff30 0 1px,transparent 1px 20%);border-right:1px solid var(--line);position:relative;margin-top:12px}
+.track i{position:absolute;top:10px;background:#b9b6af;height:2px}
+.track i:last-child{top:32px;background:var(--gold)}
+.track b{height:10px;width:10px;position:absolute;top:-4px;transform:translateX(-50%);background:inherit;border-radius:50%}
+.detail{margin:8px 0 19px;font-size:14px}
+#note{border-left:2px solid var(--gold);padding-left:14px}
+#correction{font-size:15px}
+@media(max-width:790px){#deck{grid-template-columns:1fr;gap:15px}#numbers{grid-row:1}#list button{font-size:13px;padding:6px}#list span{font-size:11px}}
+</style>
+<main><nav><a href="./tools.html"><b>///</b> Citation Jenga</a><a href="./lab.html#combine">Check the group sizes →</a></nav>
+<small>Kidney research / Angeletti et al. / 16 reports</small>
+<h1>Who counted toward the result?</h1>
+<p>One report treated 12 people. Only 11 had follow-up. Pull a report to see how both estimates change, or compare two definitions of a case report.</p>
+<div id="buttons"><button class="go" id="pull">Pull Leon</button><button id="single">Remove single patients</button><button id="series">Keep series in Table S2</button><button id="reset">Restore all</button></div>
+<div id="deck">
+<div><small>Included reports / responses per group</small><div id="list"></div>
+<p class="detail">Select any report to remove or restore it. Fractions include partial and complete responses. Gold shading shows the report’s weight in that model.</p></div>
+<div id="numbers" aria-live="polite"></div>
+</div>
+<label>Correction for rows with all or zero events
+<select id="correction"><option value="0.5">0.5 · reconstructed</option><option value="0.25">0.25 · alternative</option><option value="1">1 · alternative</option></select></label>
+<button id="save">Save comparison</button>
+<section><small>Primary source check</small>
+<h2>One missing follow-up and one reported death</h2>
+<p><a href="https://www.amjtransplant.org/article/S1600-6135%2826%2900380-1/pdf#page=1">Pedapati et al., page S213</a> explain why the 12 people in the supplementary table become 11 in the forest plots. Of those 11, eight responded. The abstract also describes one death among the three nonresponders and attributes it to a cause unrelated to treatment.</p>
+<p>The review’s <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13841283/pdf/#page=11">death paragraph</a> says no deaths were reported. The methods refer to treatment-related events as well as death more broadly. Clarify whether the authors intended that narrower meaning. This wording issue leaves the response counts unchanged.</p>
+<h2>Two versions of the counts</h2>
+<p><a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC13841283.1/mmc1.pdf#page=4">Table S2</a> lists five complete responses for Angeletti and one for Aleš Rigler. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13841283/pdf/#page=6">Figure 2</a> uses four and two. Both give 43 overall, but weights differ. The methods allow reclassification. Ask for the row-level criteria before choosing between them.</p>
+<button id="swap">Try the two Table S2 counts</button><p id="mode"></p>
+</section>
+<section><h2>How much could we reproduce?</h2>
+<p>With the forest plot counts and a 0.5 correction, all 32 study weights and both pooled estimates agree at printed precision. <a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC13841283.1/mmc1.pdf#page=13">Figures S4 and S5</a> give 32 estimates and 64 interval endpoints after dropping one report at a time. We matched 95 of 96 numbers. Omitting Pedapati gives 78.52% overall response here. Figure S5 prints 78%. The difference remains unresolved.</p>
+<p>Figures S6 and S7 remove five single-patient reports. Table S2 calls four additional two-person studies case reports. Try both rules above. These uncontrolled reports describe best observed responses at varying follow-up. Table S3 rates certainty very low. No comparison group establishes a treatment effect.</p>
+<details><summary>Recalculation assumptions</summary>
+<p>Each outcome uses log odds with variance 1/events + 1/nonevents. If either count is zero, add the selected correction to both counts in that report. The 0.5 choice is inferred from the plots. Refit the between-study variance by restricted maximum likelihood for each selection, then back-transform the weighted mean and normal 95% limits. The gray baseline always uses the published plot counts and 0.5. These intervals omit uncertainty in the variance estimate. A pooled percentage can differ from dividing total responses by total people.</p></details></section>
+</main><script>(()=>{var c=[["Delbet",1,1,1,1,1,"57 44 69","77 66 86"],["Angeletti",5,4,5,5,5,"56 43 68","76 65 85"],["Randone",2,1,2,2,1,"58 45 70","77 66 85"],["Bennani",1,1,1,1,1,"57 44 69","77 66 86"],["Shoji",3,2,2,3,2,"57 44 69","78 66 86"],["Tran",3,1,3,3,1,"58 45 70","77 65 85"],["Ale\u0161 Rigler",2,2,2,2,1,"56 44 68","77 66 85"],["Avaniadi",6,4,6,6,4,"56 43 69","76 65 85"],["Brand",2,0,2,2,0,"59 46 70","77 66 85"],["Cravedi",16,11,15,16,11,"53 40 66","75 63 84"],["Faldu",1,1,1,1,1,"57 44 69","77 66 86"],["Gessaroli",2,2,2,2,2,"56 44 68","77 66 85"],["Kajana",1,1,1,1,1,"57 44 69","77 66 86"],["Leon",17,7,11,17,7,"61 48 73","82 70 90"],["Mehta",1,1,1,1,1,"57 44 69","77 66 86"],["Pedapati",11,4,8,12,4,"61 47 72","78 66 87"]];var b=e=>e.reduce((i,m)=>i+m,0),j=e=>1/(1+Math.exp(-e));function k(e,i,m=.5){if(![2,3].includes(i)||e.length<2||![.5,.25,1].includes(m))throw Error("Select at least two reports and a supported model.");let p=e.map(a=>{let n=a[1],o=a[i];if(!Number.isInteger(n)||!Number.isInteger(o)||o<0||n<o||n<1)throw Error("Invalid counts");let d=o===0||o===n?m:0;return{n,x:o,y:Math.log((o+d)/(n-o+d)),v:1/(o+d)+1/(n-o+d)}});function t(a){let n=p.map(w=>1/(w.v+a)),o=b(n),d=b(p.map((w,R)=>n[R]*w.y))/o;return{score:b(p.map((w,R)=>n[R]**2*((w.y-d)**2+1/o)))-o,mu:d,se:1/Math.sqrt(o),weights:n.map(w=>w/o)}}let l=0;if(t(0).score>0){let a=0,n=1;for(;t(n).score>0;)n*=2;for(let o=0;o<60;o++){let d=(a+n)/2;t(d).score>0?a=d:n=d}l=(a+n)/2}let{mu:r,se:f,weights:x}=t(l);return{n:b(p.map(a=>a.n)),events:b(p.map(a=>a.x)),tau2:l,weights:x,estimate:j(r),lower:j(r-1.959963984540054*f),upper:j(r+1.959963984540054*f)}}var s=e=>document.getElementById(e),g=e=>(100*e).toFixed(1)+"%",y=[2,3].map(e=>k(c,e)),u=new Set(c),h=!1;function L(e){return'<i style="left:'+100*e.lower+"%;width:"+100*(e.upper-e.lower)+'%"><b style="left:'+100*(e.estimate-e.lower)/(e.upper-e.lower)+'%"></b></i>'}function v(){let e=c.filter(t=>u.has(t)),i=e.map(t=>h?[t[0],t[1],t[5],t[3]]:t.slice(0,4)),m=Number(s("correction").value),p=[2,3].map(t=>k(i,t,m));s("numbers").innerHTML="<small>"+e.length+" reports \xB7 "+p[0].n+" people \xB7 original \u2192 selected</small>"+p.map((t,l)=>{let r=100*(t.estimate-y[l].estimate);return'<h3 style="margin:14px 0 2px">'+["Complete remission","Complete or partial response"][l]+'</h3><div class="estimate">'+g(y[l].estimate)+" \u2192 <strong>"+g(t.estimate)+'</strong></div><div class="track" aria-hidden="true">'+L(y[l])+L(t)+'</div><p class="detail">95% interval '+g(t.lower)+" to "+g(t.upper)+" \xB7 "+t.events+"/"+t.n+" observed \xB7 "+(r>0?"+":"")+r.toFixed(1)+" points</p>"}).join("")+'<p id="note">'+(h?"Table S2 counts for Angeletti and Ale\u0161 Rigler where included. ":"Forest plot counts. ")+(m===.5?"":"Alternative correction. ")+(e.length===16?"All reports included.":"Removed "+c.filter(t=>!u.has(t)).map(t=>t[0]).join(", ")+".")+"</p>",c.forEach((t,l)=>{let r=s("list").children[l],f=u.has(t);r.setAttribute("aria-pressed",f),r.disabled=f&&e.length===2;let x=f?p[1].weights[e.indexOf(t)]:0;r.style.setProperty("--weight",g(x)),r.title=f?g(x)+" of response weight":"Removed"}),s("pull").textContent=u.has(c[13])?"Pull Leon":"Restore Leon",s("pull").disabled=u.size===2&&u.has(c[13]),s("swap").textContent=h?"Restore Figure 2 counts":"Try the two Table S2 counts",s("mode").textContent=h?"Table S2 counts selected. Follow-up stays at 11 for Pedapati.":"Using the published forest plots.",s("save").onclick=()=>{let t={source:"10.1016/j.ekir.2026.107175",method:"Logit REML, normal 95% limits. Correction to both cells for extreme rows.",correction:m,alternateComplete:h,columns:["report","observed","complete","any"],selected:i,complete:p[0],any:p[1],baseline:y,baselineRows:c.map(r=>r.slice(0,4))},l=document.createElement("a");l.href=URL.createObjectURL(new Blob([JSON.stringify(t,null,2)],{type:"application/json"})),l.download="response-comparison.json",l.click(),setTimeout(()=>URL.revokeObjectURL(l.href),1e3)}}for(let e of c){let i=document.createElement("button");i.innerHTML=e[0]+" <span>"+e[3]+"/"+e[1]+"</span>",i.onclick=()=>{u.has(e)?u.delete(e):u.add(e),v()},s("list").append(i)}s("pull").onclick=()=>s("list").children[13].click();s("correction").onchange=v;s("swap").onclick=()=>{h=!h,v(),s("buttons").scrollIntoView()};for(let[e,i]of[["single",1],["series",2],["reset",0]])s(e).onclick=()=>{u=new Set(c.filter(m=>m[1]>i)),i||(h=!1,s("correction").selectedIndex=0),v()};v();})();
+</script></html>

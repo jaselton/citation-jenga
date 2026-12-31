@@ -15,7 +15,7 @@ There are 4,740 distinct second-generation records. Of those, 1,056 cite at leas
 
 Light follows citation links. The animation places and times blocks for readability. Distance, height and speed do not measure scientific importance or the timing of discovery.
 
-The context screen covered 907 paths across 772 later papers. It included keyword screening and selected passage reviews. A keyword miss can miss a paraphrase. The remaining 326 paths lack usable passages. Amber marks blocks with at least one such path.
+The context screen covered 908 paths across 773 later papers. It included keyword screening and selected passage reviews. A keyword miss can miss a paraphrase. The remaining 325 paths lack usable passages. Amber marks blocks with at least one such path.
 
 For a second-generation block to fall, a later conclusion would have to require the specific claim attributed to Jiang. A related mechanism, shared topic or citation alone does not establish that. The screen established no such dependency. This is a provisional finding in a fixed dataset, not a complete full-text review or a live count.
 
@@ -26,6 +26,6 @@ Follow-up audit
 
 We checked 345 unique PubMed records representing the original 388 unresolved paths. 317 included abstracts. For the 343 papers with DOI metadata we also requested publisher and OpenAlex records. Retrieval attempts do not imply full-text access. We checked accessible copies, reference ranges, tables and available PDFs for the cited work and the exact premise. A reference number or abstract alone did not qualify.
 
-We located 62 additional paths across 61 papers. The passages used different or broader statements, including trial results, general mechanisms and antibody targets. No new collapse was warranted. 326 paths across 284 papers remain unresolved. Some texts were inaccessible and others lacked a clear in-text attribution. The screening totals combine prior automated screening with targeted passage review. This is not a systematic review of every paper in full.
+We located 63 additional paths across 62 papers. The passages used different or broader statements, including trial results, general mechanisms and antibody targets. No new collapse was warranted. 325 paths across 283 papers remain unresolved. Some texts were inaccessible and others lacked a clear in-text attribution. The screening totals combine prior automated screening with targeted passage review. This is not a systematic review of every paper in full.
 
 See follow-up.csv for the full set of decisions. Reference numbers refer to the reviewed version. Some public links lead to a publisher record where access to the underlying text may require a subscription.

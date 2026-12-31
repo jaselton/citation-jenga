@@ -1,0 +1,192 @@
+[
+  {
+    "pmid": "32943087",
+    "pmc": "PMC7499842",
+    "author": "Yu",
+    "page": 6,
+    "bibliography": 21,
+    "note": "The sentence names DREAMM-7 and NCT04246047. Entry 70 reports DREAMM-2, also cited earlier in the paper. Check the registry for the trial named here.",
+    "other": false,
+    "doi": "10.1016/S1470-2045(19)30788-0",
+    "pdfHash": "a355739d908954c57f947e2578b399119476e37fb83cd1cb2169cda3dbca4562",
+    "trial": "DREAMM-7",
+    "titleTrials": [
+      "DREAMM-2"
+    ],
+    "anchor": "CR70",
+    "label": "70",
+    "marker": "70",
+    "section": "Sec6"
+  },
+  {
+    "pmid": "34885001",
+    "pmc": "PMC8657274",
+    "author": "Jeryczynski",
+    "page": 18,
+    "bibliography": 23,
+    "note": "This is a change of subject. The ICARIA combination has a separate reference at 82. The sentence then turns to a two-drug regimen. The ENDEAVOR entry at 85 concerns that second comparison.",
+    "other": true,
+    "doi": "10.1182/blood-2018-06-860015",
+    "pdfHash": "accaa2082fa457d4c43acdeb9883c666c3a747e01855b77db15eae41a0b7d0e4",
+    "trial": "ICARIA",
+    "titleTrials": [
+      "ENDEAVOR"
+    ],
+    "anchor": "B85-cancers-13-05886",
+    "label": "85",
+    "marker": "85",
+    "section": "sec3dot3-cancers-13-05886"
+  },
+  {
+    "pmid": "35355430",
+    "pmc": "PMC9197531",
+    "author": "Rachedi",
+    "page": 10,
+    "bibliography": 12,
+    "note": "The sentence attributes confirmation of the schedule to ICARIA-MM. Reference 17 is OPTIMISMM, a trial of a different regimen. Reference 11 is the original ICARIA report.",
+    "other": false,
+    "doi": "10.1016/S1470-2045(19)30152-4",
+    "pdfHash": "76ee4344bf9baae479a88b4cedc1b6a5876950cb210f4ab33f661705c12622c7",
+    "trial": "ICARIA",
+    "titleTrials": [
+      "OPTIMISMM"
+    ],
+    "anchor": "psp412789-bib-0017",
+    "label": "17",
+    "marker": "17",
+    "section": "psp412789-sec-0017"
+  },
+  {
+    "pmid": "39204135",
+    "pmc": "PMC11357053",
+    "author": "Derudas",
+    "page": 3,
+    "bibliography": 10,
+    "note": "Two adjacent passages use 34. The first names MAIA and matches the reference. The next names CASTOR, which tests a different combination.",
+    "other": false,
+    "doi": "10.1182/blood-2021-146940",
+    "pdfHash": "cd13064599189b1ffbedf525b930095f55ea1883098ee8cb13379b60e4be9ba0",
+    "trial": "CASTOR",
+    "titleTrials": [
+      "MAIA"
+    ],
+    "anchor": "B34-pharmaceuticals-17-01029",
+    "label": "34",
+    "marker": "34",
+    "section": "sec2dot1-pharmaceuticals-17-01029"
+  },
+  {
+    "pmid": "40227746",
+    "pmc": "PMC11987876",
+    "author": "Mancuso",
+    "page": 7,
+    "bibliography": 18,
+    "note": "The first BOSTON efficacy sentence points to an IKEMA subgroup report. The primary BOSTON report appears at 48 on page 19.",
+    "other": false,
+    "doi": "10.1200/JCO.2021.39.15_suppl.8026",
+    "pdfHash": "a5ecc0f6823dfda9a1529743ede72b1556e3c43086416b44a3ec83d263d90309",
+    "trial": "BOSTON",
+    "titleTrials": [
+      "IKEMA"
+    ],
+    "anchor": "B45-cancers-17-01168",
+    "label": "45",
+    "marker": "45",
+    "section": "sec4dot1-cancers-17-01168"
+  },
+  {
+    "pmid": "40227746",
+    "pmc": "PMC11987876",
+    "author": "Mancuso",
+    "page": 8,
+    "bibliography": 20,
+    "note": "The paragraph describes enrollment in BELLINI. Entry 69 covers an ICARIA subgroup. Entries 52 and 53 on page 19 describe BELLINI.",
+    "other": false,
+    "doi": "10.1002/ajh.26319",
+    "pdfHash": "a5ecc0f6823dfda9a1529743ede72b1556e3c43086416b44a3ec83d263d90309",
+    "trial": "BELLINI",
+    "titleTrials": [
+      "ICARIA"
+    ],
+    "anchor": "B69-cancers-17-01168",
+    "label": "69",
+    "marker": "69",
+    "section": "sec4dot1-cancers-17-01168"
+  },
+  {
+    "pmid": "40227746",
+    "pmc": "PMC11987876",
+    "author": "Mancuso",
+    "page": 9,
+    "bibliography": 19,
+    "note": "The ICARIA randomization sentence points to a CANOVA abstract. Entry 67 on page 20 identifies the original ICARIA publication.",
+    "other": false,
+    "doi": null,
+    "pdfHash": "a5ecc0f6823dfda9a1529743ede72b1556e3c43086416b44a3ec83d263d90309",
+    "trial": "ICARIA",
+    "titleTrials": [
+      "CANOVA"
+    ],
+    "anchor": "B55-cancers-17-01168",
+    "label": "55",
+    "marker": "55",
+    "section": "sec4dot2-cancers-17-01168"
+  },
+  {
+    "pmid": "40227746",
+    "pmc": "PMC11987876",
+    "author": "Mancuso",
+    "page": 13,
+    "bibliography": 20,
+    "note": "The sentence about DREAMM-7 cites a paper about DREAMM-2. Entries 82 and 84 on page 21 name DREAMM-7.",
+    "other": false,
+    "doi": "10.1002/cncr.34987",
+    "pdfHash": "a5ecc0f6823dfda9a1529743ede72b1556e3c43086416b44a3ec83d263d90309",
+    "trial": "DREAMM-7",
+    "titleTrials": [
+      "DREAMM-2"
+    ],
+    "anchor": "B79-cancers-17-01168",
+    "label": "79",
+    "marker": "79",
+    "section": "sec5-cancers-17-01168"
+  },
+  {
+    "pmid": "40517540",
+    "pmc": "PMC12167648",
+    "author": "Gay",
+    "page": 3,
+    "bibliography": 12,
+    "note": "The sentence names IMROZ. Entry 38 reports GMMG-HD7. The table on page 4 assigns 38 to both studies. The patient populations differ.",
+    "other": false,
+    "doi": "10.1200/JCO-24-02266",
+    "pdfHash": "3a9c5d80f3b84aa62fbb7e63ca3940ca6fd393f0495b9b5b8c68463487e979ac",
+    "trial": "IMROZ",
+    "titleTrials": [
+      "GMMG-HD7"
+    ],
+    "anchor": "hon70067-bib-0038",
+    "label": "38",
+    "marker": "38",
+    "section": "hon70067-sec-0060"
+  },
+  {
+    "pmid": "41673503",
+    "pmc": "PMC13034749",
+    "author": "Giuliani",
+    "page": 4,
+    "bibliography": 7,
+    "note": "The paragraph moves from ICARIA to IKEMA. Entry 30 is still the ICARIA follow-up. The numerical range for IKEMA needs separate verification.",
+    "other": false,
+    "doi": "10.1016/S1470-2045(22)00019-5",
+    "pdfHash": "c209b20c5acf3b28b2959869d7027871b20bcb8d5a748a606b29747f85e9ef52",
+    "trial": "IKEMA",
+    "titleTrials": [
+      "ICARIA"
+    ],
+    "anchor": "R30",
+    "label": "30",
+    "marker": "30",
+    "section": ""
+  }
+]

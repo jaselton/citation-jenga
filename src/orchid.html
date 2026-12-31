@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Twenty rows · Citation Jenga</title>
+<style>/*SHARED*/
+#tower{display:grid;grid-template-columns:repeat(4,1fr);align-items:end;gap:10px;margin:24px 0}
+#tower section{border:none;padding:0;background:none;min-width:0;margin:0}
+#tower button,#tower i{border-radius:3px;display:block;width:100%;margin:3px 0;text-align:center;padding:3px;font:13px/1.3 ui-monospace,monospace}
+#tower button{color:#111;background:var(--gold);border:1px solid transparent}
+#tower i{background:#e7c7a02b;color:#e7c7a0;font-style:normal;border:1px solid #e7c7a038}
+#tower i.from{background:var(--cream);color:#111}
+#tower button.out{background:#25252b;color:#c7c6ce;border:1px dashed #909098}
+#tower button[aria-pressed=true]{outline:2px solid white;outline-offset:1px}
+#tower strong{font-size:14px;display:block;text-align:center;padding-top:5px}
+#stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:18px 0}
+#stats b{display:block;font-weight:550;color:var(--gold);font-size:clamp(20px,3.5vw,40px);font-variant-numeric:tabular-nums}
+#columns{max-height:310px;overflow:auto;font:13px/1.6 ui-monospace,monospace}
+#columns div{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;overflow-wrap:anywhere;padding:5px;border-top:1px solid var(--line)}
+#columns div:first-child{position:sticky;top:0;background:#24242b}
+#columns span:nth-child(n+2){text-align:right}
+#hist{display:flex;align-items:end;height:145px;gap:2px;border-bottom:1px solid var(--line)}
+#hist i{flex:1;background:#e7c7a0;min-width:0}#hist .above{background:#bab4e6}
+#hist .chosen{background:var(--gold);min-height:7px;outline:1px solid white}
+#rank{width:100%;accent-color:var(--gold)}
+#detail,#line{overflow-wrap:anywhere}
+#read{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+#read>div{min-width:0}
+#read .flex button[aria-pressed=true]{background:var(--gold);color:#171618}
+#read label{display:block}
+#model{max-width:100%;width:100%}
+#read .flex{justify-content:start}
+#detail{font-size:15px}
+@media(max-width:950px){#read{display:flex;flex-direction:column-reverse;gap:6px}#tower{gap:5px}#tower button{padding:6px 0}#tower strong{font-size:12px}}
+#five>div,#separate>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:5px 15px;padding:10px 14px;margin:6px 0;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#five>div{background:linear-gradient(120deg,#f5e4d229,#a1a38d1a);border:1px solid #e7c7a080;border-radius:5px;transition:transform .5s,background .5s}
+#five>div.lost{background:#181920;color:#c1bfd0;border-color:#ffffff25;transform:translateX(-6px)}
+#five span{color:var(--gold)}
+#five .lost span{color:#c6c4de}
+#five,#chem .flex{margin-bottom:18px}
+#testMethod{max-width:100%}
+#separate>div{border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){#five>div{transition:none}}
+#frequencies>div{display:grid;grid-template-columns:16px 1fr 78px;align-items:center;gap:14px;font-variant-numeric:tabular-nums}
+#frequencies i{height:10px;background:#e7c7a0}
+#frequencies div:first-child i{background:var(--gold)}
+#frequencies{margin-bottom:16px}
+</style>
+<main>
+<nav><a href="tools.html"><b>◩</b> Citation Jenga</a><a href="lab.html#denominator">Check screening coverage →</a><a href="index.html?pmid=42974505&amp;view=citations">Open citation search →</a></nav>
+<small>Orchids · Basilicata · 58 profiles</small>
+<h1>What happens if we set 20 rows aside?</h1>
+<p>White and pink orchids had different scent profiles. We could reconstruct the last five rows of each group from earlier rows with one random-number recipe. The association survives when we remove all 20 together.</p>
+<div id="read"><div>
+<div id="tower"></div>
+<p>Select a numbered block to compare it with its source row. Yellow means included in the test. An outline marks a row set aside. The numbers are worksheet rows.</p>
+</div><div>
+<label for="model">How should we compare flower colors?</label>
+<select id="model"><option>Color first · published model</option><option>Compare within each site</option></select>
+<div class="flex"><button id="full">All 58</button><button id="reduced">Set 20 aside</button><button id="sixteen">Set 16 aside</button></div>
+<div id="stats" aria-live="polite"></div>
+<p id="line"></p>
+<p>R² is the share of scent variation attributed to color. A smaller p-value means this much separation came up less often after shuffling labels. These are exploratory reruns.</p>
+<div id="range" hidden>
+<h3>1,200 ways to keep 42 rows</h3>
+<p>Drag across the results, sorted by p-value. Each choice retains 20 white and 22 pink profiles. Lavender marks p ≥ 0.05. A yellow bar marks your selection.</p>
+<div id="hist" role="img" aria-label="Distribution of estimated p-values from 0 to 0.07"></div>
+<div class="flex"><small>0</small><small>0.07</small></div>
+<input id="rank" aria-label="Sorted subset" type="range" min="1" max="1200" value="600">
+<p id="rangeText"></p>
+</div>
+<button id="save">Save this comparison ↓</button>
+</div></div>
+<section id="chem">
+<small>Table 2 · 105 separate tests</small>
+<h2>Which individual results hold up?</h2>
+<p>The overall scent test asks whether profiles differ as a group. A second analysis asks which compounds differ, with a correction for testing 105 at once.</p>
+<div class="flex"><button id="use58">All 58</button><button id="use38">Set 20 aside</button><select aria-label="Individual compound test" id="testMethod"><option>Published method</option><option>Exact test with ties</option></select></div>
+<h3 id="claimTitle" aria-live="polite"></h3>
+<div id="five"></div>
+<p id="explain"></p>
+<p>A faded block means the adjusted p-value (q) no longer clears 0.05. The mean differences still point the same way after setting aside all 20. A smaller sample alone can reduce precision.</p>
+<details id="control"><summary>What if we removed 20 rows at random?</summary>
+<p>We randomly set aside five rows in each color and site group, repeating that comparison 10,000 times. The remaining sample had the same group sizes as the 38-row check. Each run used the published compound test and adjusted all 105 results.</p>
+<h3>How many of the five still cleared 0.05?</h3>
+<div id="frequencies"></div>
+<p id="balanced"></p>
+<p>These overlapping samples still include some of the closely matched rows. They show sensitivity to which records are kept. They cannot isolate the effect of sample size or give a probability that the pattern occurred by chance.</p>
+</details>
+<details><summary>Compare the methods</summary>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13726758/pdf/#page=8">Table 2</a> uses two-sided Mann–Whitney U tests with a normal approximation, tie and continuity corrections, then Benjamini–Hochberg adjustment over 105 columns. We reproduce the five reported q-values to the printed precision.</p>
+<p>Our alternative test holds the ranks fixed and counts every equal-size assignment of color labels, including ties. It counts assignments at least as far from the null rank sum in either direction, then applies the same adjustment. This tests exchangeable labels. Neither compound test adjusts for site. The site setting above applies only to the overall test.</p>
+<p>The exact alternative compares the full 58 with the 38 earlier rows. The 1,200 subsets use the published method. Changing the method from that view selects the 38 rows. The downloadable comparison includes both methods for all columns at 58 and 38, plus the five focal q-values for a selected subset.</p>
+</details>
+</section>
+<section id="other"><h2>Which results used different data?</h2>
+<p>The <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13726758/pdf/#page=7">next page</a> describes two further analyses. Their source sheets are separate from the 58 rows above. The spreadsheet alone cannot establish participant independence.</p>
+<div id="separate"></div>
+<p>For two individual garden compounds the paper reports 28 plants per color. We could not identify the exact 56 records among the 95 in the sheet. Those two tests remain unresolved. They do not replace the wild-plant tests.</p>
+</section>
+<section>
+<h2>Check the 105 measurements</h2>
+<p id="detail"></p>
+<p><button id="csv">Save measurement CSV ↓</button> <a href="lab.html#table">Check for similar rows →</a></p>
+<p>The file uses numbered column headings to distinguish repeated names. Load it in the row checker, then open “Find similar measurement profiles”. The default setting returns 24 comparisons. Four link later rows to one another.</p>
+<div id="columns"  tabindex="0" aria-label="Observed and reconstructed percentages"></div>
+<p>Every prediction is within 0.000000000001 percentage points. The 2,100 cells include 1,284 nonzero measurements. Zeros stay zero by construction.</p>
+</section>
+<details><summary>Why test 16 if 20 match?</summary>
+<p><a href="https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv">Blacklight’s CSV</a> describes 16 exact matches plus four similar rows and reports p = 0.053 after removing 16. The summary gives the color totals but omits the row IDs. We considered every way to keep one of the ten matching white rows and three of the ten matching pink rows, alongside the 38 earlier rows.</p>
+<p>In these runs, 20 of 1,200 estimates were at least 0.05. The 1,200 sets overlap and have no assigned probabilities. The count can change with permutation draws, especially near 0.05. It cannot tell us which rows the screeners used. The 16-row view always uses the color-first model.</p>
+</details>
+<details><summary>How did the rows match?</summary>
+<p>We started with the seed in the screening summary, examined pairs that had zeros in the same columns, and explored how to reproduce the nonzero values. Within each color and site, restart NumPy RandomState at 42. For each of the last five rows, select one earlier row from that group’s fixed pool by taking the first entry of a fresh random permutation. Multiply its 105 entries by independent normal draws with mean 1 and standard deviation 0.05 and rescale to sum to 100. The same earlier row can be selected again.</p>
+<p>This was discovered after looking at the data. Running the same procedure with seeds 0, 41 and 43 gave zero complete matches. The authors mention 42 for statistical analyses. Using a seed for a permutation test is routine. These findings concern the workbook entries themselves. We cannot establish the original workflow, intent or number of actual plants from this file.</p>
+</details>
+<details><summary>What did we rerun?</summary>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13726758/pdf/#page=5">Sasso et al., methods</a> and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13726758/pdf/#page=6">results</a> report pseudo-F 3.84, R² 0.065 and p = 0.0089. The authors also tested removing one row at a time. Our 58 single omissions each stayed below 0.05. Removing a group addresses a different question.</p>
+<p>We calculated Bray–Curtis distances on the percentages, then tested color first in a PERMANOVA with cytotype and their interaction. The second model adds color after site and shuffles within sites. Cytotype and site coincide. We used 99,999 permutations per main comparison, 9,999 per subset and 999 per single omission, with NumPy PCG64 seed 42 and a plus-one adjustment. The paper used 9,999 draws for the main tests. Estimates can vary. We did not rerun dispersion, pollination or other outcomes.</p>
+<p>Data adapted from <a href="https://doi.org/10.1002/ece3.74546">Sasso et al. (2026)</a>, <a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC13726758.1/ECE3-16-e74546-s002.xlsx">supplementary workbook</a>, Basilicata E2–DE59, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Calculations and row labels added here.</p>
+</details>
+</main><script>/*ORCHID*/</script>

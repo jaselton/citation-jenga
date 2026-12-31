@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Follow Weng’s citations · Citation Jenga</title>
+<style>/*SHARED*/
+#lane{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+#lane button{font-size:14px}
+#lane button[aria-pressed=true]{color:#191814;background:var(--gold)}
+#stage{background:radial-gradient(ellipse at top right,#dfc1981c,transparent 70%),#ffffff03}
+#stage h2{font-size:clamp(21px,3vw,29px)}
+#stage p{font-size:16px}
+#stage b{color:var(--gold)}
+#stage .grid>div{border-top:1px solid #ffffff33;padding-top:16px}
+select,input{min-width:0;width:100%;margin:6px 0}
+#matches{max-height:440px;overflow:auto;margin-top:14px}
+#matches button{display:block;width:100%;border:0;border-radius:0;background:none;border-top:1px solid #ffffff25;text-align:left;font-weight:500;overflow-wrap:anywhere}
+#matches button:hover,#matches button[aria-pressed=true]{background:#ffffff12}
+#matches small{display:block;color:#e7c7a0;margin-bottom:5px}
+#matches button:focus-visible{outline-offset:-3px}
+#trace{display:flex;gap:3px;flex-wrap:wrap;margin:18px 0}
+#trace i{width:8px;height:8px;background:#62685a;border-radius:2px}
+#trace i.read{background:var(--gold)}#trace i.open{background:#bdb0df}
+#stage,#label{overflow-wrap:anywhere}
+</style>
+<main>
+<nav><a href="tools.html"><b>◩</b> Citation Jenga</a><a href="index.html?pmid=30580676">Pull Weng →</a></nav>
+<small>Weng et al. · Pancreatic cancer</small>
+<h1>Did the claim travel?</h1>
+<p>Fourteen papers relied on Weng for a specific statement. In total, 399 papers cited at least one of those papers. Seven also cited Weng directly. Follow a path to see what the authors actually used.</p>
+<div id="lane"></div>
+<section id="stage" aria-live="polite" tabindex="-1"></section>
+<h2>411 citation paths</h2>
+<div id="trace" aria-hidden="true"></div>
+<p>Each square represents one path. Yellow marks 43 paths reviewed in detail. Olive marks 252 paths screened or located in ranges. Lavender marks 116 paths where text is missing. No additional loss of a specific statement has been verified.</p>
+<div class="grid">
+<label>Search papers<input type="search" id="query" placeholder="Title, PMID or DOI"></label>
+<label>First paper<select id="parent"><option value="">All 14 branches</option></select></label>
+<label>Review status<select id="kind"><option value="">All journal paths</option><option value="notes">Detailed readings</option><option value="direct">Also cites Weng</option><option value="many">Multiple branches</option></select></label>
+<div><p id="total" role="status"></p><button id="reset">Clear filters</button> <button id="save">Save results</button></div>
+</div>
+<div id="matches"></div>
+<details><summary>How we checked the paths</summary>
+<p>We collected Europe PMC citations to each of the 14 papers. Nine papers cite multiple branches. We list 15 preprint links separately because they may overlap with journal records.</p>
+<p>For 283 journal papers we matched references in article XML and checked for LINC01133 spelling variants across the body and tables. We also checked one paper using indexed PMC text and the publisher’s reference list. We read the candidate passages, checked grouped citations and kept the remaining automated screens open. A range includes a source by number. It does not say which sentence depends on it.</p>
+<p>Image text, alternate names, supplementary files and indirect paraphrases can escape this screen. A paper may still have other problems. A citation alone establishes neither dependency nor misconduct.</p>
+<a href="https://doi.org/10.1080/15384047.2026.2740282">Weng retraction notice</a></details>
+</main><script>/*BRANCHES*/</script>

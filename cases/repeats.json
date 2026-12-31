@@ -1,0 +1,310 @@
+[
+ {
+  "pmid": "31366128",
+  "pmc": "PMC6789661",
+  "category": "Check source",
+  "note": "The titles match but the author lists and journals differ. The second DOI ends at the journal identifier. Keep the second citation open.",
+  "pair": [
+   {
+    "label": "77.",
+    "id": "30042207",
+    "doi": "10.1158/1078-0432.ccr-18-1229",
+    "title": "The proteome of prostate cancer bone metastasis reveals heterogeneity with prognostic implications",
+    "ref": "B77-medicines-06-00082"
+   },
+   {
+    "label": "376.",
+    "id": "",
+    "doi": "10.1002/1878-0261",
+    "title": "The proteome of prostate cancer bone metastasis reveals heterogeneity with prognostic implications",
+    "ref": "B376-medicines-06-00082"
+   }
+  ]
+ },
+ {
+  "pmid": "33068388",
+  "pmc": "PMC7655155",
+  "category": "Correction",
+  "note": "MED links the 2016 erratum at 14 to the 2014 article at 20. Count one original study and retain the correction.",
+  "pair": [
+   {
+    "label": "14",
+    "id": "27479033",
+    "doi": "10.1016/j.ccell.2016.06.014",
+    "title": "Rab1A is an mTORC1 activator and a colorectal oncogene.",
+    "ref": "r14"
+   },
+   {
+    "label": "20",
+    "id": "25446900",
+    "doi": "10.1016/j.ccell.2014.09.008",
+    "title": "Rab1A is an mTORC1 activator and a colorectal oncogene.",
+    "ref": "r20"
+   }
+  ]
+ },
+ {
+  "pmid": "33355042",
+  "pmc": "PMC7871294",
+  "category": "Separate papers",
+  "note": "The Lancet and New England Journal of Medicine reviews have different authors and years.",
+  "pair": [
+   {
+    "label": "2",
+    "id": "29307467",
+    "doi": "10.1016/s0140-6736(18)30010-2",
+    "title": "Hepatocellular carcinoma",
+    "ref": "bibr2-1533033820983284"
+   },
+   {
+    "label": "3",
+    "id": "30970190",
+    "doi": "10.1056/nejmra1713263",
+    "title": "Hepatocellular carcinoma",
+    "ref": "bibr3-1533033820983284"
+   }
+  ]
+ },
+ {
+  "pmid": "33589522",
+  "pmc": "PMC7887377",
+  "category": "Correction",
+  "note": "The MED record at 62 corrects the article at 63. Check the correction before using the original result.",
+  "pair": [
+   {
+    "label": "62",
+    "id": "31825850",
+    "doi": "10.1016/j.celrep.2019.11.113",
+    "title": "Interferon receptor signaling pathways regulating PD-L1 and PD-L2 expression",
+    "ref": "R62"
+   },
+   {
+    "label": "63",
+    "id": "28494868",
+    "doi": "10.1016/j.celrep.2017.04.031",
+    "title": "Interferon receptor signaling pathways regulating PD-L1 and PD-L2 expression",
+    "ref": "R63"
+   }
+  ]
+ },
+ {
+  "pmid": "34787068",
+  "pmc": "PMC8810094",
+  "category": "Separate papers",
+  "note": "The entries refer to two articles about the same disease in different journals, six years apart.",
+  "pair": [
+   {
+    "label": "[1]",
+    "id": "16722538",
+    "doi": "10.1186/1750-1172-1-14",
+    "title": "Thromboangiitis obliterans (Buerger’s disease)",
+    "ref": "cit0001"
+   },
+   {
+    "label": "[4]",
+    "id": "10995867",
+    "doi": "10.1056/nejm200009213431207",
+    "title": "Thromboangiitis obliterans (Buerger’s disease)",
+    "ref": "cit0004"
+   }
+  ]
+ },
+ {
+  "pmid": "35251966",
+  "pmc": "PMC8892383",
+  "category": "Wrong destination",
+  "note": "The publisher PDF prints the same DOI on pages 14 and 15. It belongs to the RNA paper at 33. The screening study at 3 has PMID 21714641.",
+  "pair": [
+   {
+    "label": "3",
+    "id": "21714641",
+    "doi": "10.1016/j.biopha.2019.109129",
+    "title": "Reduced Lung-Cancer Mortality With Low-Dose Computed Tomographic Screening",
+    "ref": "B3"
+   },
+   {
+    "label": "33",
+    "id": "31326791",
+    "doi": "10.1016/j.biopha.2019.109129",
+    "title": "Maternally Expressed Gene 3 (MEG3): A Tumor Suppressor Long non Coding RNA",
+    "ref": "B33"
+   }
+  ]
+ },
+ {
+  "pmid": "35697826",
+  "pmc": "PMC9192587",
+  "category": "Separate papers",
+  "note": "A 2019 clinical review and a 2016 article have different author groups and journals.",
+  "pair": [
+   {
+    "label": "14.",
+    "id": "31269366",
+    "doi": "10.1056/nejmcp1800215",
+    "title": "Chronic rhinosinusitis with nasal polyps",
+    "ref": "CR14"
+   },
+   {
+    "label": "15.",
+    "id": "27393770",
+    "doi": "10.1016/j.jaip.2016.04.012",
+    "title": "Chronic rhinosinusitis with nasal polyps",
+    "ref": "CR15"
+   }
+  ]
+ },
+ {
+  "pmid": "37578463",
+  "pmc": "PMC11092389",
+  "category": "Separate records",
+  "note": "These entries share a journal, title and an author. The 2016 and 2018 records have different author lists. Check publication type before treating either as primary data.",
+  "pair": [
+   {
+    "label": "(245)",
+    "id": "27199030",
+    "doi": "10.1021/acs.jmedchem.6b00735",
+    "title": "Inducing Protein Degradation as a Therapeutic Strategy",
+    "ref": "R245"
+   },
+   {
+    "label": "(246)",
+    "id": "29164885",
+    "doi": "10.1021/acs.jmedchem.7b01333",
+    "title": "Inducing Protein Degradation as a Therapeutic Strategy",
+    "ref": "R246"
+   }
+  ]
+ },
+ {
+  "pmid": "39895920",
+  "pmc": "PMC11786126",
+  "category": "Separate papers",
+  "note": "The 2015 Gene paper and the 2020 Cancer Letters paper are separate reviews with different authors.",
+  "pair": [
+   {
+    "label": "16",
+    "id": "25659765",
+    "doi": "10.1016/j.gene.2015.02.004",
+    "title": "Non-coding RNAs in gastric cancer",
+    "ref": "B16"
+   },
+   {
+    "label": "17",
+    "id": "32712234",
+    "doi": "10.1016/j.canlet.2020.06.022",
+    "title": "Non-coding RNAs in gastric cancer",
+    "ref": "B17"
+   }
+  ]
+ },
+ {
+  "pmid": "41051795",
+  "pmc": "PMC12684288",
+  "category": "Versions",
+  "note": "The preprint at 983 has its own PMID 37961297. The XML assigns the journal PMID to both entries. MED links the two versions.",
+  "pair": [
+   {
+    "label": "(983)",
+    "id": "38965384",
+    "doi": "10.1101/2023.11.01.564830",
+    "title": "Recruitment of FBXO22 for Targeted Degradation of NSD2",
+    "ref": "R983"
+   },
+   {
+    "label": "(984)",
+    "id": "38965384",
+    "doi": "10.1038/s41589-024-01660-y",
+    "title": "Recruitment of FBXO22 for Targeted Degradation of NSD2",
+    "ref": "R984"
+   }
+  ]
+ },
+ {
+  "pmid": "41480161",
+  "pmc": "PMC12754107",
+  "category": "Separate papers",
+  "note": "The 2023 and 2002 reviews use the same short disease name in different journals.",
+  "pair": [
+   {
+    "label": "15",
+    "id": "37081005",
+    "doi": "10.1038/s41572-023-00431-8",
+    "title": "Helicobacter pylori infection",
+    "ref": "B15"
+   },
+   {
+    "label": "19",
+    "id": "12374879",
+    "doi": "10.1056/nejmra020542",
+    "title": "Helicobacter pylori infection",
+    "ref": "B19"
+   }
+  ]
+ },
+ {
+  "pmid": "41480161",
+  "pmc": "PMC12754107",
+  "category": "Guideline editions",
+  "note": "Check which recommendations are cited. The 2017 and 2024 editions share the same heading.",
+  "pair": [
+   {
+    "label": "171",
+    "id": "28071659",
+    "doi": "10.1038/ajg.2016.563",
+    "title": "ACG Clinical Guideline: Treatment of Helicobacter pylori Infection",
+    "ref": "B171"
+   },
+   {
+    "label": "173",
+    "id": "39626064",
+    "doi": "10.14309/ajg.0000000000002968",
+    "title": "ACG Clinical Guideline: Treatment of Helicobacter pylori Infection",
+    "ref": "B173"
+   }
+  ]
+ },
+ {
+  "pmid": "42245728",
+  "pmc": "PMC13230222",
+  "category": "Wrong destination",
+  "note": "The XML repeats PMID 31938022. MED agrees with the DOI at 105. The DOI at 52 leads elsewhere.",
+  "pair": [
+   {
+    "label": "52",
+    "id": "31938022",
+    "doi": "10.1093/annonc/mdx279",
+    "title": "Cancer cell international",
+    "ref": "B52"
+   },
+   {
+    "label": "105",
+    "id": "31938022",
+    "doi": "10.1186/s12935-020-1096-3",
+    "title": "",
+    "ref": "B105"
+   }
+  ]
+ },
+ {
+  "pmid": "42245728",
+  "pmc": "PMC13230222",
+  "category": "Journal in title field",
+  "note": "Both title fields contain the journal name. MED identifies two different papers. Reference 95 has a linked retraction notice, PMID 42813579.",
+  "pair": [
+   {
+    "label": "91",
+    "id": "32096172",
+    "doi": "10.26355/eurrev_202002_20160",
+    "title": "European review for medical and pharmacological sciences",
+    "ref": "B91"
+   },
+   {
+    "label": "95",
+    "id": "30024601",
+    "doi": "10.26355/eurrev_201807_15405",
+    "title": "European review for medical and pharmacological sciences",
+    "ref": "B95"
+   }
+  ]
+ }
+]

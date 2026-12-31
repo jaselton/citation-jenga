@@ -1,0 +1,27 @@
+{
+ "notices":{
+ "38877478":"The editors raised concerns about similarities in Figure 2F and the data.",
+ "42821771":"The editors reported unanswered concerns about the data and results.",
+ "38115901":"The notice describes duplication concerns in Figure 6B.",
+ "38074368":"The publisher reported a compromised publication and peer review process.",
+ "40435356":"The authors reported errors in Figure 3A and B. The notice also describes similarities involving Figure 2E.",
+ "42380660":"The notice concerns animal welfare limits in the citing study, including Figures 4b and 5j.",
+ "42165320":"The editors reported unanswered concerns about the data and results.",
+ "35769227":"The authors requested retraction over reliability concerns and could not supply adequate original data.",
+ "37182166":"The notice cites concerns involving Figures 3L, 5A–C and 6A.",
+ "37811214":"The publisher listed possible signs of manipulation of the publication process.",
+ "42987419":"The editors reported unanswered concerns about the data and results.",
+ "35769126":"The notice describes duplication concerns in Figure 2E.",
+ "34468266":"The notice reports missing institutional ethics approval for animal experiments.",
+ "40985929":"The notice cites image integrity concerns involving Figures 2E, 2F, 3E and 6E.",
+ "40014200":null
+ },
+ "overlap":{
+ "32051698":"References 9–12 support a general statement about survival. Chen starts the group and Yang falls inside the range. The notice addresses separate figures in the citing paper.",
+ "33111649":"The authors summarize Chen and Yang in two consecutive background statements. Neither sentence identifies the tissue images as evidence.",
+ "32754285":"In Table 1 the Expression column says down for LINC01133. In Table 2 it says up. Both cite Yang at 81. Chen appears in a different row at 83. Check the direction before reusing the table.",
+ "35089117":"The prose points to Yang at 53 and Yuan at 89. In Table 1 those numbers sit beside other topics. The matching topics are one row later, at 54 and 90. Preserve the printed references when checking the claims.",
+ "36029278":"The bibliography lists both papers. I could not verify how the authors used each one in the text.",
+ "31793657":"Both links come from the citation index. Their use in the text is unresolved."
+ }
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Did the same claim hold up? · Citation Jenga</title>
+<style>/*SHARED*/
+#map{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0}
+#map button{text-align:left;font-weight:400;background:#232328;padding:clamp(10px,2vw,18px)}
+#map button[aria-pressed=true]{background:#ffdf3712;border-color:var(--gold)}
+#map strong{color:var(--gold);font-size:38px;font-weight:500;display:block}
+#map span{font-size:14px;display:block}
+#records{max-height:460px;overflow:auto}
+#records button{display:block;width:100%;text-align:left;border:none;border-radius:0;border-top:1px solid var(--line);background:none;font-weight:400}
+#records button[aria-pressed=true],#records button:hover{background:#ffffff0e}
+#records small,label,select,input{display:block}
+select,input{width:100%;margin:7px 0}
+#records,#readout{overflow-wrap:anywhere}
+#readout div{padding:12px 0;border-top:1px solid var(--line)}
+#readout small{color:#e7c7a0}
+#readout p{margin-bottom:7px}
+#count{margin-top:20px}
+#path{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;color:#d4d3cf}
+#path b{color:var(--gold);font-size:23px}
+</style>
+<main><nav><a href="tools.html"><b>◩</b> Citation Jenga</a><a href="lab.html#score">Compare scoring rules →</a></nav>
+<small>Two SCORE studies · Matched claims</small>
+<h1>Did the same claim hold up?</h1>
+<p>One team tried to recover the published result using the original data. Another tested the claim with new or secondary data. A claim can pass one test and miss the other.</p>
+<p id="path"><b>60</b> shared papers → <b>609</b> possible pairs → <b>81</b> exact matches</p>
+<div class="grid">
+<label>Original data match<select id="threshold"><option value="strict">Precise only</option><option value="approx">Include approximate matches</option></select></label>
+<label>Replication evidence<select id="source"><option value="">Both methods</option><option>new data</option><option>secondary data</option></select></label>
+</div>
+<div id="map"></div>
+<p id="scope" role="status"></p>
+<p>Choose a cell to inspect those claims. A replication passes here when the authors recorded a significant result in the original pattern. The papers were selected for both tests. These counts cannot estimate the rate across science.</p>
+<div class="flex"><button id="all">All matched claims</button><button id="related">Inspect possible aliases</button></div>
+<p id="count" role="status"></p>
+<div class="grid"><div><label>Search inside this selection<input type="search" id="filter" placeholder="DOI, paper, claim ID"></label><div id="records"></div></div>
+<article id="readout" tabindex="-1"></article></div>
+<details><summary>How we linked the two studies</summary>
+<p>The <a href="https://www.nature.com/articles/s41586-026-10203-5">reproduction analysis</a> used 551 claims in 143 papers. The <a href="https://www.nature.com/articles/s41586-025-10078-y">replication analysis</a> covered 274 claims from 164 papers. We checked all 60 shared titles and DOIs, then paired records using both paper and claim ID. For 81 matches across 46 papers, the original outcome fields agreed within rounding.</p>
+<p>Some claim IDs use an alias for a single result. A project flag identifies possible equivalents. We list those separately because name changes can create several possible matches. Equal P values alone cannot resolve the ambiguity.</p>
+<p>Counts refer to individual claims. Several can belong to one paper. The same-data analysis groups push-button successes with precise results. Its two unattemptable claims in the matched set count as misses. Each judgment comes from the registered projects. We did not repeat the experiments.</p>
+<a href="https://doi.org/10.17605/OSF.IO/KMVST">Original-data archive</a> · <a href="https://doi.org/10.17605/OSF.IO/BZFGY">Replication archive</a></details></main>
+<script>/*PAIRED*/</script>

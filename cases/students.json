@@ -1,0 +1,44 @@
+{
+  "csv_sha256": {
+    "lainguyn123": "e8df8c4148ef83fb295ca1c092f2c6ee15272c0a8e3018b769a788ab50e96e97",
+    "mitgandhi10": "93793b00d9026d0b4907df0ca9f88b3696747c7496679d35833bb0fbf9fb57cf",
+    "nikhil7280": "93793b00d9026d0b4907df0ca9f88b3696747c7496679d35833bb0fbf9fb57cf"
+  },
+  "source_card_updated": "2023-06-29T10:38:16.233Z",
+  "study_1": {
+    "doi": "10.62486/mo202551",
+    "locator": "p. 3",
+    "selected": {
+      "n": 6607,
+      "t": 4.188986958317149,
+      "p_t": 2.8385046310278915e-05,
+      "F": 0.5166068872915214,
+      "p_F": 0.47231811262159584
+    },
+    "complete": {
+      "n": 6378,
+      "t": 4.08756319841647,
+      "p_t": 4.412828386087326e-05,
+      "F": 0.7531963873423186,
+      "p_F": 0.3854987810260675
+    },
+    "blanks": {
+      "Teacher_Quality": 78,
+      "Parental_Education_Level": 90,
+      "Distance_from_Home": 67
+    }
+  },
+  "study_2": {
+    "doi": "10.1038/s41598-025-12353-4",
+    "xml_sha256": "f21158381f525aace6635b2fb755152d01c2bc3a716842d0b16c2e3c8342173e",
+    "table3_equal_cells": 30,
+    "table6_equal_cells": 35,
+    "first_dataset": {
+      "n": 10000,
+      "distinct": 9873,
+      "rows_in_repeated_profiles": 253,
+      "extra_copies": 127,
+      "mean_hours": 4.9929
+    }
+  }
+}

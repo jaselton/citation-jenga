@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>What did they cite? · Citation Jenga</title>
+<style>/*SHARED*/
+#filters{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+#filters label{flex:1 1 200px}
+#filters label>*{display:block;width:100%}
+#examples{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+#examples>div{padding:15px 0;border-top:1px solid var(--line)}
+#examples strong{display:block;color:var(--gold)}
+#hits article{margin:12px 0;border-radius:10px;padding:18px}
+#hits h3{font-size:17px;margin-top:5px}
+#hits p{margin:7px 0}
+#hits .edge{font-size:14px;padding:7px 0;border-top:1px solid var(--line)}
+.edge b{color:var(--gold)}
+#hits aside{background:#e8ceff0f;border-left:3px solid #e8ceff;padding:10px 14px;margin:14px 0}
+#hits a{font-size:14px}
+#count{margin:18px 0 6px}
+@media(max-width:620px){#examples{grid-template-columns:1fr;gap:0}}
+</style>
+<main><nav><a href="./plates.html">← Compare the figures</a><small>Citation Jenga / Citation paths</small><a href="./tools.html">All tools →</a></nav>
+<h1>What did they cite?</h1>
+<details><summary>How much of this sample could we read?</summary>
+<p>A paper can appear under two sources. A single retracted paper may contribute two paths. XML availability measures access, not paper quality. A later notice does not implicate the paper it cites.</p>
+<div id="coverage"></div>
+<a href="./lab.html#denominator">Compare counts with unequal coverage →</a></details>
+<p>Four papers with similar images lead to 499 papers that cite them. Six cite two of the four. A reference can point to a method, a claim or just a bit of background.</p>
+<section>
+<small>Read one claim · Gastric cancer survival</small>
+<h2>Which measurement separated the patients?</h2>
+<div id="examples">
+<div><strong>APC</strong><p>The later paper’s discussion attributes lower five-year survival in gastric cancer to low APC expression. It cites Yang et al. (2018).</p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10772746/">Read the discussion ↗</a></div>
+<div><strong>LINC01133</strong><p>Yang compares 100 patients in each of two groups split by LINC01133. Five-year overall survival was 38.4% in the low group and 69.4% in the high group.</p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6106894/#Fig1">Check Figure 1e ↗</a></div>
+</div>
+<p>Yang discusses APC elsewhere. I could not locate the claimed APC survival comparison. This leaves one background sentence unsupported by that citation. The later study’s own liver cancer analysis is a separate question.</p>
+<a href="#38019243">See the reference record ↓</a>
+</section>
+<p><a href="./identity.html">Check whether a DOI and PMID lead to the same paper →</a></p>
+<p><a href="./timeline.html">Which papers appeared after a retraction? →</a></p><h2 id="browse">Follow a citation</h2>
+<p>Choose a collection or search all papers. Open a record to check the original wording. Every retraction shown belongs to the citing paper. None establishes a link to the four source images.</p>
+<div id="filters">
+<label>Collection<select id="scope">
+<option value="review">Notes from close reading</option>
+<option value="all">All papers</option><option value="multi">Cites two sources</option><option value="notice">Retraction notices</option>
+<option value="linked">Linked text</option><option value="range">Range only</option><option value="conflict">Conflicting identifiers</option>
+<option value="listed">No linked marker</option><option value="unavailable">XML unavailable</option>
+</select></label>
+<label>Source<select id="source"><option value="">All four</option></select></label>
+<label>Search<input id="query" type="search" placeholder="Title, PMID or note"></label>
+</div>
+<div class="flex"><p id="count" role="status"></p><button id="reset">Show all</button></div>
+<div id="hits"></div>
+<div class="flex"><button id="more">Load more</button><button id="download">Save selection ↓</button></div>
+<details><summary>How to read the counts</summary>
+<p>Europe PMC snapshot, 31 December 2026. Of 515 links, 505 went to MED records. Ten preprint links are outside this view. Six records occur twice. The source filter counts only the selected paths.</p>
+<p>Chrome checked 340 PMC full texts offline. Each linked passage has a matching identifier. Ranges are inferred from their endpoints. One path has conflicting identifiers and one has an unlinked author–year citation. Missing XML means this check could not be run. A single marker can still accompany other evidence.</p>
+<p>Retractions required a retracted publication flag and reciprocal MED links from paper to notice and back. The notice summaries are paraphrases. An absent flag gives no assurance about the paper. Only selected records have reading notes. Citation counts and image similarities never trigger a collapse here.</p>
+</details></main><script>/*PATHS*/</script></html>

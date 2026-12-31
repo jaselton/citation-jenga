@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Check a bibliography · Citation Jenga</title>
+<style>/*SHARED*/
+textarea{width:100%;font:14px/1.7 ui-monospace,monospace;margin-bottom:10px}
+#results p{margin:6px 0;font-size:14px}
+#results article{margin:12px 0;padding:18px}
+#results section{border-radius:0;border-width:1px 0 0;background:none;padding:12px 0 0;margin:12px 0 0}
+#results strong{color:var(--gold)}
+#results a{display:inline-block;margin-right:12px}
+#duplicates,#keys,#tare{overflow-wrap:anywhere}#duplicates select,#tare select{max-width:100%}#duplicates article,#tare article,#keys article{padding:16px;margin:9px 0}#tare p,#keys p{margin:8px 0}#message{margin:16px 0}
+#message:empty{display:none}
+#named select{display:block;max-width:100%;width:100%}
+#named article{overflow-wrap:anywhere}
+#named a{display:inline-block;margin:6px 10px 6px 0}
+#named .names{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:12px 0}
+#named strong{font-size:clamp(18px,3vw,33px);display:block}
+#named .names div{border-top:2px solid var(--gold);padding:10px 0}
+#named .names div+div{border-color:#cbbcff}
+@media(max-width:560px){#named .names{grid-template-columns:1fr}}
+#measures article{margin-top:16px}
+#measures .rail{background:#ffffff15;height:13px;margin:4px 0 14px;border-radius:3px;overflow:hidden}
+#measures .rail i{display:block;height:100%;background:var(--gold)}
+#measures .rail:last-child i{background:#cbbcff}
+#supplementLinks a{display:inline-block;margin:8px 12px 8px 0}
+</style>
+<main><nav><a href="./timeline.html">← Notice timeline</a><a href="./identity.html">Verify one pair →</a><a href="./tools.html">All tools →</a></nav>
+<h1>Check a bibliography</h1>
+<p>Does a reference point to a paper that was later retracted, or to the notice itself? Check against a saved Retraction Watch file. Your bibliography stays on this device.</p>
+<section>
+<div class="flex"><label for="ids">One reference per line</label><button id="example">Try six examples</button></div>
+<p>Paste a DOI, a PMID, or both separated by a space. Use bare IDs for pairs. For a full bibliography, choose a JATS article XML file below.</p>
+<textarea id="ids" rows="5" placeholder="26338273 10.1038/leu.2015.240" spellcheck="false" autocomplete="off"></textarea>
+<p><label><input type="checkbox" id="supplement" checked style="min-height:auto"> Include 118 additional verified retractions</label></p>
+<p><label><input type="checkbox" id="useConcerns" checked style="min-height:auto"> Cross-check 2026 expressions of concern and related notices in PubMed and Europe PMC</label></p>
+<div class="flex"><button id="go">Check pasted IDs</button><input type="file" id="xml" accept=".xml" aria-label="Open article XML"><button id="clear">Clear</button></div>
+</section>
+<details id="locations"><summary>Three records in one citation</summary>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13279352/pdf/#page=7">Reference 35 on page 7</a> gives the DOI for the original KETO-CTA paper beside 102607, the article number for its expression of concern. The <a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC13279352.1/PMC13279352.1.xml">article XML</a> adds the PMID for the retraction. This review explicitly discusses the retraction.</p>
+<button id="locationDemo">Check reference 35 with article number</button> <a href="./index.html?pmid=40192608">Pull KETO-CTA in 3D →</a>
+<p>Use JATS XML for article numbers. Pasted identifiers check only PMID and DOI. With the 2026 check on, we can compare 971 stored locators. Each match requires the same journal and a link to the same paper. An article number alone cannot identify a paper.</p></details>
+<details id="concerns"><summary>When a warning is missing from one index</summary>
+<p>Check a neuroscience paper, its notice, and a kidney paper with a correction, concern and retraction. Switch off the 2026 check to compare coverage.</p>
+<button id="concernDemo">Compare three identifiers</button> · <a href="./index.html?pmid=40019790">Pull the kidney study →</a>
+<p>Of 1,036 MED expressions of concern returned for 2026, 1,031 linked to papers in both directions in PubMed. One notice can cover several papers. We found 1,107 such links to 1,094 papers. Europe PMC also showed 1,102 of those links. These databases share records.</p>
+<p>Four more notices name the paper in the editorial text. One updates a previous notice. <button id="concernFollow">See both kinds</button></p>
+<p>The same search led to 26 retractions and 66 corrections with links in both directions. The saved Retraction Watch file contains 20 of the concern pairs, five retraction pairs and three correction pairs by exact PMID. Its latest expression of concern is dated October 29. Different coverage and follow-up periods prevent estimating a retraction rate here.</p>
+<p>The search uses Europe PMC first publication dates. Results show PubMed electronic dates where available, otherwise issue dates. For example, the <a href="https://pubmed.ncbi.nlm.nih.gov/42988908/">neuroscience notice</a> was indexed in November for a December issue. Check the notice and any later resolution before relying on a match.</p>
+</details>
+<details><summary>What did the journal actually say?</summary>
+<p>Compare an author request, a disagreement and a case where the authors supplied data. Brief readings are available for 51 individual notices and five shared ones. They summarize the journals’ accounts. Only the original notice can establish its full scope.</p>
+<button id="readNotices">Compare five notices</button></details>
+<details><summary>When one notice covers several papers</summary>
+<p>Five notices identify 47 originals. The first notice in this example covers 20 papers. Check entry 13 for the image concerns specific to that paper. The second notice covers ten papers and cites concerns about the research process.</p>
+<button id="groupDemo">Check two notices and two papers</button></details>
+<details><summary>Walk through a real 70-reference review</summary>
+<p>In this <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7367929/">2020 review</a>, two identifiers point to records in the index. Open the full example to see why only one is a match to a retracted study.</p>
+<p><b>Reference 50</b> appears in both the breast cancer discussion and a table. It provides the cited support for a specific pathway claim. The journal retracted the study in 2024, four years after the review appeared. <a href="./zhao.html">Check the original numbers.</a></p>
+<p><b>Reference 63</b> pairs an osteosarcoma paper’s PMID with a DOI for a different retraction. <a href="./identity.html">Compare the two records.</a></p>
+<button id="review70">Check all 70 references</button></details>
+<details><summary>Check identifier pairs even without a notice</summary>
+<p>The second comparison uses 20,092 PubMed records from the bibliographies of 340 papers. A mismatch can reflect a different version, a correction, or an unrelated paper. The notice search still uses exactly the IDs you supplied. <a href="./review.html">Inspect the earlier comparisons →</a></p>
+<button id="pairDemo">Try three pairs</button></details>
+<p><a href="citations.html">See how two corrections were cited →</a></p><details id="named"><summary>Does the cited title name the same trial?</summary>
+<p>Try a published example or load a JATS article above. The checker compares a named myeloma trial with the title linked by a nearby reference number.</p>
+<label>Compare the sentence with the bibliography<select id="trialExample"></select></label>
+<div id="trialCard"></div>
+<details><summary>Coverage and limits</summary><p>Of 826 article files, 168 had at least one comparable marker. We saw 459 name matches and ten differences. Nine differences merit checking and one sentence changes subject. This sample helped develop the rule. In a separate sample of 194 accessible articles, the earlier rule flagged two of 115 comparisons. Both were explainable in context. A punctuation fix now leaves one to review. It cannot estimate error rates in other papers.</p>
+<p>Prose only. The check skips tables, captions, grouped references it recognizes and passages with multiple named trials. A matching name cannot validate a statistic. A different name can reflect a comparison. Names are case sensitive with limited spelling variants.</p>
+<p id="trialVocabulary"></p></details></details>
+<details id="ikema"><summary>Why did one table count 43 patients and another count eight?</summary>
+<p>On <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13034749/pdf/#page=4" target="_blank" rel="noreferrer">page 4 of a review</a>, a sentence about IKEMA reports 16–24% for grade 3 or higher anemia. Its reference 30 points to ICARIA. We checked the <a href="https://doi.org/10.1038/s41408-023-00797-8" target="_blank" rel="noreferrer">updated IKEMA report</a> directly.</p>
+<label>Grade 3 or higher<select id="outcome"></select></label>
+<div id="measures"></div>
+<p><b>Table S7</b> describes laboratory findings by grade. <b>Table S8</b> lists treatment-emergent adverse events. Its footnote says lab abnormalities entered adverse event reporting only if serious or if they prompted a dose change or withdrawal.</p>
+<p>These are separate measures in the same safety population. The tables do not identify which individual patients appear in both. Do not add the counts or infer missing reports from the difference. The 24.3% lab frequency rounds to 24%. These tables do not establish the review’s 16% lower endpoint.</p>
+<div id="supplementLinks" style="overflow-wrap:anywhere"></div></details>
+<details id="duplicates"><summary>Why repeated references need a second look</summary>
+<p>In 340 selected bibliographies, 37 had repeated keys. We found 14 pairs with different identifiers after counting the same pair once. Some link a paper to its correction. Others describe unrelated work.</p>
+<label>Compare two entries <select id="examplePair"></select></label>
+<div id="pairDetail"></div>
+<p>When you check your own XML, the scanner compares DOI, PMID and normalized title. Pasted identifiers have no titles. Identical keys are leads for review. The export keeps each usable reference and lists zero-based positions for repeated keys.</p></details>
+<details id="tare"><summary>One DOI, two titles · check all 20 references</summary>
+<p>The <a href="https://www.frontiersin.org/journals/nuclear-medicine/articles/10.3389/fnume.2026.1784215/pdf#page=12">retracted review on page 12</a> prints 20 entries and 19 distinct DOIs. We checked each DOI against the publisher’s XML and Crossref deposit. References 13 and 14 share a DOI. References 2 and 9 share a title.</p>
+<div id="exampleKeys"></div>
+<h2>Where do the links lead?</h2>
+<p>Nine entries had no DOI record in our check. Four led to different subjects. Seven led to related topics. A related title alone cannot verify authorship, study identity or the claim being cited. Failure to resolve a DOI cannot establish that a study never existed.</p>
+<p>Check reference 16. The XML’s PubMed ID leads to the named SARAH trial. The printed DOI leads to a lung cancer item. This bibliography audit is separate from the <a href="https://doi.org/10.3389/fnume.2026.2083326">journal’s retraction notice</a>.</p>
+<label>DOI destination <select id="auditFilter"><option value="">All 20 references</option><option value="different topic">Different topic (4)</option><option value="no record">No record (9)</option><option value="related topic">Related topic (7)</option></select></label>
+<div id="destinations"></div></details>
+<p id="message" role="status"></p>
+<div id="output" hidden><div id="markerList" style="overflow-wrap:anywhere"></div><div id="keys"></div><p id="pairSummary"></p>
+<div class="flex"><select id="group" aria-label="Filter references">
+<option value="hits">Notice matches</option><option value="pair">DOI differs from MED</option><option value="unverified">Pairs without coverage</option><option value="original">Original paper</option><option value="notice">Notice only</option><option value="mixed">Both roles</option><option value="conflict">Conflicting IDs</option><option value="unmatched">No match</option><option value="all">All checked</option></select><button id="download">Save full review ↓</button></div>
+<p id="count"></p><div id="results"></div><button id="more">Load more</button>
+</div>
+<details><summary>What the second source adds</summary>
+<p>Within a separate check of 340 public papers, 77 cited works had a retraction in Europe PMC without an original identifier match in the saved Retraction Watch file. Of these, 76 works link back and forth to notices. Five shared notices led to another 41 verified pairs outside these references. One publisher lists the retraction on the original article.</p>
+<p>Dates can change the apparent sequence. A <a href="https://doi.org/10.3892/ijo.2024.5649">review appeared in May</a>. One index dates a notice to January 2024, but the <a href="https://journals.sagepub.com/doi/full/10.1177/09636897241298459">publisher gives 27 November</a>. The review came first. Dates stay blank when online timing is unverified.</p>
+<button id="gap">Try five additional records</button></details>
+<details><summary>What this checks</summary>
+<p>The local file contains 75,108 records across retractions, corrections, expressions of concern and reinstatements. Some update types have limited coverage. 5,198 rows lack a usable original PMID or DOI. Dates and labels reflect the database, including possible errors. Read the notice before making a decision.</p>
+<p>The checker uses structured pub-id fields in JATS. Entries with multiple identifiers of the same type, or without a usable identifier, are skipped. It keeps repeated references separate. A single identifier match needs confirmation. Conflicting identifiers require manual review. A missing match tells you only what this file could find.</p>
+<p>Saved 31 December 2026. The latest retraction in the file is dated 17 December 2026. Source data from the Center for Scientific Integrity’s <a href="https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/">Retraction Watch Database via Crossref</a>. <a href="./timeline.html">See a correction recorded as a retraction</a>.</p></details>
+</main><script>/*BATCH*/</script></html>

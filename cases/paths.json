@@ -1,0 +1,8429 @@
+[
+ {
+  "id": "29562954",
+  "year": "2019",
+  "title": "Long Noncoding RNA FOXC2-AS1 Predicts Poor Survival in Breast Cancer Patients and Promotes Cell Proliferation.",
+  "pmc": "PMC7848274",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "29",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "30375256",
+  "year": "2019",
+  "title": "LncRNA HOXA-AS2 Facilitates Tumorigenesis and Progression of Papillary Thyroid Cancer by Modulating the miR-15a-5p/HOXA3 Axis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "30518158",
+  "year": "2018",
+  "title": "Tissue-Specific Down-Regulation of the Long Non-Coding RNAs PCAT18 and LINC01133 in Gastric Cancer Development.",
+  "pmc": "PMC6321575",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "30",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "30536950",
+  "year": "2019",
+  "title": "Long noncoding RNA HOXC13-AS positively affects cell proliferation and invasion in nasopharyngeal carcinoma via modulating miR-383-3p/HMGA2 axis.",
+  "pmc": "PMC13483279",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "30554864",
+  "year": "2019",
+  "title": "SP1-induced upregulation of long non-coding RNA HCP5 promotes the development of osteosarcoma.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "30585264",
+  "year": "2018",
+  "title": "The roles of Wnt/β-catenin signaling pathway related lncRNAs in cancer.",
+  "pmc": "PMC6299370",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "80",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "30670025",
+  "year": "2019",
+  "title": "Novel long noncoding RNA OTUD6B-AS1 indicates poor prognosis and inhibits clear cell renal cell carcinoma proliferation via the Wnt/β-catenin signaling pathway.",
+  "pmc": "PMC6341572",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "39",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "30683847",
+  "year": "2019",
+  "title": "LINC01939 inhibits the metastasis of gastric cancer by acting as a molecular sponge of miR-17-5p to regulate EGR2 expression.",
+  "pmc": "PMC6347617",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "conflict"
+   }
+  ]
+ },
+ {
+  "id": "30770102",
+  "year": "2019",
+  "title": "Long non-coding RNA DNM3OS promotes tumor progression and EMT in gastric cancer by associating with Snail.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "30864678",
+  "year": "2019",
+  "title": "URG11 promotes proliferation and induced apoptosis of LNCaP cells.",
+  "pmc": "PMC6443344",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "36",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "30905197",
+  "year": "2019",
+  "title": "Shear-Sensitive lncRNA AF131217.1 Inhibits Inflammation in HUVECs via Regulation of KLF4.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "30906628",
+  "year": "2019",
+  "title": "The positive feedback loop of lncRNA DANCR/miR-138/Sox4 facilitates malignancy in non-small cell lung cancer.",
+  "pmc": "PMC6405976",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31093978",
+  "year": "2019",
+  "title": "LncRNA BLACAT1 regulates VASP expression via binding to miR-605-3p and promotes giloma development.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31097355",
+  "year": "2019",
+  "title": "Long non-coding RNA MIF-AS1 promotes breast cancer cell proliferation, migration and EMT process through regulating miR-1249-3p/HOXB8 axis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31104318",
+  "year": "2019",
+  "title": "ELK1-induced upregulation of lncRNA TRPM2-AS promotes tumor progression in gastric cancer by regulating miR-195/ HMGA1 axis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31105852",
+  "year": "2019",
+  "title": "A novel circular RNA hsa_circ_0008035 contributes to gastric cancer tumorigenesis through targeting the miR-375/YBX1 axis.",
+  "pmc": "PMC6511772",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31106003",
+  "year": "2019",
+  "title": "Long non-coding RNA LINC01133 mediates nasopharyngeal carcinoma tumorigenesis by binding to YBX1.",
+  "pmc": "PMC6511644",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31163018",
+  "year": "2019",
+  "title": "Tumor-suppressive miR-3650 inhibits tumor metastasis by directly targeting NFASC in hepatocellular carcinoma.",
+  "pmc": "PMC6594810",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "29",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "31190335",
+  "year": "2020",
+  "title": "miR-4429 sensitized cervical cancer cells to irradiation by targeting RAD51.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31211984",
+  "year": "2019",
+  "title": "LncRNA MAFG-AS1 boosts the proliferation of lung adenocarcinoma cells via regulating miR-744-5p/MAFG axis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31212809",
+  "year": "2019",
+  "title": "Roles of E-cadherin and Noncoding RNAs in the Epithelial-mesenchymal Transition and Progression in Gastric Cancer.",
+  "pmc": "PMC6627057",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "141",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "31322545",
+  "year": "2019",
+  "title": "Long non-coding RNA LINC00641 suppresses non-small-cell lung cancer by sponging miR-424-5p to upregulate PLSCR4.",
+  "pmc": "PMC12826450",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31366128",
+  "year": "2019",
+  "title": "Cellular and Molecular Mechanisms Underlying Prostate Cancer Development: Therapeutic Implications.",
+  "pmc": "PMC6789661",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "370",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "31390932",
+  "year": "2019",
+  "title": "LINC01133 promotes the progression of cervical cancer by sponging miR-4784 to up-regulate AHDC1.",
+  "pmc": "PMC6804813",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31392505",
+  "year": "2019",
+  "title": "LncRNA KCNQ1OT1 acting as a ceRNA for miR-4458 enhances osteosarcoma progression by regulating CCND2 expression.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31437076",
+  "year": "2019",
+  "title": "Incorporating molecular biomarkers into clinical practice for gastric cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31460694",
+  "year": "2019",
+  "title": "Long non-coding RNA LINC01225 promotes proliferation, invasion and migration of gastric cancer via Wnt/β-catenin signalling pathway.",
+  "pmc": "PMC6815774",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "19",
+      "adjacent citation markers"
+     ],
+     [
+      "19",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "31493939",
+  "year": "2019",
+  "title": "Upregulation of the long non-coding RNA FAM83H-AS1 in gastric cancer and its clinical significance.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31496624",
+  "year": "2019",
+  "title": "High expression of <i>APC</i> is an unfavorable prognostic biomarker in T4 gastric cancer patients.",
+  "pmc": "PMC6710185",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "50",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "31497998",
+  "year": "2019",
+  "title": "Long noncoding RNA DRAIC acts as a microRNA-122 sponge to facilitate nasopharyngeal carcinoma cell proliferation, migration and invasion via regulating SATB1.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ],
+  "notice": "40985929"
+ },
+ {
+  "id": "31582846",
+  "year": "2019",
+  "title": "Histone lysine methyltransferases in biology and disease.",
+  "pmc": "PMC6951022",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "75",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "31595495",
+  "year": "2020",
+  "title": "LncRNAs as potential diagnostic and prognostic biomarkers in gastric cancer: A novel approach to personalized medicine.",
+  "pmc": "PMC13482848",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31615047",
+  "year": "2019",
+  "title": "Upregulated microRNA-106a Promotes Porcine Preadipocyte Proliferation and Differentiation by Targeting Different Genes.",
+  "pmc": "PMC6826363",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "49",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "31645542",
+  "year": "2019",
+  "title": "The TWIST1-centered competing endogenous RNA network promotes proliferation, invasion, and migration of lung adenocarcinoma.",
+  "pmc": "PMC6811597",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "range",
+    "markers": [
+     [
+      "11",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "31660034",
+  "year": "2019",
+  "title": "Differentially expressed long noncoding RNAs and regulatory mechanism of LINC02407 in human gastric adenocarcinoma.",
+  "pmc": "PMC6815795",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "17",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "31674022",
+  "year": "2020",
+  "title": "Long noncoding RNA LINC00629 restrains the progression of gastric cancer by upregulating AQP4 through competitively binding to miR-196b-5p.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31719211",
+  "year": "2019",
+  "title": "Circular RNA circGRAMD1B inhibits gastric cancer progression by sponging miR-130a-3p and regulating PTEN and p21 expression.",
+  "pmc": "PMC6874462",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "linked",
+    "markers": [
+     [
+      "11",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "31732974",
+  "year": "2020",
+  "title": "LncRNA LOXL1-AS1/miR-28-5p/SEMA7A axis facilitates pancreatic cancer progression.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31744046",
+  "year": "2019",
+  "title": "Long Non-Coding RNA: Dual Effects on Breast Cancer Metastasis and Clinical Applications.",
+  "pmc": "PMC6896003",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "23",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "31747856",
+  "year": "2020",
+  "title": "TRIM58 suppresses the tumor growth in gastric cancer by inactivation of β-catenin signaling via ubiquitination.",
+  "pmc": "PMC7012179",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31793657",
+  "year": "2020",
+  "title": "The regulatory roles and potential prognosis implications of long non-coding RNAs in gastric cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "unavailable"
+   },
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31810128",
+  "year": "2020",
+  "title": "Gastric precancerous lesions present in Apc<sup>Min/+</sup> mice.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31844579",
+  "year": "2019",
+  "title": "Expression and prognostic analyses of early growth response proteins (EGRs) in human breast carcinoma based on database analysis.",
+  "pmc": "PMC6907094",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "linked",
+    "markers": [
+     [
+      "Chen et al. (2019",
+      "other citation markers in passage"
+     ],
+     [
+      "Chen et al. (2019",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "31949649",
+  "year": "2018",
+  "title": "MiR-106a-5p promotes 5-FU resistance and the metastasis of colorectal cancer by targeting TGFβR2.",
+  "pmc": "PMC6963073",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "31957271",
+  "year": "2020",
+  "title": "Updates on mechanistic insights and targeting of tumour metastasis.",
+  "pmc": "PMC7011147",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "77",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32000032",
+  "year": "2020",
+  "title": "LINC00680 and TTN-AS1 Stabilized by EIF4A3 Promoted Malignant Biological Behaviors of Glioblastoma Cells.",
+  "pmc": "PMC7063483",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "25",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32033573",
+  "year": "2020",
+  "title": "Lisa: inferring transcriptional regulators through integrative modeling of public chromatin accessibility and ChIP-seq data.",
+  "pmc": "PMC7007693",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "40",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32048803",
+  "year": "2020",
+  "title": "PCAT-1 promotes cell growth by sponging miR-129 via MAP3K7/NF-κB pathway in multiple myeloma.",
+  "pmc": "PMC7131909",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "29",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32051698",
+  "year": "2020",
+  "title": "Long Noncoding RNA AFAP1-AS1 Promotes Cell Proliferation and Metastasis via the miR-155-5p/FGF7 Axis and Predicts Poor Prognosis in Gastric Cancer.",
+  "pmc": "PMC6995499",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "linked",
+    "markers": [
+     [
+      "9",
+      "adjacent citation markers"
+     ]
+    ]
+   },
+   {
+    "source": "30134915",
+    "status": "range",
+    "markers": [
+     [
+      "11",
+      "inferred range"
+     ]
+    ]
+   }
+  ],
+  "notice": "40435356"
+ },
+ {
+  "id": "32091270",
+  "year": "2020",
+  "title": "The prognostic impact of tumour NSD2 expression in advanced prostate cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "32117452",
+  "year": "2020",
+  "title": "WGCNA Co-Expression Network Analysis Reveals ILF3-AS1 Functions as a CeRNA to Regulate PTBP1 Expression by Sponging miR-29a in Gastric Cancer.",
+  "pmc": "PMC7033569",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "linked",
+    "markers": [
+     [
+      "B3",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32139297",
+  "year": "2020",
+  "title": "Epigenetic modulations and lineage plasticity in advanced prostate cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "32161513",
+  "year": "2020",
+  "title": "A novel positive feedback loop of linc02042 and c-Myc mediated by YBX1 promotes tumorigenesis and metastasis in esophageal squamous cell carcinoma.",
+  "pmc": "PMC7060651",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "18",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ],
+  "notice": "38877478"
+ },
+ {
+  "id": "32164712",
+  "year": "2020",
+  "title": "Long non-coding RNAs regulate drug resistance in cancer.",
+  "pmc": "PMC7066752",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "101",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32188706",
+  "year": "2020",
+  "title": "Global Regulation of the Histone Mark H3K36me2 Underlies Epithelial Plasticity and Metastatic Progression.",
+  "pmc": "PMC7269857",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "range",
+    "markers": [
+     [
+      "24",
+      "inferred range"
+     ],
+     [
+      "24",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32194732",
+  "year": "2020",
+  "title": "ADH7, miR-3065 and LINC01133 are associated with cervical cancer progression in different age groups.",
+  "pmc": "PMC7039144",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "24",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32206039",
+  "year": "2020",
+  "title": "A four-DNA methylation signature as a novel prognostic biomarker for survival of patients with gastric cancer.",
+  "pmc": "PMC7085204",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "38",
+      "inferred range"
+     ],
+     [
+      "38",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32267161",
+  "year": "2020",
+  "title": "Long noncoding RNA <i>KTN1-AS1</i> promotes head and neck squamous cell carcinoma cell epithelial-mesenchymal transition by targeting <i>miR-153-3p</i>.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "32293550",
+  "year": "2020",
+  "title": "LncRNA LINC00483 promotes gastric cancer development through regulating MAPK1 expression by sponging miR-490-3p.",
+  "pmc": "PMC7158027",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "linked",
+    "markers": [
+     [
+      "7",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32308105",
+  "year": "2020",
+  "title": "Long noncoding RNA <i>LINC00339</i> promotes the oncogenicity of gastric cancer by regulating SRY-box 9 expression via sponging of microRNA-539.",
+  "pmc": "PMC7217355",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "unavailable"
+   }
+  ],
+  "notice": "34468266"
+ },
+ {
+  "id": "32373215",
+  "year": "2020",
+  "title": "PEX5, a novel target of microRNA-31-5p, increases radioresistance in hepatocellular carcinoma by activating Wnt/β-catenin signaling and homologous recombination.",
+  "pmc": "PMC7196300",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "52",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32447210",
+  "year": "2020",
+  "title": "MiR-17-5p promotes cellular proliferation and invasiveness by targeting RUNX3 in gastric cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "32447342",
+  "year": "2020",
+  "title": "LncRNA SNHG17 aggravated prostate cancer progression through regulating its homolog SNORA71B via a positive feedback loop.",
+  "pmc": "PMC7245601",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "range",
+    "markers": [
+     [
+      "6",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32551879",
+  "year": "2020",
+  "title": "Activation-Induced Cytidine Deaminase Expression Facilitates the Malignant Phenotype and Epithelial-to-Mesenchymal Transition in Clear Cell Renal Cell Carcinoma.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "32554601",
+  "year": "2020",
+  "title": "Thyroid Hormone Receptor Beta Induces a Tumor-Suppressive Program in Anaplastic Thyroid Cancer.",
+  "pmc": "PMC7541631",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "33",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32556990",
+  "year": "2020",
+  "title": "LINC01133: an emerging tumor-associated long non-coding RNA in tumor and osteosarcoma.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "32583631",
+  "year": "2020",
+  "title": "LncRNA FAM83H-AS1 promotes oesophageal squamous cell carcinoma progression via miR-10a-5p/Girdin axis.",
+  "pmc": "PMC7417701",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "38",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32596993",
+  "year": "2020",
+  "title": "LncRNA SNHG3 promotes bladder cancer proliferation and metastasis through miR-515-5p/GINS2 axis.",
+  "pmc": "PMC7417716",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "43",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32619406",
+  "year": "2020",
+  "title": "SETD2 Restricts Prostate Cancer Metastasis by Integrating EZH2 and AMPK Signaling Pathways.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "32651355",
+  "year": "2020",
+  "title": "Long intergenic non-protein-coding RNA 01446 facilitates the proliferation and metastasis of gastric cancer cells through interacting with the histone lysine-specific demethylase LSD1.",
+  "pmc": "PMC7351757",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "11",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32676430",
+  "year": "2020",
+  "title": "Treatment gains from the \"sandwich method\" of abiraterone acetate for men with metastatic prostate cancer: a case report and sharing of our experience.",
+  "pmc": "PMC7354285",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "3",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32694944",
+  "year": "2020",
+  "title": "LINC00667/miR-449b-5p/YY1 axis promotes cell proliferation and migration in colorectal cancer.",
+  "pmc": "PMC7368754",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "18",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32700744",
+  "year": "2020",
+  "title": "MicroRNAs target the Wnt/β‑catenin signaling pathway to regulate epithelial‑mesenchymal transition in cancer (Review).",
+  "pmc": "PMC7448411",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "173",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32754285",
+  "year": "2020",
+  "title": "Long non-coding RNAs in gastric cancer: New emerging biological functions and therapeutic implications.",
+  "pmc": "PMC7392009",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "linked",
+    "markers": [
+     [
+      "83",
+      "direct marker"
+     ]
+    ]
+   },
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "81",
+      "direct marker"
+     ],
+     [
+      "81",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32754899",
+  "year": "2020",
+  "title": "LncRNA AY343892 inhibits breast cancer development by positively regulating BRCA1-mediated transcription of PTEN.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "32756901",
+  "year": "2020",
+  "title": "Multi-omics annotation of human long non-coding RNAs.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "32764971",
+  "year": "2020",
+  "title": "The Role of Methyltransferase NSD2 as a Potential Oncogene in Human Solid Tumors.",
+  "pmc": "PMC7367929",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "55",
+      "other citation markers in passage"
+     ],
+     [
+      "55",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32792860",
+  "year": "2020",
+  "title": "MiR-216a-5p inhibits tumorigenesis in Pancreatic Cancer by targeting TPT1/mTORC1 and is mediated by LINC01133.",
+  "pmc": "PMC7415429",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "27",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32820394",
+  "year": "2021",
+  "title": "LINC01436 Inhibited miR-585-3p Expression and Upregulated MAPK1 Expression to Promote Gastric Cancer Progression.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "32825179",
+  "year": "2020",
+  "title": "Diagnostic and Prognostic Indications of Nasopharyngeal Carcinoma.",
+  "pmc": "PMC7554987",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "104",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32853944",
+  "year": "2020",
+  "title": "Comprehensive ceRNA network analysis and experimental studies identify an IGF2-AS/miR-150/IGF2 regulatory axis in colorectal cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "32858066",
+  "year": "2020",
+  "title": "A combined biological and clinical rationale for evaluating metastasis directed therapy in the management of oligometastatic prostate cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "32860283",
+  "year": "2020",
+  "title": "A ceRNA network and a potential regulatory axis in gastric cancer with different degrees of immune cell infiltration.",
+  "pmc": "PMC7648034",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "15",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32871048",
+  "year": "2020",
+  "title": "LncRNA PITPNA-AS1 boosts the proliferation and migration of lung squamous cell carcinoma cells by recruiting TAF15 to stabilize HMGB3 mRNA.",
+  "pmc": "PMC7571819",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "24",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32895368",
+  "year": "2020",
+  "title": "Exosome-transferred LINC01559 promotes the progression of gastric cancer via PI3K/AKT signaling pathway.",
+  "pmc": "PMC7477231",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "33",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32897806",
+  "year": "2020",
+  "title": "Long non-coding RNA GASL1 restrains gastric carcinoma cell proliferation and metastasis by sponging microRNA-106a.",
+  "pmc": "PMC7644153",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "32920660",
+  "year": "2021",
+  "title": "SNHG10 Promotes Cell Proliferation and Migration in Gastric Cancer by Targeting miR-495-3p/CTNNB1 Axis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "32962742",
+  "year": "2020",
+  "title": "Long non-coding RNA LPP-AS2 promotes glioma tumorigenesis via miR-7-5p/EGFR/PI3K/AKT/c-MYC feedback loop.",
+  "pmc": "PMC7510091",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "range",
+    "markers": [
+     [
+      "63",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33023539",
+  "year": "2020",
+  "title": "NFAT2 overexpression suppresses the malignancy of hepatocellular carcinoma through inducing Egr2 expression.",
+  "pmc": "PMC7542386",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "linked",
+    "markers": [
+     [
+      "24",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33036757",
+  "year": "2020",
+  "title": "LINC01133 contribute to epithelial ovarian cancer metastasis by regulating miR-495-3p/TPD52 axis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "33042838",
+  "year": "2020",
+  "title": "Integrated Analysis of lncRNA-Mediated ceRNA Network in Lung Adenocarcinoma.",
+  "pmc": "PMC7523091",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "19",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33054325",
+  "year": "2020",
+  "title": "Long Noncoding RNA LINC01133 Promotes the Malignant Behaviors of Renal Cell Carcinoma by Regulating the miR-30b-5p/Rab3D Axis.",
+  "pmc": "PMC7784578",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "17",
+      "adjacent citation markers"
+     ],
+     [
+      "17",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33068388",
+  "year": "2020",
+  "title": "Rab1A promotes cancer metastasis and radioresistance through activating GSK-3β/Wnt/β-catenin signaling in nasopharyngeal carcinoma.",
+  "pmc": "PMC7655155",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "40",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33090337",
+  "year": "2021",
+  "title": "MMP1 3'UTR facilitates the proliferation and migration of human oral squamous cell carcinoma by sponging miR-188-5p to up-regulate SOX4 and CDK4.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ],
+  "notice": "40014200"
+ },
+ {
+  "id": "33111649",
+  "year": "2020",
+  "title": "The Long Non-Coding RNA NEAT1 Promotes Gastric Cancer Cell Proliferation and Invasion by Regulating miR-103a/ STAMBPL1 Axis.",
+  "pmc": "PMC7607807",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "linked",
+    "markers": [
+     [
+      "21",
+      "other citation markers in passage"
+     ]
+    ]
+   },
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "22",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33116638",
+  "year": "2020",
+  "title": "LINC01436 Promotes the Progression of Gastric Cancer via Regulating miR-513a-5p/APE1 Axis.",
+  "pmc": "PMC7585552",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "27",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ],
+  "notice": "35769126"
+ },
+ {
+  "id": "33135346",
+  "year": "2020",
+  "title": "TCONS_00012883 promotes proliferation and metastasis via DDX3/YY1/MMP1/PI3K-AKT axis in colorectal cancer.",
+  "pmc": "PMC7568852",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "10",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33153817",
+  "year": "2021",
+  "title": "Taxane-induced Attenuation of the CXCR2/BCL-2 Axis Sensitizes Prostate Cancer to Platinum-based Treatment.",
+  "pmc": "PMC8088452",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "18",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33169791",
+  "year": "2020",
+  "title": "Explore prognostic biomarker of bladder cancer based on competing endogenous network.",
+  "pmc": "PMC7711062",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "linked",
+    "markers": [
+     [
+      "11",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33175096",
+  "year": "2020",
+  "title": "Sevoflurane protects cardiomyocytes against hypoxia/reperfusion injury via LINC01133/miR-30a-5p axis.",
+  "pmc": "PMC7692536",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "10",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33178684",
+  "year": "2020",
+  "title": "LncRNA AC010789.1 Promotes Colorectal Cancer Progression by Targeting MicroRNA-432-3p/ZEB1 Axis and the Wnt/β-Catenin Signaling Pathway.",
+  "pmc": "PMC7593606",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B42",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33180658",
+  "year": "2020",
+  "title": "CYP2C8 regulated by GAS5/miR-382-3p exerts anti-cancerous properties in liver cancer.",
+  "pmc": "PMC7722789",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "33194632",
+  "year": "2020",
+  "title": "Long Noncoding RNA LOC400043 (LINC02381) Inhibits Gastric Cancer Progression Through Regulating Wnt Signaling Pathway.",
+  "pmc": "PMC7645048",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "52",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ],
+  "notice": "38115901"
+ },
+ {
+  "id": "33230459",
+  "year": "2020",
+  "title": "ATF2-Induced lncRNA GAS8-AS1 Promotes Autophagy of Thyroid Cancer Cells by Targeting the miR-187-3p/ATG5 and miR-1343-3p/ATG7 Axes.",
+  "pmc": "PMC7562962",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "37",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33245963",
+  "year": "2021",
+  "title": "JHDM1D-AS1 aggravates the development of gastric cancer through miR-450a-2-3p-PRAF2 axis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "33250958",
+  "year": "2020",
+  "title": "Decreased expression of the long non-coding RNA <i>HOXD-AS2</i> promotes gastric cancer progression by targeting HOXD8 and activating PI3K/Akt signaling pathway.",
+  "pmc": "PMC7667460",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "15",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33313253",
+  "year": "2020",
+  "title": "LMCD1 antisense RNA 1 (LMCD1-AS1) potentiates thyroid cancer cell growth and stemness via a positive feedback loop of LMCD1-AS1/miR-1287-5p/GLI2.",
+  "pmc": "PMC7729329",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "16",
+      "other citation markers in passage"
+     ],
+     [
+      "16",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33315502",
+  "year": "2021",
+  "title": "Long non-coding RNA (lncRNA) PGM5P4-AS1 inhibits lung cancer progression by up-regulating leucine zipper tumor suppressor (LZTS3) through sponging microRNA miR-1275.",
+  "pmc": "PMC8806334",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "27",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33332775",
+  "year": "2021",
+  "title": "Sustained expression of MCP-1 induced low wall shear stress loading in conjunction with turbulent flow on endothelial cells of intracranial aneurysm.",
+  "pmc": "PMC7810920",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "15",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33355042",
+  "year": "2020",
+  "title": "Comprehensive Bioinformatics Analysis of Key Methyltransferases and Demethylases for Histone Lysines in Hepatocellular Carcinoma.",
+  "pmc": "PMC7871294",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "29",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33394200",
+  "year": "2021",
+  "title": "Steps in metastasis: an updated review.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "33407499",
+  "year": "2021",
+  "title": "DLG1-AS1 is activated by MYC and drives the proliferation and migration of hepatocellular carcinoma cells through miR-497-5p/SSRP1 axis.",
+  "pmc": "PMC7789637",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "39",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33425983",
+  "year": "2020",
+  "title": "Biased Influences of Low Tumor Purity on Mutation Detection in Cancer.",
+  "pmc": "PMC7785586",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B40",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33465375",
+  "year": "2021",
+  "title": "Long noncoding RNA IRL regulates NF-κB-mediated immune responses through suppression of miR-27c-3p-dependent IRAK4 downregulation in teleost fish.",
+  "pmc": "PMC7949060",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "49",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33512745",
+  "year": "2021",
+  "title": "LncRNA NKX2-1-AS1 promotes tumor progression and angiogenesis via upregulation of SERPINE1 expression and activation of the VEGFR-2 signaling pathway in gastric cancer.",
+  "pmc": "PMC8024734",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "34",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33526767",
+  "year": "2021",
+  "title": "A WNT7B-m<sup>6</sup>A-TCF7L2 positive feedback loop promotes gastric cancer progression and metastasis.",
+  "pmc": "PMC7851143",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "3",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33552680",
+  "year": "2021",
+  "title": "Long non-coding RNAs MACC1-AS1 and FOXD2-AS1 mediate NSD2-induced cisplatin resistance in esophageal squamous cell carcinoma.",
+  "pmc": "PMC7819824",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "10",
+      "other citation markers in passage"
+     ],
+     [
+      "10",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33575116",
+  "year": "2021",
+  "title": "Comprehensive analysis to identify DLEU2L/TAOK1 axis as a prognostic biomarker in hepatocellular carcinoma.",
+  "pmc": "PMC7851426",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "51",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33581111",
+  "year": "2021",
+  "title": "The long noncoding RNA NARL regulates immune responses via microRNA-mediated NOD1 downregulation in teleost fish.",
+  "pmc": "PMC7966872",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "22",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33589522",
+  "year": "2021",
+  "title": "WHSC1/NSD2 regulates immune infiltration in prostate cancer.",
+  "pmc": "PMC7887377",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "9",
+      "multiple references in one marker"
+     ],
+     [
+      "9",
+      "other citation markers in passage"
+     ],
+     [
+      "9",
+      "direct marker"
+     ],
+     [
+      "9",
+      "direct marker"
+     ],
+     [
+      "9",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33662590",
+  "year": "2021",
+  "title": "The efficacy of PD-1/PD-L1 blockade in cold cancers and future perspectives.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "33665162",
+  "year": "2020",
+  "title": "Overexpression of EZH2/NSD2 Histone Methyltransferase Axis Predicts Poor Prognosis and Accelerates Tumor Progression in Triple-Negative Breast Cancer.",
+  "pmc": "PMC7921704",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "range",
+    "markers": [
+     [
+      "15",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33682613",
+  "year": "2021",
+  "title": "Identification and validation of potential mRNA- microRNA- long-noncoding RNA (mRNA-miRNA-lncRNA) prognostic signature for cervical cancer.",
+  "pmc": "PMC8806317",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "15",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33718354",
+  "year": "2021",
+  "title": "Alternatively Splicing Interactomes Identify Novel Isoform-Specific Partners for NSD2.",
+  "pmc": "PMC7947288",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "B5",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33719028",
+  "year": "2021",
+  "title": "Update on molecular biomarkers for diagnosis and prediction of prognosis and treatment responses in gastric cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "33728699",
+  "year": "2021",
+  "title": "Exosomes-mediated transfer of long noncoding RNA LINC01133 represses bladder cancer progression via regulating the Wnt signaling pathway.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "33728946",
+  "year": "2021",
+  "title": "Organ tropism in solid tumor metastasis: an updated review.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "33742125",
+  "year": "2021",
+  "title": "NSD2 promotes tumor angiogenesis through methylating and activating STAT3 protein.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "33785336",
+  "year": "2021",
+  "title": "LncRNA DLEU2 is activated by STAT1 and induces gastric cancer development via targeting miR-23b-3p/NOTCH2 axis and Notch signaling pathway.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "33798724",
+  "year": "2022",
+  "title": "Cancer epigenetics: Past, present and future.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "33824474",
+  "year": "2021",
+  "title": "Tumor-derived exosomal long noncoding RNA LINC01133, regulated by Periostin, contributes to pancreatic ductal adenocarcinoma epithelial-mesenchymal transition through the Wnt/β-catenin pathway by silencing AXIN2.",
+  "pmc": "PMC8084735",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "36",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33847425",
+  "year": "2021",
+  "title": "TYMSOS drives the proliferation, migration, and invasion of gastric cancer cells by regulating ZNF703 via sponging miR-4739.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "33939677",
+  "year": "2021",
+  "title": "Long Noncoding RNA CERS6-AS1 Accelerates the Proliferation and Migration of Pancreatic Cancer Cells by Sequestering MicroRNA-15a-5p and MicroRNA-6838-5p and Modulating HMGA1.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "33968763",
+  "year": "2021",
+  "title": "Long Non-Coding RNA LINC01929 Accelerates Progression of Oral Squamous Cell Carcinoma by Targeting the miR-137-3p/FOXC1 Axis.",
+  "pmc": "PMC8097103",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "12",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33976366",
+  "year": "2021",
+  "title": "Tandem histone methyltransferase upregulation defines a unique aggressive prostate cancer phenotype.",
+  "pmc": "PMC8292389",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "33987183",
+  "year": "2021",
+  "title": "FOXC1 Negatively Regulates DKK1 Expression to Promote Gastric Cancer Cell Proliferation Through Activation of Wnt Signaling Pathway.",
+  "pmc": "PMC8111291",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B33",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "33991584",
+  "year": "2021",
+  "title": "Cancer as a form of life: Musings of the cancer and evolution symposium.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "33994849",
+  "year": "2021",
+  "title": "YY1-modulated long non-coding RNA SNHG12 promotes gastric cancer metastasis by activating the miR-218-5p/YWHAZ axis.",
+  "pmc": "PMC8120461",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "18",
+      "adjacent citation markers"
+     ],
+     [
+      "18",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34037089",
+  "year": "2021",
+  "title": "Long non-coding RNA DLGAP1-AS1 promotes the progression of gastric cancer via miR-515-5p/MARK4 axis.",
+  "pmc": "PMC8148880",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "24",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34081622",
+  "year": "2021",
+  "title": "Construction of a novel mRNA-miRNA-lncRNA network and identification of potential regulatory axis associated with prognosis in colorectal cancer liver metastases.",
+  "pmc": "PMC8221294",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "9",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34085047",
+  "year": "2020",
+  "title": "A MYC and RAS co-activation signature in localized prostate cancer drives bone metastasis and castration resistance.",
+  "pmc": "PMC8171279",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "12",
+      "adjacent citation markers"
+     ],
+     [
+      "12",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34135756",
+  "year": "2021",
+  "title": "Targeting Signaling Pathway Networks in Several Malignant Tumors: Progresses and Challenges.",
+  "pmc": "PMC8203325",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B130",
+      "direct marker"
+     ],
+     [
+      "B130",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34141458",
+  "year": "2021",
+  "title": "Construction of a Myc-associated ceRNA network reveals a prognostic signature in hepatocellular carcinoma.",
+  "pmc": "PMC8167205",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "26",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34163032",
+  "year": "2021",
+  "title": "NF-κB-activated SPRY4-IT1 promotes cancer cell metastasis by downregulating TCEB1 mRNA via Staufen1-mediated mRNA decay.",
+  "pmc": "PMC8321898",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "7",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34189798",
+  "year": "2021",
+  "title": "Normalization in tumor ecosystem: Opportunities and challenges.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "34194562",
+  "year": "2021",
+  "title": "Long non-coding RNA RP11-81H3.2 suppresses apoptosis by targeting microRNA-1539/COL2A1 in human nucleus pulposus cells.",
+  "pmc": "PMC8237274",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "22",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34195070",
+  "year": "2021",
+  "title": "Long Noncoding RNA SNHG12 Promotes Gastric Cancer Proliferation by Binding to HuR and Stabilizing YWHAZ Expression Through the AKT/GSK-3β Pathway.",
+  "pmc": "PMC8236831",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "15",
+      "adjacent citation markers"
+     ],
+     [
+      "15",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34229588",
+  "year": "2022",
+  "title": "lncRNAs as Hallmarks for Individualized Treatment of Gastric Cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "34230224",
+  "year": "2021",
+  "title": "Long Noncoding RNA PVT1 Promotes Stemness and Temozolomide Resistance through miR-365/ELF4/SOX2 Axis in Glioma.",
+  "pmc": "PMC8278140",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "32",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34271943",
+  "year": "2021",
+  "title": "Circular RNA circ_001422 promotes the progression and metastasis of osteosarcoma via the miR-195-5p/FGF2/PI3K/Akt axis.",
+  "pmc": "PMC8283840",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "35",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34288803",
+  "year": "2021",
+  "title": "Identification of an epithelial-mesenchymal transition related long non-coding RNA (LncRNA) signature in Glioma.",
+  "pmc": "PMC8806607",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "17",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34318683",
+  "year": "2021",
+  "title": "LINC01133 hampers the development of gastric cancer through increasing somatostatin via binding to microRNA-576-5p.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "34356052",
+  "year": "2021",
+  "title": "Roles of ncRNAs as ceRNAs in Gastric Cancer.",
+  "pmc": "PMC8305186",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "linked",
+    "markers": [
+     [
+      "139",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34362407",
+  "year": "2021",
+  "title": "Long non-coding RNA SNHG8 enhances triple-negative breast cancer cell proliferation and migration by regulating the miR-335-5p/PYGO2 axis.",
+  "pmc": "PMC8349079",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "16",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34367236",
+  "year": "2021",
+  "title": "KCNMB2-AS1 Promotes Bladder Cancer Progression Through Sponging miR-374a-3p to Upregulate S100A10.",
+  "pmc": "PMC8339911",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B23",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34381729",
+  "year": "2021",
+  "title": "The LncRNA MIR503HG/miR-224-5p/TUSC3 Signaling Cascade Suppresses Gastric Cancer Development <i>via</i> Modulating ATF6 Branch of Unfolded Protein Response.",
+  "pmc": "PMC8352579",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "8",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34386358",
+  "year": "2021",
+  "title": "Current advances of targeting epigenetic modifications in neuroendocrine prostate cancer.",
+  "pmc": "PMC8323647",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "60",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34408770",
+  "year": "2021",
+  "title": "Mechanism-Centric Approaches for Biomarker Detection and Precision Therapeutics in Cancer.",
+  "pmc": "PMC8365516",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "B11",
+      "adjacent citation markers"
+     ],
+     [
+      "B11",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34427967",
+  "year": "2021",
+  "title": "LINC00511 promotes gastric cancer progression by regulating SOX4 and epigenetically repressing PTEN to activate PI3K/AKT pathway.",
+  "pmc": "PMC8500959",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "36",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34445100",
+  "year": "2021",
+  "title": "<i>LINC01133</i> Inhibits Invasion and Promotes Proliferation in an Endometriosis Epithelial Cell Line.",
+  "pmc": "PMC8395043",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "24",
+      "other citation markers in passage"
+     ],
+     [
+      "24",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34445452",
+  "year": "2021",
+  "title": "Inhibition of WHSC1 Allows for Reprogramming of the Immune Compartment in Prostate Cancer.",
+  "pmc": "PMC8395944",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "4",
+      "adjacent citation markers"
+     ],
+     [
+      "4",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34446052",
+  "year": "2021",
+  "title": "Expression profiles and functional prediction of long non-coding RNAs LINC01133, ZEB1-AS1 and ABHD11-AS1 in the luminal subtype of breast cancer.",
+  "pmc": "PMC8390237",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "15",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34457185",
+  "year": "2021",
+  "title": "Metabolism-associated genes in occurrence and development of gastrointestinal cancer: Latest progress and future prospect.",
+  "pmc": "PMC8371517",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "44",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34462987",
+  "year": "2021",
+  "title": "The current knowledge concerning solid cancer and therapy.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "34487706",
+  "year": "2021",
+  "title": "LncRNA H19 abrogates the protective effects of curcumin on rat carotid balloon injury via activating Wnt/β-catenin signaling pathway.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "34488340",
+  "year": "2021",
+  "title": "Targeting the Nuclear Receptor-Binding SET Domain Family of Histone Lysine Methyltransferases for Cancer Therapy: Recent Progress and Perspectives.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "34490077",
+  "year": "2021",
+  "title": "The Role of LINC00284 in the Development of Thyroid Cancer <i>via</i> Its Regulation of the MicroRNA-30d-5p-Mediated ADAM12/Notch Axis.",
+  "pmc": "PMC8416544",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "12",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ],
+  "notice": "37182166"
+ },
+ {
+  "id": "34538870",
+  "year": "2021",
+  "title": "Integrated Bioinformatic Analysis of Competing Endogenous RNA Network of Choriocarcinoma.",
+  "pmc": "PMC8462126",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "11",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34539984",
+  "year": "2021",
+  "title": "The regulatory relationship and function of LncRNA FAM225A-miR-206-ADAM12 in gastric cancer.",
+  "pmc": "PMC8430187",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "34545072",
+  "year": "2021",
+  "title": "Long noncoding RNA DLGAP1-AS2 facilitates Wnt1 transcription through physically interacting with Six3 and drives the malignancy of gastric cancer.",
+  "pmc": "PMC8452735",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "36",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34546854",
+  "year": "2021",
+  "title": "Exosomal-mediated transfer of APCDD1L-AS1 induces 5-fluorouracil resistance in oral squamous cell carcinoma via miR-1224-5p/nuclear receptor binding SET domain protein 2 (NSD2) axis.",
+  "pmc": "PMC8806529",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "24",
+      "multiple references in one marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34555356",
+  "year": "2021",
+  "title": "NSD2 dimethylation at H3K36 promotes lung adenocarcinoma pathogenesis.",
+  "pmc": "PMC8571016",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "R2",
+      "adjacent citation markers"
+     ],
+     [
+      "R2",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34559955",
+  "year": "2021",
+  "title": "LINC00662 facilitates osteosarcoma progression via sponging miR-103a-3p and regulating SIK2 expression.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "34563948",
+  "year": "2021",
+  "title": "The role and mechanism of HLA complex group 11 in cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "34596120",
+  "year": "2021",
+  "title": "Construction and comprehensive analysis of a competitive endogenous RNA network to reveal potential biomarkers for the malignant differentiation of glioma.",
+  "pmc": "PMC8483826",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "12",
+      "adjacent citation markers"
+     ],
+     [
+      "12",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34617876",
+  "year": "2021",
+  "title": "Circular RNA circCRKL inhibits the proliferation of acute myeloid leukemia cells via the miR-196a-5p/miR-196b-5p/p27 axis.",
+  "pmc": "PMC8806729",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "18",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34637682",
+  "year": "2021",
+  "title": "A novel circular RNA circ_HN1/miR-628-5p/Ecto-5'-nucleotidase competing endogenous RNA network regulates gastric cancer development.",
+  "pmc": "PMC8810003",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "4",
+      "multiple references in one marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34644425",
+  "year": "2022",
+  "title": "Low expression of lncRNA SBF2-AS1 regulates the miR-302b-3p/TGFBR2 axis, promoting metastasis in laryngeal cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "34650909",
+  "year": "2021",
+  "title": "LncRNA SLCO4A1-AS1 Accelerates Growth and Metastasis of Gastric Cancer <i>via</i> Regulation of the miR-149/XIAP Axis.",
+  "pmc": "PMC8505954",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "4",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34671018",
+  "year": "2021",
+  "title": "Identification of histone methyltransferase NSD2 as an important oncogenic gene in colorectal cancer.",
+  "pmc": "PMC8528846",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "18",
+      "other citation markers in passage"
+     ],
+     [
+      "18",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34699320",
+  "year": "2021",
+  "title": "E2F transcription factor 1 is involved in the phenotypic modulation of esophageal squamous cell carcinoma cells via microRNA-375.",
+  "pmc": "PMC8809976",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "19",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34704289",
+  "year": "2021",
+  "title": "Identification of lncRNA-associated competing endogenous RNA networks for occurrence and prognosis of gastric carcinoma.",
+  "pmc": "PMC8649378",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "10",
+      "adjacent citation markers"
+     ],
+     [
+      "10",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34728784",
+  "year": "2021",
+  "title": "Decreased expression of ATF3, orchestrated by β-catenin/TCF3, miR-17-5p and HOXA11-AS, promoted gastric cancer progression via increased β-catenin and CEMIP.",
+  "pmc": "PMC8639750",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "14",
+      "adjacent citation markers"
+     ],
+     [
+      "14",
+      "adjacent citation markers"
+     ],
+     [
+      "14",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34746312",
+  "year": "2021",
+  "title": "Discovery and Validation of an Epithelial-Mesenchymal Transition-Based Signature in Gastric Cancer by Genomics and Prognosis Analysis.",
+  "pmc": "PMC8570100",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "9",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34784907",
+  "year": "2021",
+  "title": "A paradoxical role for sestrin 2 protein in tumor suppression and tumorigenesis.",
+  "pmc": "PMC8596924",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "6",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34787068",
+  "year": "2021",
+  "title": "Integrated analysis of long non-coding RNA-microRNA-mRNA competing endogenous RNAregulatory networks in thromboangiitis obliterans.",
+  "pmc": "PMC8810094",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "15",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34794447",
+  "year": "2021",
+  "title": "Identification of the regulatory role of lncRNA HCG18 in myasthenia gravis by integrated bioinformatics and experimental analyses.",
+  "pmc": "PMC8600732",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "14",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34795524",
+  "year": "2021",
+  "title": "Novel lncRNA LINC01614 Facilitates Bladder Cancer Proliferation, Migration and Invasion Through the miR-217/RUNX2/Wnt/β-Catenin Axis.",
+  "pmc": "PMC8593351",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "28",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ],
+  "notice": "35769227"
+ },
+ {
+  "id": "34805143",
+  "year": "2021",
+  "title": "Non-Coding RNAs in Gastric Cancer: From Malignant Hallmarks to Clinical Applications.",
+  "pmc": "PMC8595133",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B154",
+      "direct marker"
+     ],
+     [
+      "B154",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34850664",
+  "year": "2021",
+  "title": "ETV4 mediated lncRNA C2CD4D-AS1 overexpression contributes to the malignant phenotype of lung adenocarcinoma cells via miR-3681-3p/NEK2 axis.",
+  "pmc": "PMC8726644",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "34854360",
+  "year": "2021",
+  "title": "Development of epithelial-mesenchymal transition-related lncRNA signature for predicting survival and immune microenvironment in pancreatic cancerwithexperiment validation.",
+  "pmc": "PMC8809919",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "34",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34888249",
+  "year": "2021",
+  "title": "Functional Peptides Encoded by Long Non-Coding RNAs in Gastrointestinal Cancer.",
+  "pmc": "PMC8649637",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "44",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34901389",
+  "year": "2021",
+  "title": "Long non-coding RNAs: Biogenesis, functions, and clinical significance in gastric cancer.",
+  "pmc": "PMC8637188",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "65",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34926687",
+  "year": "2021",
+  "title": "Bioinformatic Analysis Identified Potentially Prognostic Long Noncoding RNAs and MicroRNAs for Gastric Cancer.",
+  "pmc": "PMC8683174",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "range",
+    "markers": [
+     [
+      "21",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34938195",
+  "year": "2021",
+  "title": "Long Noncoding RNA and Circular RNA Expression Profiles of Monocyte-Derived Dendritic Cells in Autoimmune Hepatitis.",
+  "pmc": "PMC8685411",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B44",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34966746",
+  "year": "2021",
+  "title": "The Molecular Roles and Clinical Implications of Non-Coding RNAs in Gastric Cancer.",
+  "pmc": "PMC8711095",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B200",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34976185",
+  "year": "2022",
+  "title": "Epigenetic modifications inhibit the expression of MARVELD1 and in turn tumorigenesis by regulating the Wnt/β-catenin pathway in pan-cancer.",
+  "pmc": "PMC8692698",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "range",
+    "markers": [
+     [
+      "41",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34980884",
+  "year": "2022",
+  "title": "Wnt/β-catenin signalling: function, biological mechanisms, and therapeutic opportunities.",
+  "pmc": "PMC8724284",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "52",
+      "direct marker"
+     ],
+     [
+      "52",
+      "direct marker"
+     ],
+     [
+      "52",
+      "adjacent citation markers"
+     ],
+     [
+      "52",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35003354",
+  "year": "2021",
+  "title": "Targeting ADAR1 suppresses progression and peritoneal metastasis of gastric cancer through Wnt / β-catenin pathway.",
+  "pmc": "PMC8734406",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "9",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35007433",
+  "year": "2022",
+  "title": "Long Noncoding RNA <i>HAND2-AS1</i> Suppresses Cell Proliferation, Migration, and Invasion of Bladder Cancer via <i>miR-17-5p</i>/<i>KLF9</i> Axis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "35042275",
+  "year": "2022",
+  "title": "Cerebellar liponeurocytoma: clinical, histopathological and molecular features of a series of three cases, including one recurrent tumor.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "35069527",
+  "year": "2021",
+  "title": "PP2Cδ Controls the Differentiation and Function of Dendritic Cells Through Regulating the NSD2/mTORC2/ACLY Pathway.",
+  "pmc": "PMC8777276",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "60",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35089117",
+  "year": "2022",
+  "title": "Noncoding RNAs and hyperthermic intraperitoneal chemotherapy in advanced gastric cancer.",
+  "pmc": "PMC8973587",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "89",
+      "direct marker"
+     ],
+     [
+      "89",
+      "other citation markers in passage"
+     ]
+    ]
+   },
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "53",
+      "direct marker"
+     ],
+     [
+      "53",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35096840",
+  "year": "2021",
+  "title": "Identification of Diagnostic Markers for Breast Cancer Based on Differential Gene Expression and Pathway Network.",
+  "pmc": "PMC8790293",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "B45",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35100076",
+  "year": "2022",
+  "title": "Circular RNA 0000654 facilitates the growth of gastric cancer cells through absorbing microRNA-149-5p to up-regulate inhibin-beta A.",
+  "pmc": "PMC8805893",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "10",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ],
+  "notice": "42987419"
+ },
+ {
+  "id": "35101062",
+  "year": "2022",
+  "title": "Liver-specific LINC01146, a promising prognostic indicator, inhibits the malignant phenotype of hepatocellular carcinoma cells both in vitro and in vivo.",
+  "pmc": "PMC8802422",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "46",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35113786",
+  "year": "2022",
+  "title": "Long non-coding RNA DLGAP1 antisense RNA 1 accelerates glioma progression via the microRNA-628-5p/DEAD-box helicase 59 pathway.",
+  "pmc": "PMC8903805",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "37",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35115027",
+  "year": "2022",
+  "title": "IRF-2 inhibits cancer proliferation by promoting AMER-1 transcription in human gastric cancer.",
+  "pmc": "PMC8812234",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "28",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35117619",
+  "year": "2020",
+  "title": "Candidate genes for predicting the survival of patients with gastric cancer: a study based on The Cancer Genome Atlas (TCGA) database.",
+  "pmc": "PMC8798540",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "8",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35121000",
+  "year": "2022",
+  "title": "Review: RNA-based diagnostic markers discovery and therapeutic targets development in cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "35137670",
+  "year": "2022",
+  "title": "miR-139-3p/Kinesin family member 18B axis suppresses malignant progression of gastric cancer.",
+  "pmc": "PMC8974075",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "10",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35155200",
+  "year": "2021",
+  "title": "A New Strategy to Identify ceRNA-Based CCDC144NL-AS1/SERPINE1 Regulatory Axis as a Novel Prognostic Biomarker for Stomach Adenocarcinoma <i>via</i> High Throughput Transcriptome Data Mining and Computational Verification.",
+  "pmc": "PMC8828946",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "15",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35155211",
+  "year": "2021",
+  "title": "Interaction of ncRNA and Epigenetic Modifications in Gastric Cancer: Focus on Histone Modification.",
+  "pmc": "PMC8826423",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "62",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35158099",
+  "year": "2022",
+  "title": "Single-Cell Analysis Reveals Unexpected Cellular Changes and Transposon Expression Signatures in the Colonic Epithelium of Treatment-Naïve Adult Crohn's Disease Patients.",
+  "pmc": "PMC9046244",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "5",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35209807",
+  "year": "2022",
+  "title": "Synergistic anticancer effects of everolimus (RAD001) and Rhein on gastric cancer cells via phosphoinositide-3-kinase (PI3K)/protein kinase B (AKT)/mammalian target of rapamycin (mTOR) pathway.",
+  "pmc": "PMC8973710",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "25",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35217209",
+  "year": "2022",
+  "title": "Leonurus japonicus Houttuyn induces reactive oxygen species-mediated apoptosis via regulation of miR-19a-3p/PTEN/PI3K/AKT in U937 and THP-1 cells.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "35251966",
+  "year": "2022",
+  "title": "Long Non-Coding RNA AL513318.2 as ceRNA Binding to hsa-miR-26a-5p Upregulates <i>SLC6A8</i> Expression and Predicts Poor Prognosis in Non-Small Lung Cancer.",
+  "pmc": "PMC8892383",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "17",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35273457",
+  "year": "2021",
+  "title": "Big Data to Knowledge: Application of Machine Learning to Predictive Modeling of Therapeutic Response in Cancer.",
+  "pmc": "PMC8822229",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "range",
+    "markers": [
+     [
+      "12",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35303016",
+  "year": "2022",
+  "title": "A pan-cancer analysis on the carcinogenic effect of human adenomatous polyposis coli.",
+  "pmc": "PMC8932560",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "11",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35399076",
+  "year": "2022",
+  "title": "LINC00511 enhances LUAD malignancy by upregulating GCNT3 via miR-195-5p.",
+  "pmc": "PMC8994914",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "9",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35406786",
+  "year": "2022",
+  "title": "Comprehensive Analysis of CDK1-Associated ceRNA Network Revealing the Key Pathways LINC00460/LINC00525-Hsa-Mir-338-FAM111/ZWINT as Prognostic Biomarkers in Lung Adenocarcinoma Combined with Experiments.",
+  "pmc": "PMC8997540",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "21",
+      "adjacent citation markers"
+     ],
+     [
+      "21",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35409069",
+  "year": "2022",
+  "title": "ELK3 Controls Gastric Cancer Cell Migration and Invasion by Regulating ECM Remodeling-Related Genes.",
+  "pmc": "PMC8998440",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "8",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35412956",
+  "year": "2022",
+  "title": "MicroRNA-642b-3p functions as an oncomiR in gastric cancer by down-regulating the CUB and sushi multiple domains protein 1/smad axis.",
+  "pmc": "PMC9208452",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "5",
+      "multiple references in one marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35413498",
+  "year": "2022",
+  "title": "Construction of a paclitaxel-related competitive endogenous RNA network and identification of a potential regulatory axis in pancreatic cancer.",
+  "pmc": "PMC9018166",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "10",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35419365",
+  "year": "2022",
+  "title": "Regulation of Pyroptosis by ncRNA: A Novel Research Direction.",
+  "pmc": "PMC8995973",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B109",
+      "direct marker"
+     ],
+     [
+      "B109",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35420507",
+  "year": "2022",
+  "title": "Long non-coding RNAs PGM5-AS1 upregulates Decorin (DCN) to inhibit cervical cancer progression by sponging miR-4284.",
+  "pmc": "PMC9161867",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "44",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35435112",
+  "year": "2022",
+  "title": "Long non-coding RNA Linc01133 promotes osteogenic differentiation of human periodontal ligament stem cells via microRNA-30c / bone gamma-carboxyglutamate protein axis.",
+  "pmc": "PMC9161927",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "14",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35475399",
+  "year": "2022",
+  "title": "Sufentanil inhibits the proliferation and epithelial mesenchymal transition of lung cancer cells through Wnt/beta-catenin signaling pathway.",
+  "pmc": "PMC9208446",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "18",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35480884",
+  "year": "2022",
+  "title": "The Predictive Competing Endogenous RNA Regulatory Networks and Potential Prognostic and Immunological Roles of Cyclin A2 in Pan-Cancer Analysis.",
+  "pmc": "PMC9035520",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B43",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35487029",
+  "year": "2022",
+  "title": "Construction of a competing endogenous RNA network and identification of potential regulatory axes in gastric cancer chemoresistance.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "35495167",
+  "year": "2022",
+  "title": "Comprehensive Analysis of miRNA-Mediated Regulatory Network and Identification of Prognosis Biomarkers in Rectal Cancer.",
+  "pmc": "PMC9039402",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B35",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35499057",
+  "year": "2022",
+  "title": "The prognostic miR-532-5p-correlated ceRNA-mediated lipid droplet accumulation drives nodal metastasis of cervical cancer.",
+  "pmc": "PMC9040090",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "19",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35523945",
+  "year": "2022",
+  "title": "Laminar shear stress inhibits inflammation by activating autophagy in human aortic endothelial cells through HMGB1 nuclear translocation.",
+  "pmc": "PMC9076621",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "42",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35529267",
+  "year": "2022",
+  "title": "A ceRNA Network Composed of Survival-Related lncRNAs, miRNAs, and mRNAs in Clear Cell Renal Carcinoma.",
+  "pmc": "PMC9071875",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "18",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35532818",
+  "year": "2022",
+  "title": "The role of NSD1, NSD2, and NSD3 histone methyltransferases in solid tumors.",
+  "pmc": "PMC9520630",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "108",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35571024",
+  "year": "2022",
+  "title": "Analysis of the lncRNA-miRNA-mRNA Network Reveals a Potential Regulatory Mechanism of EGFR-TKI Resistance in NSCLC.",
+  "pmc": "PMC9099042",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B28",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35574355",
+  "year": "2022",
+  "title": "Circular RNAs and Their Role in Exosomes.",
+  "pmc": "PMC9096127",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "14",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35581654",
+  "year": "2022",
+  "title": "Structural and functional specificity of H3K36 methylation.",
+  "pmc": "PMC9116022",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "86",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35601497",
+  "year": "2022",
+  "title": "An Integrated Immune-Related Bioinformatics Analysis in Glioma: Prognostic Signature's Identification and Multi-Omics Mechanisms' Exploration.",
+  "pmc": "PMC9114310",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B88",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35647026",
+  "year": "2022",
+  "title": "ceRNAshiny: An Interactive R/Shiny App for Identification and Analysis of ceRNA Regulation.",
+  "pmc": "PMC9136144",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B37",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35659199",
+  "year": "2022",
+  "title": "Yin Yang 1-induced activation of LINC01133 facilitates the progression of pancreatic cancer by sponging miR-199b-5p to upregulate myelin regulatory factor expression.",
+  "pmc": "PMC9275991",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "27",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ],
+  "notice": "42821771"
+ },
+ {
+  "id": "35697826",
+  "year": "2022",
+  "title": "Construction and analysis of a ceRNA network and patterns of immune infiltration in chronic rhinosinusitis with nasal polyps: based on data mining and experimental verification.",
+  "pmc": "PMC9192587",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "29",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35719364",
+  "year": "2022",
+  "title": "LncRNA Snhg1 Plays an Important Role <i>via</i> Sequestering rno-miR-139-5p to Function as a ceRNA in Acute Rejection After Rat Liver Transplantation Based on the Bioinformatics Analysis.",
+  "pmc": "PMC9203122",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B30",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35730503",
+  "year": "2022",
+  "title": "MiR-106a facilitates the sensorineural hearing loss induced by oxidative stress by targeting connexin-43.",
+  "pmc": "PMC9342191",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "43",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ],
+  "notice": "42165320"
+ },
+ {
+  "id": "35739527",
+  "year": "2022",
+  "title": "Exosome-mediated lncRNA SND1-IT1 from gastric cancer cells enhances malignant transformation of gastric mucosa cells via up-regulating SNAIL1.",
+  "pmc": "PMC9229915",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "11",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35747817",
+  "year": "2022",
+  "title": "New Sights Into Long Non-Coding RNA LINC01133 in Cancer.",
+  "pmc": "PMC9209730",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "26",
+      "other citation markers in passage"
+     ],
+     [
+      "26",
+      "direct marker"
+     ],
+     [
+      "26",
+      "other citation markers in passage"
+     ],
+     [
+      "26",
+      "direct marker"
+     ],
+     [
+      "26",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35805015",
+  "year": "2022",
+  "title": "COL5A1 Promotes the Progression of Gastric Cancer by Acting as a ceRNA of miR-137-3p to Upregulate FSTL1 Expression.",
+  "pmc": "PMC9264898",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "6",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35814566",
+  "year": "2022",
+  "title": "Bioinformatics Analysis Reveals the Biomarker Value and Potential Mechanism of miR-675-3p in Gastric Cancer.",
+  "pmc": "PMC9259288",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "8",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ],
+  "notice": "38074368"
+ },
+ {
+  "id": "35833119",
+  "year": "2022",
+  "title": "Lnc90386 Sponges miR-33-5p to Mediate <i>Mycoplasma gallisepticum-</i>Induced Inflammation and Apoptosis in Chickens <i>via</i> the JNK Pathway.",
+  "pmc": "PMC9271562",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "linked",
+    "markers": [
+     [
+      "61",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35836869",
+  "year": "2022",
+  "title": "Regulatory mechanisms and potential medical applications of HNF1A-AS1 in cancers.",
+  "pmc": "PMC9274608",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "35904674",
+  "year": "2022",
+  "title": "Construction of a Prognostic Evaluation Model for Stomach Adenocarcinoma on the Basis of Immune-Related lncRNAs.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "35911380",
+  "year": "2022",
+  "title": "High expression of RRM2 mediated by non-coding RNAs correlates with poor prognosis and tumor immune infiltration of hepatocellular carcinoma.",
+  "pmc": "PMC9330188",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "range",
+    "markers": [
+     [
+      "24",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35924172",
+  "year": "2022",
+  "title": "Prognostic Roles of ceRNA Network-Based Signatures in Gastrointestinal Cancers.",
+  "pmc": "PMC9339642",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "18",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35936358",
+  "year": "2022",
+  "title": "Expression of POT1-AS1 in GC Tissue, Its Effect on Biological Behavior of Gastric Cancer, and Its Significance on Prognosis of Gastric Cancer.",
+  "pmc": "PMC9355756",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "9",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ],
+  "notice": "37811214"
+ },
+ {
+  "id": "35954293",
+  "year": "2022",
+  "title": "Regulatory Roles of Noncoding RNAs in the Progression of Gastrointestinal Cancers and Health Disparities.",
+  "pmc": "PMC9367924",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "154",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35993308",
+  "year": "2022",
+  "title": "A DCS-related lncRNA signature predicts the prognosis and chemotherapeutic response of patients with gastric cancer.",
+  "pmc": "PMC9446389",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "49",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "35993978",
+  "year": "2022",
+  "title": "Phenotypic Plasticity - Alternate Transcriptional Programs Driving Treatment Resistant Prostate Cancer.",
+  "pmc": "PMC10353263",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "81",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36029278",
+  "year": "2023",
+  "title": "Dynamic variations of the gastric microbiota: Key therapeutic points in the reversal of Correa's cascade.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "unavailable"
+   },
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "36042493",
+  "year": "2022",
+  "title": "A review on the role of LINC01133 in cancers.",
+  "pmc": "PMC9429693",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "21",
+      "other citation markers in passage"
+     ],
+     [
+      "21",
+      "direct marker"
+     ],
+     [
+      "21",
+      "other citation markers in passage"
+     ],
+     [
+      "21",
+      "direct marker"
+     ],
+     [
+      "21",
+      "other citation markers in passage"
+     ],
+     [
+      "21",
+      "direct marker"
+     ],
+     [
+      "21",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36056431",
+  "year": "2022",
+  "title": "linc00958/miR-185-5p/RSF-1 modulates cisplatin resistance and angiogenesis through AKT1/GSK3β/VEGFA pathway in cervical cancer.",
+  "pmc": "PMC9438131",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "17",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36124233",
+  "year": "2022",
+  "title": "Deletion of mdig enhances H3K36me3 and metastatic potential of the triple negative breast cancer cells.",
+  "pmc": "PMC9482110",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "bib1",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36153370",
+  "year": "2022",
+  "title": "The miR-3648/FRAT1-FRAT2/c-Myc negative feedback loop modulates the metastasis and invasion of gastric cancer cells.",
+  "pmc": "PMC9586869",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "40",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36177903",
+  "year": "2022",
+  "title": "OTX1 promotes tumorigenesis and progression of cervical cancer by regulating the Wnt signaling pathway.",
+  "pmc": "PMC9551656",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "24",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36209270",
+  "year": "2022",
+  "title": "Signaling pathways and therapeutic interventions in gastric cancer.",
+  "pmc": "PMC9547882",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "277",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36214976",
+  "year": "2023",
+  "title": "Paired Box 5-Induced LINC00467 Upregulation Promotes the Progression of Laryngeal Squamous Cell Cancer by Triggering the MicroRNA-4735-3p/TNF Alpha-Induced Protein 3 Pathway.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "36217480",
+  "year": "2022",
+  "title": "Construction of novel lncRNA-miRNA-mRNA ceRNA networks associated with prognosis of hepatitis C virus related hepatocellular carcinoma.",
+  "pmc": "PMC9547242",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "14",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36232375",
+  "year": "2022",
+  "title": "NSD2 as a Promising Target in Hematological Disorders.",
+  "pmc": "PMC9569587",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "54",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36237332",
+  "year": "2022",
+  "title": "Histone lysine methylation patterns in prostate cancer microenvironment infiltration: Integrated bioinformatic analysis and histological validation.",
+  "pmc": "PMC9552767",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "24",
+      "inferred range"
+     ],
+     [
+      "24",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36245971",
+  "year": "2022",
+  "title": "A Composite Bioinformatic Analysis to Explore Endoplasmic Reticulum Stress-Related Prognostic Marker and Potential Pathogenic Mechanisms in Glioma by Integrating Multiomics Data.",
+  "pmc": "PMC9553508",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "24",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36305047",
+  "year": "2022",
+  "title": "Identification of potential lncRNA-miRNA-mRNA regulatory network contributing to aldosterone-producing adenoma.",
+  "pmc": "PMC9667512",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "15",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36308082",
+  "year": "2022",
+  "title": "Forkhead Box S1 inhibits the progression of lung squamous cell carcinoma cells by mediating Wnt/β-catenin pathway.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "36310592",
+  "year": "2022",
+  "title": "Epithelial-mesenchymal transition-related long noncoding RNAs in gastric carcinoma.",
+  "pmc": "PMC9605205",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B200",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36316108",
+  "year": "2022",
+  "title": "Sp1-Induced SETDB1 Overexpression Transcriptionally Inhibits HPGD in a β-Catenin-Dependent Manner and Promotes the Proliferation and Metastasis of Gastric Cancer.",
+  "pmc": "PMC9633935",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "35",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36355210",
+  "year": "2023",
+  "title": "miRNA-223-3p regulates ECT2 to promote proliferation, invasion, and metastasis of gastric cancer through the Wnt/β-catenin signaling pathway.",
+  "pmc": "PMC11796555",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "36369040",
+  "year": "2022",
+  "title": "Integrated analysis to identify the AC005154.6/hsa-miR-29c-3p/CCNL2 axis as a novel prognostic biomarker associated with immune infiltration in prostate cancer.",
+  "pmc": "PMC9652791",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "15",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36371178",
+  "year": "2022",
+  "title": "Molecular subtyping based on TRP family and prognostic assessment for TRP-associated lncRNAs in pancreatic adenocarcinoma.",
+  "pmc": "PMC9652922",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "44",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36374194",
+  "year": "2023",
+  "title": "OncoLoop: A Network-Based Precision Cancer Medicine Framework.",
+  "pmc": "PMC9905319",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "44",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36401080",
+  "year": "2023",
+  "title": "Identification and Expression Analysis of LncRNAs Reveal the Immune Mechanism of Visceral White-Nodules Disease Resistance in Large Yellow Croaker.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "36478207",
+  "year": "2023",
+  "title": "LncRNA LINC00534 regulates cell proliferation and migration via the miR-494-3p/PTEN axis in HTR-8/SVneo cells.",
+  "pmc": "PMC9833967",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "13",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36483555",
+  "year": "2022",
+  "title": "A novel signature based on CeRNA and immune status predicts prognostic risk and drug sensitivity in gastric cancer patients.",
+  "pmc": "PMC9723231",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "21",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36539807",
+  "year": "2022",
+  "title": "Increased expression of miR-194-5p through the circPVRL3/miR-194-5p/SOCS2 axis promotes proliferation and metastasis in pancreatic ductal adenocarcinoma by activating the PI3K/AKT signaling pathway.",
+  "pmc": "PMC9764499",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "range",
+    "markers": [
+     [
+      "28",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36561311",
+  "year": "2022",
+  "title": "A Wnt-related gene expression signature to improve the prediction of prognosis and tumor microenvironment in gastric cancer.",
+  "pmc": "PMC9763457",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B32",
+      "adjacent citation markers"
+     ],
+     [
+      "B32",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36566205",
+  "year": "2022",
+  "title": "Construction and function analysis of the LncRNA-miRNA-mRNA competing endogenous RNA network in autoimmune hepatitis.",
+  "pmc": "PMC9790135",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "range",
+    "markers": [
+     [
+      "36",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36628448",
+  "year": "2023",
+  "title": "CERS6 antisense RNA 1 promotes colon cancer via upregulating mitochondrial calcium uniporter.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "36660936",
+  "year": "2023",
+  "title": "Development and validation of a novel ferroptosis‑related lncRNA prognostic signature for pancreatic adenocarcinoma.",
+  "pmc": "PMC9879080",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "45",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36672487",
+  "year": "2023",
+  "title": "Dual Function of CCAT2 in Regulating Luminal Subtype of Breast Cancer Depending on the Subcellular Distribution.",
+  "pmc": "PMC9856762",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "19",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36697118",
+  "year": "2023",
+  "title": "FUT8-AS1/miR-944/Fused in Sarcoma/Transcription Factor 4 Feedback Loop Participates in the Development of Oral Squamous Cell Carcinoma through Activation of Wnt/β-Catenin Signaling Pathway.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "36717994",
+  "year": "2023",
+  "title": "BBOX1-AS1 Activates Hedgehog Signaling Pathway to Facilitate the Proliferation and Stemness of Esophageal Squamous Cell Carcinoma Cells <i>via</i> miR-506-5p/EIF5A/PTCH1 Axis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "36750722",
+  "year": "2023",
+  "title": "PDHB-AS suppresses cervical cancer progression and cisplatin resistance via inhibition on Wnt/β-catenin pathway.",
+  "pmc": "PMC9905568",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "23",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36860119",
+  "year": "2023",
+  "title": "Molecular predictors of metastasis in patients with prostate cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "36863225",
+  "year": "2023",
+  "title": "Recent advances in nuclear receptor-binding SET domain 2 (NSD2) inhibitors: An update and perspectives.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "36878930",
+  "year": "2023",
+  "title": "Identification of a novel circRNA-miRNA-mRNA regulatory axis in hepatocellular carcinoma based on bioinformatics analysis.",
+  "pmc": "PMC9988886",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "23",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36895988",
+  "year": "2023",
+  "title": "EIF4A3 induced circABCA5 promotes the gastric cancer progression by SPI1 mediated IL6/JAK2/STAT3 signaling.",
+  "pmc": "PMC9989606",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "36898846",
+  "year": "2023",
+  "title": "Fusobacterium nucleatum-induced exosomal HOTTIP promotes gastric cancer progression through the microRNA-885-3p/EphB2 axis.",
+  "pmc": "PMC10236632",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "16",
+      "adjacent citation markers"
+     ],
+     [
+      "16",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36902370",
+  "year": "2023",
+  "title": "The Role of Histone Modification in DNA Replication-Coupled Nucleosome Assembly and Cancer.",
+  "pmc": "PMC10003558",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "172",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36921281",
+  "year": "2023",
+  "title": "Dimethylation of histone H3 lysine 36 (H3K36me2) as a potential biomarker for glioma diagnosis, grading, and prognosis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "36947996",
+  "year": "2023",
+  "title": "Downregulation of miR-221-3p promotes the ferroptosis in gastric cancer cells via upregulation of ATF3 to mediate the transcription inhibition of GPX4 and HRD1.",
+  "pmc": "PMC10040875",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "35",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36959615",
+  "year": "2023",
+  "title": "Six immune-related promising biomarkers may promote hepatocellular carcinoma prognosis: a bioinformatics analysis and experimental validation.",
+  "pmc": "PMC10035283",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "34",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "36998469",
+  "year": "2023",
+  "title": "Comprehensive analysis of the FOXA1-related ceRNA network and identification of the MAGI2-AS3/DUSP2 axis as a prognostic biomarker in prostate cancer.",
+  "pmc": "PMC10043306",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "30",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37000474",
+  "year": "2023",
+  "title": "Tumor Suppressor Adenomatous Polyposis Coli Sustains Dendritic Cell Tolerance through IL-10 in a β-Catenin-Dependent Manner.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37027401",
+  "year": "2023",
+  "title": "Emerging role of long non-coding RNA JPX in malignant processes and potential applications in cancers.",
+  "pmc": "PMC10150895",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "75",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37115068",
+  "year": "2023",
+  "title": "Prognostic significance of JAM 3 in gastric cancer: An observational study from TCGA and GEO.",
+  "pmc": "PMC10145878",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "range",
+    "markers": [
+     [
+      "16",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37172918",
+  "year": "2023",
+  "title": "The effectiveness of blood-activating and stasis-transforming traditional Chinese medicines (BAST) in lung cancer progression-a comprehensive review.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37179043",
+  "year": "2023",
+  "title": "Non-coding RNA-based therapeutics in cancer therapy: An emphasis on Wnt/β-catenin control.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37182123",
+  "year": "2023",
+  "title": "Multiple functions and regulatory network of miR-150 in B lymphocyte-related diseases.",
+  "pmc": "PMC10172652",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "range",
+    "markers": [
+     [
+      "147",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37201069",
+  "year": "2023",
+  "title": "Exosomal miR-125b-5p derived from cancer-associated fibroblasts promotes the growth, migration, and invasion of pancreatic cancer cells by decreasing adenomatous polyposis coli (APC) expression.",
+  "pmc": "PMC10186528",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "21",
+      "other citation markers in passage"
+     ],
+     [
+      "21",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37201096",
+  "year": "2023",
+  "title": "Identification of a potential competing endogenous RNA (ceRNA) network in gastric adenocarcinoma.",
+  "pmc": "PMC10186539",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "23",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37201745",
+  "year": "2023",
+  "title": "The relationship between long non-coding RNAs and Wnt/β-catenin signaling pathway in the pathogenesis of Alzheimer's disease.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37217530",
+  "year": "2023",
+  "title": "circDYRK1A tethers biological behaviors of gastric carcinoma using novel bioinformatics analysis and experimental validations.",
+  "pmc": "PMC10202923",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "32",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37231999",
+  "year": "2023",
+  "title": "Melatonin Regulates lncRNA NEAT1/miR-138-5p/HIF-1α Axis through MOV10 to Affect Acid-Related Esophageal Epithelial Cell Pyroptosis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37255541",
+  "year": "2023",
+  "title": "Comprehensive analysis to construct a novel immune-related prognostic panel in aging-related gastric cancer based on the lncRNA‒miRNA-mRNA ceRNA network.",
+  "pmc": "PMC10226425",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B51",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37256441",
+  "year": "2024",
+  "title": "The Circular RNA circFOXK2 Enhances the Tumorigenesis of Non-Small Cell Lung Cancer Through the miR-149-3p/IL-6 Axis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37263462",
+  "year": "2023",
+  "title": "PHGDH promotes esophageal squamous cell carcinoma progression via Wnt/β-catenin pathway.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37264959",
+  "year": "2023",
+  "title": "m<sup>6</sup>A‑mediated LINC02038 inhibits colorectal cancer progression via regulation of the FAM172A/PI3K/AKT pathway via competitive binding with miR‑552‑5p.",
+  "pmc": "PMC10552712",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "30",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37307895",
+  "year": "2023",
+  "title": "Effect of circ_0000009 on lung adenocarcinoma progression by regulating PDZD2 in a ceRNA- and RBP- dependent manner.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37344692",
+  "year": "2024",
+  "title": "Circular RNA 0016142 Knockdown Induces Ferroptosis in Hepatocellular Carcinoma Cells via Modulation of the MicroRNA-188-3p/Glutathione Peroxidase 4 Axis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37386429",
+  "year": "2023",
+  "title": "A comprehensive insight into the correlation between ncRNAs and the Wnt/β-catenin signalling pathway in gastric cancer pathogenesis.",
+  "pmc": "PMC10308667",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "63",
+      "other citation markers in passage"
+     ],
+     [
+      "63",
+      "direct marker"
+     ],
+     [
+      "63",
+      "other citation markers in passage"
+     ],
+     [
+      "63",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37427384",
+  "year": "2023",
+  "title": "Editorial: Molecular drivers of prostate cancer pathogenesis and therapy resistance.",
+  "pmc": "PMC10328384",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "B2",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37499452",
+  "year": "2023",
+  "title": "Epigenetic regulation of temozolomide resistance in human cancers with an emphasis on brain tumors: Function of non-coding RNAs.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37529797",
+  "year": "2022",
+  "title": "Demethylase FTO inhibits the development of prostate cancer by upregulating EGR2 expression in an m6A manner.",
+  "pmc": "PMC10387994",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "linked",
+    "markers": [
+     [
+      "b5-turkjbiol-46-6-426",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37545221",
+  "year": "2023",
+  "title": "Increased expression of LINC00323 correlates with tumor progression and poor prognosis of gastric cancer.",
+  "pmc": "PMC12412866",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37568083",
+  "year": "2023",
+  "title": "Sevoflurane inhibits cholangiocarcinoma via Wnt/β-catenin signaling pathway.",
+  "pmc": "PMC10422733",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "19",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37575267",
+  "year": "2023",
+  "title": "Lnc NR2F1-AS1 Promotes Breast Cancer Metastasis by Targeting the MiR-25-3p/ZEB2 Axis.",
+  "pmc": "PMC10416723",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "17",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37575680",
+  "year": "2023",
+  "title": "Target validation and structure-based virtual screening to Discover potential lead molecules against the oncogenic NSD1 histone methyltransferase.",
+  "pmc": "PMC10421842",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37578463",
+  "year": "2023",
+  "title": "Drug Discovery Targeting Nuclear Receptor Binding SET Domain Protein 2 (NSD2).",
+  "pmc": "PMC11092389",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "104",
+      "other citation markers in passage"
+     ],
+     [
+      "104",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37587318",
+  "year": "2024",
+  "title": "Bibliometric Analysis of Global Research on Circular RNA: Current Status and Future Directions.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37602556",
+  "year": "2023",
+  "title": "The interplay between H3K36 methylation and DNA methylation in cancer.",
+  "pmc": "PMC10476472",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "range",
+    "markers": [
+     [
+      "33",
+      "inferred range"
+     ],
+     [
+      "33",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37627777",
+  "year": "2023",
+  "title": "Overview of miR-106a Regulatory Roles: from Cancer to Aging.",
+  "pmc": "PMC10451182",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "32",
+      "other citation markers in passage"
+     ],
+     [
+      "32",
+      "adjacent citation markers"
+     ],
+     [
+      "32",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37707678",
+  "year": "2023",
+  "title": "Extracellular vesicle-carried GTF2I from mesenchymal stem cells promotes the expression of tumor-suppressive FAT1 and inhibits stemness maintenance in thyroid carcinoma.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37747595",
+  "year": "2023",
+  "title": "Function of Long Noncoding RNAs in Glioma Progression and Treatment Based on the Wnt/β-Catenin and PI3K/AKT Signaling Pathways.",
+  "pmc": "PMC11407728",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37757495",
+  "year": "2023",
+  "title": "The role of HMGB1 in digestive cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37761978",
+  "year": "2023",
+  "title": "Targeting Key Players of Neuroendocrine Differentiation in Prostate Cancer.",
+  "pmc": "PMC10531052",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "41",
+      "adjacent citation markers"
+     ],
+     [
+      "41",
+      "other citation markers in passage"
+     ],
+     [
+      "41",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37762212",
+  "year": "2023",
+  "title": "Deciphering the Enigmatic Influence: Non-Coding RNAs Orchestrating Wnt/β-Catenin Signaling Pathway in Tumor Progression.",
+  "pmc": "PMC10530696",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "38",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37806517",
+  "year": "2023",
+  "title": "LINC01226 promotes gastric cancer progression through enhancing cytoplasm-to-nucleus translocation of STIP1 and stabilizing β-catenin protein.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37842592",
+  "year": "2023",
+  "title": "Prognostic value and immune infiltration of ARMC10 in pancreatic adenocarcinoma via integrated bioinformatics analyses.",
+  "pmc": "PMC10569960",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "61",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37847945",
+  "year": "2023",
+  "title": "A new strategy to identify ADAM12 and PDGFRB as a novel prognostic biomarker for matrine regulates gastric cancer via high throughput chip mining and computational verification.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37858623",
+  "year": "2023",
+  "title": "The signaling pathways and targets of natural products from traditional Chinese medicine treating gastric cancer provide new candidate therapeutic strategies.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37873520",
+  "year": "2023",
+  "title": "Hsa_circ_0007823 Overexpression Suppresses the Progression of Triple-Negative Breast Cancer via Regulating miR-182-5p-FOXO1 Axis.",
+  "pmc": "PMC10590585",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "39",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37928423",
+  "year": "2023",
+  "title": "Molecular Mechanism of Vitamin D Receptor Modulating Wnt/β-catenin Signaling Pathway in Gastric Cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37933652",
+  "year": "2023",
+  "title": "[LncRNA LINC00342 regulates gastric cancer cell proliferation, migration and invasion by targeting miR-596].",
+  "pmc": "PMC10630212",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37949391",
+  "year": "2024",
+  "title": "Circular RNAs in pancreatic cancer progression.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "37954302",
+  "year": "2023",
+  "title": "MCF2L-AS1/miR-874-3p/STAT3 feedback loop contributes to lung adenocarcinoma cell growth and cisplatin resistance.",
+  "pmc": "PMC10637966",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "30",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37954363",
+  "year": "2023",
+  "title": "CIZ1 aggravates gastric cancer progression via mediating FBXL19-AS1 and miR-339-3p.",
+  "pmc": "PMC10637910",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "10",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37970110",
+  "year": "2023",
+  "title": "Comprehensive analysis of disulfidptosis related genes and prognosis of gastric cancer.",
+  "pmc": "PMC10631345",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "94",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37976356",
+  "year": "2023",
+  "title": "The SMYD3-MAP3K2 signaling axis promotes tumor aggressiveness and metastasis in prostate cancer.",
+  "pmc": "PMC10656069",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "7",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38019243",
+  "year": "2023",
+  "title": "Association of APC Expression with Its Promoter Methylation Status and the Prognosis of Hepatocellular Carcinoma.",
+  "pmc": "PMC10772746",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "listed"
+   }
+  ]
+ },
+ {
+  "id": "38033864",
+  "year": "2023",
+  "title": "Novel circular RNA circ-0002727 regulates miR-144-3p/KIF14 pathway to promote lung adenocarcinoma progression.",
+  "pmc": "PMC10686231",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "B36",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38062230",
+  "year": "2023",
+  "title": "Association of WHSC1/NSD2 and T-cell infiltration with prostate cancer metastasis and prognosis.",
+  "pmc": "PMC10703870",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "36",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38072970",
+  "year": "2024",
+  "title": "Novel lncRNA Gm33149 modulates metastatic heterogeneity in melanoma by regulating the miR-5623-3p/Wnt axis via exosomal transfer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "38099408",
+  "year": "2024",
+  "title": "Exosomal circRNAs in gastrointestinal cancer: Role in occurrence, development, diagnosis and clinical application (Review).",
+  "pmc": "PMC10777447",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "77",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38111678",
+  "year": "2023",
+  "title": "Dissection of FOXO1-Induced LYPLAL1-DT Impeding Triple-Negative Breast Cancer Progression via Mediating hnRNPK/β-Catenin Complex.",
+  "pmc": "PMC10726293",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "47",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38113006",
+  "year": "2023",
+  "title": "Epigenetic (De)regulation in Prostate Cancer.",
+  "pmc": "PMC11421856",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "R14",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38136338",
+  "year": "2023",
+  "title": "A Novel LncRNA MASCC1 Regulates the Progression and Metastasis of Head and Neck Squamous Cell Carcinoma by Sponging miR-195.",
+  "pmc": "PMC10741893",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "26",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38146619",
+  "year": "2024",
+  "title": "Propofol-induced LINC01133 inhibits the progression of colorectal cancer via miR-186-5p/NR3C2 axis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "38166853",
+  "year": "2024",
+  "title": "A hsa_circ_001726 axis regulated by E2F6 contributes to metastasis of hepatocellular carcinoma.",
+  "pmc": "PMC10763683",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "10",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38172247",
+  "year": "2024",
+  "title": "miR-378a-5p exerts tumor-suppressive effects on esophageal squamous cell carcinoma after neoadjuvant immunotherapy by downregulating APOC1/CEP55.",
+  "pmc": "PMC10764758",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "range",
+    "markers": [
+     [
+      "17",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38190956",
+  "year": "2024",
+  "title": "NSD2 modulates Drp1-mediated mitochondrial fission in chronic renal allograft interstitial fibrosis by methylating STAT1.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "38195623",
+  "year": "2024",
+  "title": "Long non-coding RNA ACTA2-AS1 suppresses metastasis of papillary thyroid cancer via regulation of miR-4428/KLF9 axis.",
+  "pmc": "PMC10775490",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "34",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38205878",
+  "year": "2024",
+  "title": "Linc-ROR inhibits NK cell-killing activity by promoting RXRA ubiquitination and reducing MICB expression in gastric cancer patients.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "38252399",
+  "year": "2024",
+  "title": "Therapeutic importance and diagnostic function of circRNAs in urological cancers: from metastasis to drug resistance.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "38262146",
+  "year": "2024",
+  "title": "Interactions between miRNAs and the Wnt/β-catenin signaling pathway in endometriosis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "38273783",
+  "year": "2024",
+  "title": "lncRNA CYTOR promotes lung adenocarcinoma gemcitabine resistance and epithelial-mesenchymal transition by sponging miR-125a-5p and upregulating ANLN and RRM2.",
+  "pmc": "PMC10984860",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "44",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38291086",
+  "year": "2024",
+  "title": "Bioinformatics analysis identifies coagulation factor II receptor as a potential biomarker in stomach adenocarcinoma.",
+  "pmc": "PMC10827804",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "9",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38294554",
+  "year": "2024",
+  "title": "Decoding the regulatory landscape of lncRNAs as potential diagnostic and prognostic biomarkers for gastric and colorectal cancers.",
+  "pmc": "PMC10830721",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "linked",
+    "markers": [
+     [
+      "148",
+      "other citation markers in passage"
+     ],
+     [
+      "148",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38329551",
+  "year": "2024",
+  "title": "CircBRIP1: a plasma diagnostic marker for non-small-cell lung cancer.",
+  "pmc": "PMC10853360",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "CR42",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38334836",
+  "year": "2024",
+  "title": "Wnt/β-catenin-driven EMT regulation in human cancers.",
+  "pmc": "PMC10857981",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "203",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38335783",
+  "year": "2024",
+  "title": "The dual roles of circRNAs in Wnt/β-Catenin signaling and cancer progression.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "38343018",
+  "year": "2024",
+  "title": "Downregulated circRNA_CDKN1A promotes gallbladder cancer progression through activation of the NF-κB pathway.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "38348704",
+  "year": "2024",
+  "title": "LINC00624 affects hepatocellular carcinoma proliferation and apoptosis through the miR-342-3p/DNAJC5 axis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "38355543",
+  "year": "2024",
+  "title": "A human stomach cell type transcriptome atlas.",
+  "pmc": "PMC10865703",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "68",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38371593",
+  "year": "2024",
+  "title": "NSD family proteins: Rising stars as therapeutic targets.",
+  "pmc": "PMC10869250",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "bib1",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38410497",
+  "year": "2024",
+  "title": "Identification and clinical value of a new ceRNA axis (TIMP3/hsa-miR-181b-5p/PAX8-AS1) in thyroid cancer.",
+  "pmc": "PMC10895078",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "33",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38482248",
+  "year": "2024",
+  "title": "Construction and validation of a prognostic signature for mucinous colonic adenocarcinoma based on N7-methylguanosine-related long non-coding RNAs.",
+  "pmc": "PMC10932661",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "43",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38490329",
+  "year": "2024",
+  "title": "Chromatin activation with H3K36me2 and compartment shift in metastatic castration-resistant prostate cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "38500077",
+  "year": "2024",
+  "title": "Hsa_circ_0004872 alleviates meningioma progression by sponging miR-190a-3p/PTEN signaling.",
+  "pmc": "PMC10949562",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "8",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38501022",
+  "year": "2024",
+  "title": "Long non-coding RNA LINC01554 overexpression suppresses viability, migration, and invasion of liver cancer cells through regulating miR-148b-3p/EIF4E3.",
+  "pmc": "PMC10945188",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "15",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38501418",
+  "year": "2024",
+  "title": "[PCID2 is highly expressed in gastric cancer and affects the prognosis by regulating cancer cell cycle and proliferation].",
+  "pmc": "PMC10954517",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "38525439",
+  "year": "2024",
+  "title": "N<sup>6</sup>-methylation in the development, diagnosis, and treatment of gastric cancer.",
+  "pmc": "PMC10956730",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "149",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38565944",
+  "year": "2024",
+  "title": "An integrated ceRNA network identifies miR-375 as an upregulated miRNA playing a tumor suppressive role in aggressive prostate cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "38577603",
+  "year": "2024",
+  "title": "Potential Role of MAP3K14 in Hepatocellular Carcinoma: A Study Based on Comprehensive Bioinformatical Analysis and Validation.",
+  "pmc": "PMC10988307",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "50",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38581908",
+  "year": "2024",
+  "title": "Linc01588 deletion inhibits the malignant biological characteristics of hydroquinone-induced leukemic cells via miR-9-5p/SIRT1.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "38612439",
+  "year": "2024",
+  "title": "Analysis of the Gene Networks and Pathways Correlated with Tissue Differentiation in Prostate Cancer.",
+  "pmc": "PMC11011430",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "73",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38644381",
+  "year": "2024",
+  "title": "PBX/Knotted 1 homeobox-2 (PKNOX2) is a novel regulator of myocardial fibrosis.",
+  "pmc": "PMC11033280",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "32",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38672402",
+  "year": "2024",
+  "title": "Dysregulated Expression Patterns of Circular RNAs in Cancer: Uncovering Molecular Mechanisms and Biomarker Potential.",
+  "pmc": "PMC11048371",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "56",
+      "other citation markers in passage"
+     ],
+     [
+      "56",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38678242",
+  "year": "2024",
+  "title": "circ-TFRC downregulation suppresses ovarian cancer progression via miR-615-3p/IGF2 axis regulation.",
+  "pmc": "PMC11056059",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "range",
+    "markers": [
+     [
+      "6",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38680417",
+  "year": "2024",
+  "title": "Research trends and hotspots of circular RNA in cardiovascular disease: A bibliometric analysis.",
+  "pmc": "PMC11047193",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "28",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38687638",
+  "year": "2024",
+  "title": "Discovery of LLC0424 as a Potent and Selective &lt;i&gt;in Vivo&lt;/i&gt; NSD2 PROTAC Degrader.",
+  "pmc": "PMC11094793",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "ref6",
+      "adjacent citation markers"
+     ],
+     [
+      "ref6",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38695241",
+  "year": "2024",
+  "title": "Decoding long non‑coding RNAs: Friends and foes in cancer development (Review).",
+  "pmc": "PMC11095623",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "96",
+      "other citation markers in passage"
+     ],
+     [
+      "96",
+      "direct marker"
+     ],
+     [
+      "96",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38805937",
+  "year": "2024",
+  "title": "Recent advances in targeting histone H3 lysine 36 methyltransferases for cancer therapy.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "38837682",
+  "year": "2024",
+  "title": "LncRNA PVT1 facilitates the growth and metastasis of colorectal cancer by sponging with miR-3619-5p to regulate TRIM29 expression.",
+  "pmc": "PMC11150075",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "17",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38840411",
+  "year": "2024",
+  "title": "STAT3-induced lncRNA GNAS-AS1 accelerates keloid formation by mediating the miR-196a-5p/CXCL12/STAT3 axis in a feedback loop.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "38862985",
+  "year": "2024",
+  "title": "Extracellular vesicle-delivered hsa_circ_0090081 regulated by EIF4A3 enhances gastric cancer tumorigenesis.",
+  "pmc": "PMC11165812",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "20",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38886806",
+  "year": "2024",
+  "title": "Wnt/β-catenin signaling pathway in carcinogenesis and cancer therapy.",
+  "pmc": "PMC11184729",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "144",
+      "inferred range"
+     ],
+     [
+      "144",
+      "other citation markers in passage"
+     ],
+     [
+      "144",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38889281",
+  "year": "2024",
+  "title": "Multilevel Regulation of NF-κB Signaling by NSD2 Suppresses Kras-Driven Pancreatic Tumorigenesis.",
+  "pmc": "PMC11321637",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "21",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38936522",
+  "year": "2024",
+  "title": "Progress in the development of modulators targeting Frizzleds.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "38987572",
+  "year": "2024",
+  "title": "LINC01133 promotes pancreatic ductal adenocarcinoma epithelial-mesenchymal transition mediated by SPP1 through binding to Arp3.",
+  "pmc": "PMC11237081",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "15",
+      "adjacent citation markers"
+     ],
+     [
+      "15",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38992207",
+  "year": "2024",
+  "title": "TGF-β1-Induced LINC01094 promotes epithelial-mesenchymal transition in hepatocellular carcinoma through the miR-122-5p/TGFBR2-SAMD2-SMAD3 Axis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "39008565",
+  "year": "2024",
+  "title": "Discovery of a Highly Potent Lysine Methyltransferases G9a/NSD2 Dual Inhibitor to Treat Solid Tumors.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "39062744",
+  "year": "2024",
+  "title": "Identification and Comprehensive Analysis of circRNA-miRNA-mRNA Regulatory Networks in A2780 Cells Treated with Resveratrol.",
+  "pmc": "PMC11276136",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "18",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39063140",
+  "year": "2024",
+  "title": "In Pursuit of Novel Markers: Unraveling the Potential of miR-106, CEA and CA 19-9 in Gastric Adenocarcinoma Diagnosis and Staging.",
+  "pmc": "PMC11277351",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "31",
+      "adjacent citation markers"
+     ],
+     [
+      "31",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39128090",
+  "year": "2024",
+  "title": "Circular RNA SNX27 Facilitates Gastric Cancer Progression By Sponging miR-638.",
+  "pmc": "PMC11114181",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "13",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39145068",
+  "year": "2024",
+  "title": "The role of dysregulated metabolism and associated genes in gastric cancer initiation and development.",
+  "pmc": "PMC11319955",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "76",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39218950",
+  "year": "2024",
+  "title": "Role of the lncRNA/Wnt signaling pathway in digestive system cancer: a literature review.",
+  "pmc": "PMC11367813",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "87",
+      "direct marker"
+     ],
+     [
+      "87",
+      "direct marker"
+     ],
+     [
+      "87",
+      "adjacent citation markers"
+     ],
+     [
+      "87",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39239069",
+  "year": "2024",
+  "title": "Circular RNAs in human diseases.",
+  "pmc": "PMC11374765",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "8",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39251788",
+  "year": "2024",
+  "title": "NSD2 is a requisite subunit of the AR/FOXA1 neo-enhanceosome in promoting prostate tumorigenesis.",
+  "pmc": "PMC11525188",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "40",
+      "inferred range"
+     ],
+     [
+      "40",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39258752",
+  "year": "2024",
+  "title": "CircBIRC6 affects prostate cancer progression by regulating miR-574-5p and DNAJB1.",
+  "pmc": "PMC11404571",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "13",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39298013",
+  "year": "2024",
+  "title": "hnRNPA1 promotes the metastasis and proliferation of gastric cancer cells through WISP2-guided Wnt/β-catenin signaling pathway.",
+  "pmc": "PMC11413309",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "34",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39306538",
+  "year": "2024",
+  "title": "Nucleic acid liquid biopsies in cardiovascular disease: Cell-free RNA liquid biopsies in cardiovascular disease.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "39325329",
+  "year": "2024",
+  "title": "Exosomal miR-502-5p suppresses the progression of gastric cancer by repressing angiogenesis through the Wnt/β-catenin pathway.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "39333765",
+  "year": "2024",
+  "title": "Context-specific targeting of the androgen receptor in prostate cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "39462448",
+  "year": "2025",
+  "title": "Analysis of the Clinical Value of hsa_circ_0001955 in Papillary Thyroid Cancer Treated with 131 Iodine.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "39473203",
+  "year": "2025",
+  "title": "Selinexor as a Therapeutic Target: Advances in Non-small Cell and Small Cell Lung Cancer Treatment Strategies.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "39519092",
+  "year": "2024",
+  "title": "The Functional Role of the Long Non-Coding RNA LINCMD1 in Leiomyoma Pathogenesis.",
+  "pmc": "PMC11545963",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "41",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39534060",
+  "year": "2024",
+  "title": "Characterization of Immune-Related circRNAs and mRNAs in Human Chronic Atrophic Gastritis.",
+  "pmc": "PMC11556230",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "48",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39551868",
+  "year": "2025",
+  "title": "LINC00882, transcriptionally activated by CEBP-β and post-transcriptionally stabilized by METTL14-mediated m&lt;sup&gt;6&lt;/sup&gt;A modification, exerts tumorigenesis by promoting PABPC1-mediated stabilization of ELK3 mRNA.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "39560546",
+  "year": "2024",
+  "title": "Serum LINC01133 combined with CEA and CA19-9 contributes to the diagnosis and survival prognosis of gastric cancer.",
+  "pmc": "PMC11575958",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "22",
+      "adjacent citation markers"
+     ],
+     [
+      "22",
+      "adjacent citation markers"
+     ],
+     [
+      "22",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39575487",
+  "year": "2025",
+  "title": "Role of DNA methylation transferase in urinary system diseases: From basic to clinical perspectives (Review).",
+  "pmc": "PMC11611324",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "221",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39592836",
+  "year": "2025",
+  "title": "CRIPTO's multifaceted role in driving aggressive prostate cancer unveiled by in vivo, organoid, and patient data.",
+  "pmc": "PMC11810784",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "28",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39617262",
+  "year": "2025",
+  "title": "The potential of circular RNAs as biomarkers and therapeutic targets for gastric cancer: A comprehensive review.",
+  "pmc": "PMC12536590",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "148",
+      "other citation markers in passage"
+     ],
+     [
+      "148",
+      "direct marker"
+     ],
+     [
+      "148",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39641304",
+  "year": "2024",
+  "title": "hsa_circ_0000520 Serves as a Prognostic Biomarker for Colorectal Cancer and Promotes in the Disease Progression.",
+  "pmc": "PMC11639605",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "9",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39644397",
+  "year": "2025",
+  "title": "Identification of potential methyltransferase NSD2 enzymatic inhibitors through a multi-step structure-based drug design.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "39690143",
+  "year": "2024",
+  "title": "SE-lncRNAs in Cancer: Classification, Subcellular Localisation, Function and Corresponding TFs.",
+  "pmc": "PMC11652108",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "113",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39719478",
+  "year": "2024",
+  "title": "The plasticity of epithelial cells and its potential in the induced differentiation of gastric cancer.",
+  "pmc": "PMC11668900",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "range",
+    "markers": [
+     [
+      "98",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39736135",
+  "year": "2025",
+  "title": "STLBRF: an improved random forest algorithm based on standardized-threshold for feature screening of gene expression data.",
+  "pmc": "PMC11735748",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "linked",
+    "markers": [
+     [
+      "40",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39744510",
+  "year": "2025",
+  "title": "Dysregulated LINC01133 expression in laryngeal carcinoma: Prognostic implications and predicted ceRNA interactome.",
+  "pmc": "PMC11624609",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "11",
+      "other citation markers in passage"
+     ],
+     [
+      "11",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39802932",
+  "year": "2025",
+  "title": "circ-ZEB1 Enhances NSCLC Metastasis and Proliferation by Modulating the miR-491-5p/EIF5A Axis.",
+  "pmc": "PMC11724732",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "range",
+    "markers": [
+     [
+      "8",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39821691",
+  "year": "2025",
+  "title": "circ_0004662 contributes to colorectal cancer progression by interacting with hnRNPM.",
+  "pmc": "PMC11753766",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "range",
+    "markers": [
+     [
+      "5",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39825074",
+  "year": "2025",
+  "title": "Mechanisms and therapeutic implications of gene expression regulation by circRNA-protein interactions in cancer.",
+  "pmc": "PMC11748638",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "179",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39895920",
+  "year": "2024",
+  "title": "Non-coding RNA in the Regulation of Gastric Cancer Tumorigenesis: Focus on microRNAs and Exosomal microRNAs.",
+  "pmc": "PMC11786126",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "77",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39930824",
+  "year": "2025",
+  "title": "Insulin receptor tyrosine kinase substrate in health and disease (Review).",
+  "pmc": "PMC11795247",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "78",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39953123",
+  "year": "2025",
+  "title": "Bioinformatics analysis and validation of novel biomarkers and competitive endogenous RNA networks involved in pyroptosis in diabetic nephropathy.",
+  "pmc": "PMC11829041",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "21",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39957900",
+  "year": "2025",
+  "title": "Exosomal circRNAs: Deciphering the novel drug resistance roles in cancer therapy.",
+  "pmc": "PMC11830318",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "40",
+      "adjacent citation markers"
+     ],
+     [
+      "40",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39973749",
+  "year": "2025",
+  "title": "TRPV4 Promotes Vascular Calcification by Directly Associating With and Activating β-Catenin.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "40070061",
+  "year": "2026",
+  "title": "GLI3 is Inhibited by miR-143-3p and Attenuates Septic-induced Lung Injury and Inflammation by Targeting SFRP1.",
+  "pmc": "PMC13539587",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "18",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40073646",
+  "year": "2025",
+  "title": "The hidden messengers: Tumor microenvironment-derived exosomal ceRNAs in gastric cancer progression.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "40085314",
+  "year": "2026",
+  "title": "CircMMP11 is a Potential Recurrence Biomarker and Facilitates Progression of Esophageal Squamous Cell Carcinoma.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "40093675",
+  "year": "2025",
+  "title": "Circular RNA contributes to gastric cancer by targeting Wnt family member 2B as a competing endogenous RNA.",
+  "pmc": "PMC11886540",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "22",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40097917",
+  "year": "2025",
+  "title": "H3K36me2 methyltransferase NSD2/WHSC1 promotes triple-negative breast cancer metastasis via activation of ULK1-dependent autophagy.",
+  "pmc": "PMC12283020",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "23",
+      "inferred range"
+     ],
+     [
+      "23",
+      "other citation markers in passage"
+     ],
+     [
+      "23",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40120868",
+  "year": "2025",
+  "title": "miR-660: A novel regulator in human cancer pathogenesis and therapeutic implications.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "40133832",
+  "year": "2025",
+  "title": "Knockdown of SLC7A5 inhibits malignant progression and attenuates oxaliplatin resistance in gastric cancer by suppressing glycolysis.",
+  "pmc": "PMC11938572",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "CR8",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40204789",
+  "year": "2025",
+  "title": "Integrative analysis of ceRNA networks and immune cell infiltration in thyroid cancer for enhanced diagnostic and prognostic insights.",
+  "pmc": "PMC11982191",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "14",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40306573",
+  "year": "2025",
+  "title": "Nuclear Receptor-Binding SU(VAR)3-9, Enhancer of Zeste, Trithorax Domain Structural Domain Protein 2 Serves as a Potential Prognostic Biomarker in Mantle Cell Lymphoma.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "40313617",
+  "year": "2025",
+  "title": "LINC01559 drives osimertinib resistance in NSCLC through a ceRNA network regulating miR-320a/IGF2BP3 axis.",
+  "pmc": "PMC12043721",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B46",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40330467",
+  "year": "2025",
+  "title": "Comprehensive analysis of plasma cell heterogeneity and immune interactions in multiple myeloma.",
+  "pmc": "PMC12052707",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "48",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40406521",
+  "year": "2025",
+  "title": "&lt;i&gt;Helicobacter pylori&lt;/i&gt; induced miR-362-5p upregulation drives gastric cancer progression and links hepatocellular carcinoma through an exosome-dependent pathway.",
+  "pmc": "PMC12095252",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B59",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40442738",
+  "year": "2025",
+  "title": "Unraveling lncRNA TRG-AS1: a novel biomarker for poor prognosis of gastric cancer and key to regulating malignant behaviors by targeting miR-873-5p.",
+  "pmc": "PMC12121179",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "12",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40523621",
+  "year": "2025",
+  "title": "Characterization of the activity of KTX-1001, a small molecule inhibitor of multiple myeloma SET domain using surface plasmon resonance.",
+  "pmc": "PMC12284498",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "6",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40525874",
+  "year": "2025",
+  "title": "LncRNA SOX21-AS1 Promotes the Progression of Pancreatic Cancer by Sponging miR-9-3p and Upregulating YOD1.",
+  "pmc": "PMC12520518",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "25",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40534305",
+  "year": "2025",
+  "title": "Hsa_circ_0101308 adjusted by N6-methyladenosine (m&lt;sup&gt;6&lt;/sup&gt;A) impacts chemo-resistance in cervical cancer via sponging miR-224.",
+  "pmc": "PMC12288419",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "10",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40593327",
+  "year": "2025",
+  "title": "Regulatory roles of ncRNAs in gastric cancer progression: a comprehensive insight into key signaling pathways.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "40636781",
+  "year": "2025",
+  "title": "MAGI2-AS3/miR-450b-5p/COLEC10 interaction network: A potential therapeutic and prognostic marker in hepatocellular carcinoma.",
+  "pmc": "PMC12212719",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "23",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40643495",
+  "year": "2025",
+  "title": "LncRNA LOC610012 Inhibits Canine Mammary Tumor Activity via the PTGS2/EP3 and GSK3β Signaling Pathways.",
+  "pmc": "PMC12248788",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "33",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40669250",
+  "year": "2025",
+  "title": "Downregulation hsa_circ_0000571 inhibited the malignant progression of NSCLCs by regulation miR-654-5p/S100A11 axis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "40746825",
+  "year": "2025",
+  "title": "New Insights into Potential Therapeutic Targets for Neuroendocrine Prostate Cancer: From Bench to Clinic.",
+  "pmc": "PMC12311307",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "253",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40770093",
+  "year": "2026",
+  "title": "NSD2 inhibitors rewire chromatin to treat lung and pancreatic cancers.",
+  "pmc": "PMC12928844",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "23",
+      "adjacent citation markers"
+     ],
+     [
+      "23",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40785921",
+  "year": "2025",
+  "title": "Skip metastasis of prostate adenocarcinoma to mediastinal and hilar lymph nodes: a rare case and diagnostic challenge.",
+  "pmc": "PMC12332727",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "21",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40863724",
+  "year": "2025",
+  "title": "The Good, the Bad, or Both? Unveiling the Molecular Functions of LINC01133 in Tumors.",
+  "pmc": "PMC12389352",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "91",
+      "direct marker"
+     ],
+     [
+      "91",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40864330",
+  "year": "2025",
+  "title": "CAF-derived exosomal LncRNA ANRIL promotes glycolytic metabolism and proliferation in non-small cell lung cancer via the miR-186-5p/HIF-1α axis.",
+  "pmc": "PMC12390908",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "35",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40866322",
+  "year": "2025",
+  "title": "Preclinical models in the study of lymph node metastasis.",
+  "pmc": "PMC12390389",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "40926717",
+  "year": "2025",
+  "title": "Research status of small molecule inhibitors, probes, and degraders of NSDs: a comprehensive review.",
+  "pmc": "PMC12452435",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "40946469",
+  "year": "2025",
+  "title": "Comprehensive pan-cancer analysis identified NSD2 as a potential prognostic and diagnostic biomarker.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "40946986",
+  "year": "2025",
+  "title": "The interplay between post-transcriptional RNA regulation and Wnt/β-Catenin signaling in cancer: A Review.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "40948406",
+  "year": "2025",
+  "title": "SETD2 suppresses tumorigenesis in a KRAS&lt;sup&gt;G12C&lt;/sup&gt;-driven lung cancer model, and its catalytic activity is regulated by histone acetylation.",
+  "pmc": "PMC12435893",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "bib1",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "40953760",
+  "year": "2025",
+  "title": "Role of circular RNAs in regulating tumor microenvironment, epithelial mesenchymal transition, and resistance to cancer therapy.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "40969387",
+  "year": "2025",
+  "title": "Melittin inhibits osteosarcoma growth &lt;i&gt;in vitro&lt;/i&gt; and &lt;i&gt;in vivo&lt;/i&gt; by inactivating the Wnt/β-catenin signaling pathway.",
+  "pmc": "PMC12442419",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "38",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "41005547",
+  "year": "2026",
+  "title": "Macrophage-derived FN1 promotes peritoneal cavity metastasis of gastric cancer by inhibiting the Hippo signaling pathway via SDC4.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "41044644",
+  "year": "2025",
+  "title": "Non-coding RNAs in gastric cancer: mechanisms and therapeutic prospects.",
+  "pmc": "PMC12495625",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "110",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "41051795",
+  "year": "2025",
+  "title": "Chromatin Regulatory Targets for Anticancer Therapeutics.",
+  "pmc": "PMC12684288",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "922",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "41264880",
+  "year": "2025",
+  "title": "Fragment-Based Screening of NSD2-PWWP1 Identifies Novel Covalent Allosteric Ligands That Diminish Methyllysine and DNA Binding Abilities of NSD2.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "41299174",
+  "year": "2026",
+  "title": "NSD2 targeting reverses plasticity and drug resistance in prostate cancer.",
+  "pmc": "PMC12727498",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "29",
+      "adjacent citation markers"
+     ],
+     [
+      "29",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ],
+  "notice": "42380660"
+ },
+ {
+  "id": "41301842",
+  "year": "2025",
+  "title": "NSD Family-Mediated H3K36 Methylation in Human Cancer: Mechanisms and Therapeutic Opportunities.",
+  "pmc": "PMC12650565",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "129",
+      "other citation markers in passage"
+     ],
+     [
+      "129",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "41321626",
+  "year": "2025",
+  "title": "Depletion of LINC01133 from cancer-associated fibroblasts exacerbates the progression of gastric adenocarcinoma.",
+  "pmc": "PMC12664395",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "19",
+      "other citation markers in passage"
+     ],
+     [
+      "19",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "41344470",
+  "year": "2026",
+  "title": "The role of circular RNA in the occurrence and progression of gastric cancer: Emerging perspectives on its use as diagnostic and therapeutic biomarkers and therapeutic targets.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "41355303",
+  "year": "2026",
+  "title": "Deciphering Resistance: Beyond the Androgen Paradigm; Report From the 2025 Coffey-Holden Prostate Cancer Academy Meeting.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "41480161",
+  "year": "2025",
+  "title": "Pathogenicity of &lt;i&gt;Helicobacter pylori&lt;/i&gt;-associated gastric cancer.",
+  "pmc": "PMC12754107",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "120",
+      "other citation markers in passage"
+     ],
+     [
+      "120",
+      "adjacent citation markers"
+     ],
+     [
+      "120",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "41511650",
+  "year": "2026",
+  "title": "KIF14 in cancer biology: implications for diagnosis and therapy.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "41601922",
+  "year": "2025",
+  "title": "Histone-modifying enzymes as drivers and therapeutic targets in androgen-resistant prostate cancer.",
+  "pmc": "PMC12832301",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "58",
+      "adjacent citation markers"
+     ],
+     [
+      "58",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "41701407",
+  "year": "2026",
+  "title": "hsa_circ_0006156 Suppresses Malignant Progression by Inducing Ferroptosis in Gastric Cancer Via miR-942-5p/NCOA4 Axis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "41717787",
+  "year": "2026",
+  "title": "Gastric cancer occurrence and heterogeneity: integration of clinical data, multi-omics and tumor microenvironment.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "41720070",
+  "year": "2026",
+  "title": "Genetic loss of CHD1 regulates distinct histone post-translational modifications in the development of castration-resistant prostate cancer.",
+  "pmc": "PMC12933292",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "7",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "41758961",
+  "year": "2026",
+  "title": "Study of NSD2 using a dTAG system reveals its molecular mechanism and oncogenic implications in t(4;14) multiple myeloma.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "41760632",
+  "year": "2026",
+  "title": "NSD2 inhibits the expression of PD-L1 via oxidative phosphorylation to control immune surveillance in hepatocellular carcinoma.",
+  "pmc": "PMC13031530",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "31",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "41843036",
+  "year": "2026",
+  "title": "CircRSF1 Promoted HepG2 Cell Proliferation, Migration and Invasion Depending on EIF4A3.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "41905611",
+  "year": "2026",
+  "title": "Mapping prostate cancer pathobiology: A review of genetically engineered mouse models (GEMMs).",
+  "pmc": "PMC13070296",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "148",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "41986025",
+  "year": "2026",
+  "title": "Recent Advances in Understanding the Biology of Castration-Resistant Prostate Cancer.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "42004075",
+  "year": "2026",
+  "title": "hsa-circKLK3-25 promotes epithelial-mesenchymal transition and malignant progression of prostate cancer through the JNK/ERK signaling pathway.",
+  "pmc": "PMC13090479",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "42026065",
+  "year": "2026",
+  "title": "Structural basis of NSD2 degradation via targeted recruitment of SCF-FBXO22.",
+  "pmc": "PMC13316043",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "range",
+    "markers": [
+     [
+      "18",
+      "inferred range"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "42107319",
+  "year": "2026",
+  "title": "circ-FSCN1 affects ferroptosis and cell viability in NSCLC via the miR-506-3p/SLC7A1 pathway.",
+  "pmc": "PMC13181243",
+  "edges": [
+   {
+    "source": "34374630",
+    "status": "linked",
+    "markers": [
+     [
+      "15",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "42213546",
+  "year": "2026",
+  "title": "Molecular determinants of AR-enhancer interaction and cistrome reprogramming in prostate cancer progression.",
+  "pmc": "PMC13266353",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "113",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "42245728",
+  "year": "2026",
+  "title": "miR-17: from developmental regulatory hub to molecular engine driving tumourigenesis.",
+  "pmc": "PMC13230222",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "linked",
+    "markers": [
+     [
+      "30",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "42277853",
+  "year": "2026",
+  "title": "Regulation of miR-27a-3p/FBXW7 axis by increasing the level of lncRNA AC138128.1 to mitigate gastric cancer progression.",
+  "pmc": "PMC13263932",
+  "edges": [
+   {
+    "source": "30683847",
+    "status": "linked",
+    "markers": [
+     [
+      "15",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "42367045",
+  "year": "2026",
+  "title": "Aryl Aldehyde-Anchored Small Molecules Recruit FBXO22 for Targeted Degradation of NSD2.",
+  "pmc": "PMC13370883",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "ref48",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "42576052",
+  "year": "2026",
+  "title": "LncRNA PCAT7 drives tumorigenesis and glycolytic reprogramming in breast cancer via the ceRNA-mediated miR-204-5p/RUNX2 axis.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "42597867",
+  "year": "2026",
+  "title": "LncRNA FAM66C enhances gastric cancer proliferation and chemoresistance through phosphorylating nuclear YAP protein.",
+  "pmc": "PMC13469670",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "B22",
+      "other citation markers in passage"
+     ],
+     [
+      "B22",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "42775996",
+  "year": "2027",
+  "title": "Gasotransmitters in cancer metastasis: insights from the biology of carbon monoxide, nitric oxide, and hydrogen sulfide.",
+  "pmc": "PMC13893034",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "19",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "42794546",
+  "year": "2026",
+  "title": "NSD Histone Methyltransferases in Solid Tumors: Biological Functions, Oncogenic Mechanisms and Therapeutic Targeting.",
+  "pmc": "PMC13607714",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "58",
+      "other citation markers in passage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "42794629",
+  "year": "2026",
+  "title": "Targeting the Androgen Receptor and Associated Cofactors in Prostate Cancer: Novel Approaches and Future Perspectives.",
+  "pmc": "PMC13607548",
+  "edges": [
+   {
+    "source": "30518758",
+    "status": "linked",
+    "markers": [
+     [
+      "192",
+      "adjacent citation markers"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "42828679",
+  "year": "2026",
+  "title": "TFEB promotes the progression of t(6; 11) translocation renal cell carcinoma by upregulating LINC00612 expression.",
+  "pmc": "",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "unavailable"
+   }
+  ]
+ },
+ {
+  "id": "43028289",
+  "year": "2026",
+  "title": "An Overview of the Crosstalk Dysregulation Between miRNAs and Signaling Pathways in Cancer: A Recent Perspective on Regulatory Networks.",
+  "pmc": "PMC13763809",
+  "edges": [
+   {
+    "source": "30134915",
+    "status": "linked",
+    "markers": [
+     [
+      "140",
+      "direct marker"
+     ]
+    ]
+   }
+  ]
+ }
+]

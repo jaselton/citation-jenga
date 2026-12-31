@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Did the notice come first? · Citation Jenga</title>
+<style>/*SHARED*/
+#numbers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+#numbers input,#numbers select{display:block;width:100%}
+#bars div{margin:12px 0}
+#bars span{display:block;background:var(--gold);height:9px;margin:5px 0;border-radius:3px}
+#bars div+div span{background:#a1a38d}
+#bars div:last-child span{background:#f5e4d2}
+#timeline{border-left:1px solid #999;padding-left:22px;margin:22px 0 22px 8px}
+#timeline b{position:relative;color:var(--gold)}
+#timeline b:before{content:'';position:absolute;left:-28px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--gold)}
+#cards article{margin:14px 0;padding:18px}
+#cards h3{font-size:17px;margin:8px 0}
+#cards p{font-size:15px;margin:8px 0}
+#cards strong{color:var(--gold)}
+#cards aside{border-left:3px solid #f5e4d2;padding:9px 14px;margin:10px 0;background:#f5e4d209}
+#cards .flex{font-size:14px}
+#filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+#filters>*{flex:1 1 200px}
+@media(max-width:680px){#numbers{grid-template-columns:1fr 1fr}}
+</style>
+<main><nav><a href="./paths.html">← Citation paths</a><a href="./identity.html">Check an identifier →</a><a href="./tools.html">All tools →</a></nav>
+<h1>Did the notice come first?</h1>
+<p><a href="./batch.html">Check a whole bibliography offline →</a></p>
+<p>One date changed how we read twelve citations. Here’s how to check the timeline before calling out a paper.</p>
+<section>
+<small>Case file / Huang et al.</small>
+<h2>A correction six years before a retraction</h2>
+<div id="timeline">
+<b>12 August 2020</b><p>The journal <a href="https://link.springer.com/article/10.1186/s13046-020-01656-1">corrected Figure 5</a>. A database row lists this update as a retraction.</p>
+<b>November 2020 – October 2023</b><p>Twelve papers cited the original during this period. They all appeared after the correction.</p>
+<b>8 August 2026</b><p>The journal <a href="https://doi.org/10.1186/s13046-026-03804-5">retracted the article</a>. All twelve citations predate this notice.</p>
+</div><button id="twelve">Inspect those 12 paths</button>
+</section>
+<h2 id="review">Check the other dates</h2>
+<p>Across 340 full texts, 70 references matched a retracted paper by DOI and PMID and appeared after a date recorded as a retraction. Checking the notice itself left 58 paths in 50 papers. Some authors had already submitted their work.</p>
+<div id="filters"><select id="category" aria-label="Review group">
+<option value="notes">Close reading notes</option><option value="later">All 58 later paths</option><option value="received">Received after both dates</option><option value="accepted">Accepted before both dates</option><option value="unknown">Other or missing dates</option><option value="correction">Twelve earlier citations</option><option value="all">All 70 candidates</option></select>
+<input id="search" type="search" aria-label="Search selected group" placeholder="Title, DOI, PMID or note">
+</div>
+<div class="flex"><p id="stats" role="status"></p><button id="export">Save selection ↓</button></div>
+<div id="cards"></div><button id="more">See more</button>
+<details><summary>Coverage and limitations</summary>
+<p>We checked 26,151 of 28,629 bibliography entries containing one PMID and one DOI in an available set of 340 PMC articles. The articles cite at least one of <a href="./plates.html">four papers compared here</a>. This is a selected sample. Single identifiers and unlinked papers are outside it.</p>
+<p>Retraction Watch rows must match both identifiers for the original. We then checked reciprocal Europe PMC MED retraction links. The two dates can differ with online and issue publication. We keep both and only count papers after both dates, using Europe PMC first publication for the citing paper. Two more paths with conflicting order outside the initial screen are excluded. Date comparisons do not demonstrate awareness.</p>
+<p>Received and accepted dates come from PMC article histories. Reference numbers and grouping come from XML. An inferred range needs a visual check. A publication date, citation or retraction alone cannot establish dependence. Notes apply to individual statements.</p>
+</details>
+<section id="counts"><small>Check a public claim</small>
+<h2>Would the numbers fit?</h2>
+<p>A <a href="https://x.com/FragestellerGen/status/2136943616249454755">public reply</a> suggested three quarters of roughly 60,000 papers were retracted a year later. Try that interpretation or enter your own figures.</p>
+<div id="numbers"><label>Published<select id="pub"></select></label><label>Retracted<select id="ret"></select></label><label>Papers<input type="number" id="total" value="60000" min="1"></label><label>Percent<input type="number" id="rate" value="75" step="0.01" min="0.01" max="100"></label></div>
+<div id="bars"></div><p id="outcome" role="status"></p>
+<p>These are Retraction Watch records across all fields. The file contains no denominator for your group. It cannot confirm a percentage. Records can repeat a paper and coverage can be incomplete. A year here means a calendar year.</p>
+<details><summary>See data and download counts</summary>
+<p id="file"></p><p>One record has a notice before its publication date. We retain the raw annual counts. Data from the <a href="https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/">Retraction Watch Database via Crossref</a>. The latest recorded retraction in this snapshot is 17 December 2026.</p>
+<button id="save">Download annual matrix ↓</button></details>
+</section></main><script>/*TIMELINE*/</script></html>

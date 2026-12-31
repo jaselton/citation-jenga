@@ -1,0 +1,339 @@
+{
+  "files": {
+    "hi/0-5": {
+      "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41419-019-1899-0/MediaObjects/41419_2019_1899_Fig5_HTML.png",
+      "sha256": "689c8009464536c1dec42528e2e2eea7f40b40a154817e798d992d3839751192"
+    },
+    "1-4": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4404961.1/dddt-9-2139Fig4.jpg",
+      "sha256": "726981c73794a3853fa6e77cccc4c178576579b2438ded8707e5b15615fc9353"
+    },
+    "2-5": {
+      "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fsrep43409/MediaObjects/41598_2017_Article_BFsrep43409_Fig5_HTML.jpg",
+      "sha256": "14c7cd073d4a35fff47745aa7fa7b3fb1cafaa25b5cd50ab2ebd430391d62828"
+    },
+    "hi/3-6": {
+      "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs13058-018-1020-0/MediaObjects/13058_2018_1020_Fig6_HTML.png",
+      "sha256": "85ef4404f470be6d37a3c05259c21ddd912e2e850af66dee2037310c76866dc9"
+    },
+    "hi/3-8": {
+      "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs13058-018-1020-0/MediaObjects/13058_2018_1020_Fig8_HTML.png",
+      "sha256": "29014fe798e508ae2658f13a05ce4b94da18f89a97f08b4ae0d167df543b9003"
+    },
+    "hi/4-5": {
+      "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fcddis.2017.453/MediaObjects/41419_2017_BFcddis2017453_Fig5_HTML.jpg",
+      "sha256": "67151edb0ad1fc3df493ce7514aa287510b679a534c523b9cf0f37cb75575215"
+    },
+    "figure6f": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6318057.1/nihms-980790-f0006.jpg",
+      "sha256": "9e649cc4fd50cdaa9a69c81f7adbebe541843c46da6c9b25b154239b107238bd"
+    }
+  },
+  "results": [
+    {
+      "case": 0,
+      "points": 2316,
+      "inputs": [
+        "hi/0-5",
+        [
+          44,
+          210,
+          180,
+          180
+        ],
+        [
+          228,
+          210,
+          180,
+          180
+        ],
+        [
+          228,
+          394,
+          180,
+          180
+        ],
+        685,
+        685,
+        "hi/0-5"
+      ],
+      "pixel_r": 0.9328,
+      "control_r": -0.0022,
+      "pixels": 233932,
+      "fraction": 0.899,
+      "angle": -90.0,
+      "matrix": [
+        [
+          4.729647596448137e-05,
+          0.9990286875477754,
+          -1.1436950391502534
+        ],
+        [
+          -0.9999584935373563,
+          -0.00027766124044445635,
+          471.4353877298356
+        ]
+      ],
+      "quadrant_r": [
+        0.9886,
+        0.9193,
+        0.9878,
+        0.8514
+      ],
+      "label": "Tang C · Figure 5a"
+    },
+    {
+      "case": 1,
+      "points": 745,
+      "inputs": [
+        "1-4",
+        [
+          215,
+          300,
+          175,
+          131
+        ],
+        [
+          695,
+          1096,
+          430,
+          322
+        ],
+        [
+          695,
+          419,
+          430,
+          322
+        ],
+        753,
+        1575,
+        "2-5"
+      ],
+      "pixel_r": 0.9397,
+      "control_r": 0.0534,
+      "pixels": 21125,
+      "fraction": 0.921,
+      "angle": 0.01,
+      "matrix": [
+        [
+          2.460560537882079,
+          2.8937304503976146e-05,
+          0.15141307006539784
+        ],
+        [
+          0.000471414811178967,
+          2.455635775077122,
+          1.8825224385215487
+        ]
+      ],
+      "quadrant_r": [
+        0.9328,
+        0.9445,
+        0.9315,
+        0.9378
+      ],
+      "label": "Zhang 4A and Yang 5A · obstruction"
+    },
+    {
+      "case": 2,
+      "points": 526,
+      "inputs": [
+        "1-4",
+        [
+          215,
+          24,
+          175,
+          131
+        ],
+        [
+          695,
+          757,
+          430,
+          322
+        ],
+        [
+          695,
+          83,
+          430,
+          322
+        ],
+        753,
+        1575,
+        "2-5"
+      ],
+      "pixel_r": 0.9237,
+      "control_r": 0.0158,
+      "pixels": 21125,
+      "fraction": 0.921,
+      "angle": 0.02,
+      "matrix": [
+        [
+          2.4610217574200144,
+          -0.0003083705931979703,
+          0.10816420871833153
+        ],
+        [
+          0.0008656367750818434,
+          2.4553411660268267,
+          -1.237778859822933
+        ]
+      ],
+      "quadrant_r": [
+        0.9168,
+        0.9236,
+        0.923,
+        0.9301
+      ],
+      "label": "Zhang 4A and Yang 5A · sham"
+    },
+    {
+      "case": 3,
+      "points": 367,
+      "inputs": [
+        "hi/3-6",
+        [
+          2,
+          472,
+          133,
+          126
+        ],
+        [
+          424,
+          53,
+          106,
+          96
+        ],
+        [
+          424,
+          153,
+          106,
+          96
+        ],
+        709,
+        778,
+        "hi/3-8"
+      ],
+      "pixel_r": 0.9795,
+      "control_r": -0.0386,
+      "pixels": 63700,
+      "fraction": 0.95,
+      "angle": 0.02,
+      "matrix": [
+        [
+          0.9003776789587953,
+          0.0002240436070671001,
+          23.708183824788293
+        ],
+        [
+          0.0003299510582974558,
+          0.8220642897319462,
+          0.32013190955254134
+        ]
+      ],
+      "quadrant_r": [
+        0.9787,
+        0.9778,
+        0.9805,
+        0.9795
+      ],
+      "label": "Leontovich · Figures 6e and 8b"
+    },
+    {
+      "case": 4,
+      "points": 120,
+      "inputs": [
+        "hi/4-5",
+        [
+          700,
+          102,
+          96,
+          71
+        ],
+        [
+          700,
+          260,
+          96,
+          71
+        ],
+        [
+          700,
+          182,
+          96,
+          71
+        ],
+        798,
+        798,
+        "hi/4-5"
+      ],
+      "pixel_r": 0.9819,
+      "control_r": -0.2581,
+      "pixels": 4961,
+      "fraction": 0.67,
+      "angle": 51.61,
+      "matrix": [
+        [
+          0.6201548907165968,
+          -0.7839289483917965,
+          48.607460728380616
+        ],
+        [
+          0.7825983165746481,
+          0.6205181491780538,
+          -28.58337939720285
+        ]
+      ],
+      "quadrant_r": [
+        0.9811,
+        0.9799,
+        0.9824,
+        0.9857
+      ],
+      "label": "Tang Q · Figure 5c"
+    },
+    {
+      "label": "Liu Z · Figure 6F · columns 1 and 4",
+      "case": 5,
+      "inputs": [
+        "figure6f",
+        [
+          73,
+          811,
+          68,
+          130
+        ],
+        [
+          301,
+          816,
+          68,
+          130
+        ],
+        [
+          225,
+          816,
+          68,
+          130
+        ],
+        800,
+        800,
+        "figure6f"
+      ],
+      "pixel_r": 0.99751,
+      "control_r": 0.78298,
+      "pixels": 7320,
+      "fraction": 0.8280542986425339,
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "angle": 0
+    }
+  ]
+}

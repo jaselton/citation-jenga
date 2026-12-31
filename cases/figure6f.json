@@ -1,0 +1,96 @@
+{
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6318057.1/nihms-980790-f0006.jpg",
+  "sha256": "9e649cc4fd50cdaa9a69c81f7adbebe541843c46da6c9b25b154239b107238bd",
+  "panels": [
+    "Vector",
+    "PKC\u03b22",
+    "TAZ4SA",
+    "TAZ4SA + PKC\u03b22"
+  ],
+  "results": [
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "dx": 1,
+      "dy": -6,
+      "body_r": 0.777591,
+      "upper_r": 0.886615,
+      "lower_r": 0.605568,
+      "overlay_union_pixels": 354,
+      "overlay_intersection_pixels": 140,
+      "overlay_mean_absolute_RGB_gap": 107.4586
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "dx": -1,
+      "dy": 1,
+      "body_r": 0.792867,
+      "upper_r": 0.881219,
+      "lower_r": 0.667303,
+      "overlay_union_pixels": 427,
+      "overlay_intersection_pixels": 262,
+      "overlay_mean_absolute_RGB_gap": 97.9227
+    },
+    {
+      "pair": [
+        1,
+        4
+      ],
+      "dx": -1,
+      "dy": 5,
+      "body_r": 0.997506,
+      "upper_r": 0.998159,
+      "lower_r": 0.99647,
+      "overlay_union_pixels": 332,
+      "overlay_intersection_pixels": 309,
+      "overlay_mean_absolute_RGB_gap": 13.7671
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "dx": 3,
+      "dy": 2,
+      "body_r": 0.714371,
+      "upper_r": 0.813081,
+      "lower_r": 0.576456,
+      "overlay_union_pixels": 444,
+      "overlay_intersection_pixels": 83,
+      "overlay_mean_absolute_RGB_gap": 119.1194
+    },
+    {
+      "pair": [
+        2,
+        4
+      ],
+      "dx": -2,
+      "dy": 7,
+      "body_r": 0.759445,
+      "upper_r": 0.887186,
+      "lower_r": 0.568113,
+      "overlay_union_pixels": 314,
+      "overlay_intersection_pixels": 165,
+      "overlay_mean_absolute_RGB_gap": 108.8556
+    },
+    {
+      "pair": [
+        3,
+        4
+      ],
+      "dx": 0,
+      "dy": 0,
+      "body_r": 0.80085,
+      "upper_r": 0.862482,
+      "lower_r": 0.726579,
+      "overlay_union_pixels": 370,
+      "overlay_intersection_pixels": 301,
+      "overlay_mean_absolute_RGB_gap": 48.4027
+    }
+  ]
+}

@@ -13,7 +13,17 @@ Paste a DOI or PubMed ID, or drop a file into the browser. The report shows what
 
 ## Prepare a meeting request
 
-In Investigator, choose **Prepare meeting request** below the report counts. Select Dean or Provost, replace the brackets and edit both drafts. The summary uses the full report regardless of search filters and shows up to two examples. For spreadsheets the sensitivity comparison uses the selected sheet and omission. Review any excerpts, identifiers and private details before copying or printing. Use **Print / Save PDF** on Letter or A4 portrait. The app sends no email. Closing discards the drafts. They are excluded from report links and JSON.
+[![Prepare a meeting request, choose Dean or Provost, edit the draft and save a one-page summary as a PDF.](meeting-request.gif)](https://jaselton.github.io/citation-jenga/meeting-request.mp4)
+
+[Watch the 17.5-second walkthrough](https://jaselton.github.io/citation-jenga/meeting-request.mp4) · [Try it with the Jiang report](https://jaselton.github.io/citation-jenga/investigate.html#case/jiang)
+
+1. Choose **Prepare meeting request** below the report counts.
+2. Select **Dean** or **Provost**, replace the bracketed text and edit the request and summary.
+3. Check the evidence and remove private details. Copy the request and choose **Print / Save PDF** for a one-page summary on Letter or A4 portrait.
+
+The summary uses the full report regardless of search filters and shows up to two examples. For spreadsheets, it compares results with and without the selected study or record on the current sheet.
+
+The app sends no email. Closing discards the drafts. Report links and JSON exports exclude your edits.
 
 New links use the offline reader `replay-v1.1.html` with the same v1 data format. The original frozen v1 reader remains unchanged. To use the new action with an older replay, open its fragment (everything from `#` onward) on `investigate.html` instead of `replay-v1.html`. File-required links still require the matching original.
 

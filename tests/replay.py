@@ -13,14 +13,14 @@ def report(t):
 def link(t):
  t.wait_for_function("document.querySelector('#shareURL').value.length>0||/invalid|error|unavailable/i.test(document.querySelector('#copyMessage').textContent)")
  v=t.input_value('#shareURL')
- assert v.startswith('https://jaselton.github.io/citation-jenga/replay-v1.html#v1.'),t.inner_text('#copyMessage')
+ assert v.startswith('https://jaselton.github.io/citation-jenga/replay-v1.1.html#v1.'),t.inner_text('#copyMessage')
  return v
 def share(t):
  t.click('#share')
  return link(t)
 def replay(v):
  page=new()
- page.goto(Path('replay-v1.html').resolve().as_uri()+'#'+v.split('#')[1])
+ page.goto(Path('replay-v1.1.html').resolve().as_uri()+'#'+v.split('#')[1])
  return page
 def evidence(t):
  return [t.inner_text(x)for x in ['#stats','#effect','#legend','#count','#title','#entries']]

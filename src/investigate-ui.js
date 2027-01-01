@@ -1,3 +1,4 @@
+import {setupMeeting} from './meeting-ui.js'
 import {digest,encode,decode,snapshot,restore} from './replay.js'
 import {investigate,url} from './investigate.js'
 import {setup} from './studio.js'
@@ -174,10 +175,15 @@ $('save').onclick=()=>{
 }
 $('print').onclick=()=>{stop();draw(time);show(true);window.print();show()}
 let sourceMode='',sampleID='',fingerprint='',pending=null,attachment='',shareSerial=0
+const resetMeeting=setupMeeting(()=>{
+ stop();draw(time)
+ return {result,sheet:current(),record,selected,remaining,mode:sourceMode,link:url(result.paper)}
+})
 function cleanAddress(){
  if(location.hash||location.search)try{history.replaceState(null,'',location.pathname)}catch{}
 }
 function resetShare(){
+ resetMeeting()
  shareSerial++
  $('shareDialog').close()
  $('shareURL').value=''

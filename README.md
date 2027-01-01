@@ -11,9 +11,15 @@ Paste a DOI or PubMed ID, or drop a file into the browser. The report shows what
 - **Interpretation** — Only reviewed dependencies count as lost sources. The tower is an illustration. Losing one citation can leave the main experiment intact. Gaps and screening flags require review. Image alignment, registration changes and other checks that need human choices remain in the tools directory.
 - **Privacy** — File processing happens in the browser. ID searches contact public services. Report exports can contain sensitive text. For offline use, download the repository, unzip it and open `investigate.html` in a current browser. Keep the folder intact.
 
+## Prepare a meeting request
+
+In Investigator, choose **Prepare meeting request** below the report counts. Select Dean or Provost, replace the brackets and edit both drafts. The summary uses the full report regardless of search filters and shows up to two examples. For spreadsheets the sensitivity comparison uses the selected sheet and omission. Review any excerpts, identifiers and private details before copying or printing. Use **Print / Save PDF** on Letter or A4 portrait. The app sends no email. Closing discards the drafts. They are excluded from report links and JSON.
+
+New links use the offline reader `replay-v1.1.html` with the same v1 data format. The original frozen v1 reader remains unchanged. To use the new action with an older replay, open its fragment (everything from `#` onward) on `investigate.html` instead of `replay-v1.html`. File-required links still require the matching original.
+
 ## Share a replay
 
-[Pull Jiang](https://jaselton.github.io/citation-jenga/replay-v1.html#case/jiang) · [KETO-CTA](https://jaselton.github.io/citation-jenga/replay-v1.html#case/keto) · [Yu](https://jaselton.github.io/citation-jenga/replay-v1.html#case/yu) · [Remove a trial](https://jaselton.github.io/citation-jenga/replay-v1.html#case/trials)
+[Pull Jiang](https://jaselton.github.io/citation-jenga/replay-v1.1.html#case/jiang) · [KETO-CTA](https://jaselton.github.io/citation-jenga/replay-v1.1.html#case/keto) · [Yu](https://jaselton.github.io/citation-jenga/replay-v1.1.html#case/yu) · [Remove a trial](https://jaselton.github.io/citation-jenga/replay-v1.1.html#case/trials)
 
 Choose **Share report** beside the title. Copy the link after selecting your evidence filter, sheet, record or study and timeline position. Anyone opening it can restore the tower, pull again and compare the findings. Free-text searches, camera rotation and expanded cards are omitted.
 

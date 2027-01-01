@@ -54,3 +54,9 @@ test('the pinned v1 offline reader remains available unchanged',async()=>{
  const bytes=await readFile(new URL('../replay-v1.html',import.meta.url))
  assert.equal(await digest(bytes),'91b0782b63c78dc7651153d124882f1a9e2e0666c406a42baab94ec9935e4f15')
 })
+
+test('the pinned v1.1 reader with meeting drafts remains available unchanged',async()=>{
+ const {readFile}=await import('node:fs/promises')
+ const bytes=await readFile(new URL('../replay-v1.1.html',import.meta.url))
+ assert.equal(await digest(bytes),'ff005f1c91aade310b6e0b35e356aeb828a82a6ce09eaa2330de2093d724671c')
+})

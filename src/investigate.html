@@ -5,6 +5,29 @@
 @media(max-width:500px){header svg{width:21px}header b{gap:6px}nav a:last-child{display:none}.start{gap:14px}h1{font-size:35px}form input:not([type=range]){padding:11px 5px}canvas{height:315px}.examples span{display:none}#drop small{font-size:12px}.tag{min-width:76px}.controls button{padding:0 10px}#stats small{font-size:12px}}
 @media print{html{background:white;color:#111;--fg:#111;--soft:#333;--blue:#135993;--line:#aaa;--gold:#333}header,nav,.start,.examples,.controls,.tools,.tabs,#search,#more,#choose,footer{display:none}#report{display:block}.visual{position:static}canvas{height:300px;object-fit:contain}details{break-inside:avoid}.tag{color:#222}details a{color:#333}details a:after{content:' ' attr(href)}}
 #share{color:var(--gold);border-color:#69643a;min-height:36px;padding:0 12px;background:#252418}#empty button{display:block;margin:1rem 0}dialog{color:var(--fg);background:#17171b;border:1px solid #48484b;border-radius:16px;padding:clamp(18px,4vw,34px);width:min(560px,94vw);max-height:90dvh;overflow:auto;overflow-wrap:anywhere}dialog::backdrop{background:#07080bd9;backdrop-filter:blur(5px)}dialog h2{font-size:32px}dialog p,dialog label{font-size:15px;margin:14px 0}dialog label{display:block}dialog input[type=checkbox]{width:auto;accent-color:var(--gold);margin-right:8px}#shareExtras{padding:12px 0;border-block:1px solid var(--line)}#sharePreview{font:12px/1.5 monospace;white-space:pre-wrap;max-height:185px;overflow:auto;background:#101013;padding:12px}#copyMessage{display:block;margin:12px 0;color:#e7c7a0}#shareURL{font:13px/1.3 monospace;margin-top:12px}#shareDialog .line{gap:7px}#shareDialog .line:last-child{justify-content:flex-end}#privacy{color:#e7c7a0}#shareDialog input[type=checkbox]{padding:0;min-height:16px;min-width:16px;vertical-align:middle}@media print{#share,dialog{display:none}}
+#meeting{margin:0 0 18px;color:var(--gold);background:transparent}
+#meetingDialog{width:min(990px,95vw)}
+#meetingDialog h2{margin-top:12px}
+#meetingDialog label{display:flex;font-weight:600}
+#recipient{width:auto;margin-left:14px;padding:6px 12px}
+.drafts{display:grid;grid-template-columns:1fr 1.12fr;gap:20px}
+.drafts section{min-width:0}
+.drafts textarea{width:100%;display:block;background:#101013;color:var(--fg);border:1px solid #515158;border-radius:8px;resize:vertical;font:16px/1.45 system-ui;padding:14px;height:clamp(260px,43vh,560px);margin-bottom:14px}
+.drafts .line{justify-content:flex-start}
+#draftStatus{display:block;position:sticky;bottom:0;background:#17171b;color:var(--gold);padding-top:10px}
+@media(max-width:760px){.drafts{grid-template-columns:1fr}#meetingDialog{padding:16px}.drafts button{padding:0 10px}}
+#briefPage{display:none;width:180mm;height:245mm;color:#111;background:white;font:12pt/1.33 Arial,sans-serif;overflow-wrap:anywhere;padding:2mm}
+#briefPage.measure{display:block;position:fixed;left:-300mm;top:0;visibility:hidden}
+#briefPage>div:first-child{font: bold 9pt monospace;letter-spacing:1pt;border-top:5pt solid #232323;padding-top:10pt}
+#briefPage h2{font:24pt Georgia,serif;margin:10pt 0}
+#briefBody{white-space:pre-wrap}
+#briefPage p{font-size:10pt;color:#444;border-top:1pt solid #777;margin-top:12pt;padding-top:7pt}
+@media print{
+ #meeting,body.printingBrief>*:not(#briefPage),body.printingBrief dialog::backdrop{display:none!important}
+ body.printingBrief #briefPage{display:block;margin:12mm auto 0}
+ body.printingBrief{page:briefSheet}
+ @page briefSheet{size:portrait;margin:0}
+}
 </style>
 <body><header><b><svg width="29" height="24" aria-hidden="true"><path stroke="#ffed28" stroke-width="5" d="M6 4H28 M1 12H23 M6 20H28"/></svg>Citation Jenga</b><nav><a href="tools.html">All tools ↗</a><a id="methodsLink" href="#method">Methods</a><a href="https://github.com/jaselton/citation-jenga">GitHub ↗</a></nav></header>
 <main><section class="start"><div><h1>Investigate <br><em>a paper.</em></h1><p>Check the evidence behind a finding. Pull a block to see what changes.</p></div>
@@ -14,7 +37,7 @@
 <div class="examples"><span class="label">Try a case</span><button data-demo="26338273" class="link">Jiang</button><button data-demo="40192608" class="link">KETO-CTA</button><button data-demo="40019790" class="link">Yu</button><button data-demo="example:trials" class="link">Trial data</button><button id="clear" class="link">Clear</button></div>
 <div id="empty" hidden>Choose a case, enter an identifier or drop a file above.</div>
 <section id="report" hidden><div class="visual"><div id="choose"></div><div id="stage"><canvas id="tower" aria-label="Drag to rotate. Pull yellow or select a blue block."></canvas><p id="fallback" hidden>3D needs WebGL. Use the pull button or timeline to explore the same evidence.</p><span id="overlay" class="label"></span></div><div class="controls"><button class="action" id="pull">← Pull block</button><input type="range" min="0" max="1000" id="rail" aria-label="Removal progress" value="0"><button id="reset">Restore</button></div><p id="effect" aria-live="polite"></p><p id="legend"></p><p id="modelnote"></p></div>
-<article><div id="source"><div class="line"><span class="eyebrow" id="origin"></span><div class="line"><button id="share">Share report ↗</button><a id="paper" target="_blank" rel="noreferrer">Source ↗</a></div></div><h2 id="title"></h2><p id="subtitle"></p><div id="stats"></div></div>
+<article><div id="source"><div class="line"><span class="eyebrow" id="origin"></span><div class="line"><button id="share">Share report ↗</button><a id="paper" target="_blank" rel="noreferrer">Source ↗</a></div></div><h2 id="title"></h2><p id="subtitle"></p><div id="stats"></div><button id="meeting" aria-haspopup="dialog">Prepare meeting request</button></div>
 <div class="line"><h3>Evidence</h3><small id="count"></small></div><div id="filters" class="tabs"></div><input id="search" placeholder="Search findings, authors or references" type="search" aria-label="Search evidence"><div id="entries"></div><button hidden id="more">Show more</button>
 <div class="tools"><button id="save">Export JSON</button><button id="print">Print report</button></div><small>Exports can include sensitive findings. Review before sharing.</small></article></section>
 </main>
@@ -27,6 +50,22 @@
 <input id="shareURL" aria-label="Replay link" readonly autocomplete="off" placeholder="Replay link">
 <small id="copyMessage" role="status"></small>
 <div class="line"><button id="bundleSave" hidden>Save replay file</button><button id="copy" class="action">Copy link</button></div></dialog>
+<dialog id="meetingDialog" aria-labelledby="meetingTitle" autocomplete="off">
+<div class="line"><span class="eyebrow">Citation Jenga / Private draft</span><button id="doneMeeting">Close</button></div>
+<h2 id="meetingTitle">Request a conversation</h2>
+<p>Replace the brackets and check the evidence. Remove any identifying details before sharing. Nothing is sent or added to the replay. Closing discards edits.</p>
+<label class="line">Address to <select id="recipient"><option>Dean</option><option>Provost</option></select></label>
+<div class="drafts">
+<section><label for="letter">Meeting request</label><textarea id="letter" maxlength="5000" spellcheck="false" autocomplete="off"></textarea>
+<button id="copyLetter">Copy request</button></section>
+<section><label for="brief">One-page summary</label><textarea id="brief" maxlength="3200" spellcheck="false" autocomplete="off"></textarea>
+<div class="line"><button id="copyBrief">Copy summary</button><button id="printBrief" class="action">Print / Save PDF</button></div></section>
+</div>
+<small role="status" id="draftStatus"></small>
+</dialog>
+<section id="briefPage"><div>CITATION JENGA &nbsp; / &nbsp; INVESTIGATION SUMMARY</div>
+<h2>Research review</h2><div id="briefBody"></div>
+<p>These observations invite verification. Screening alone cannot establish misconduct or invalidate a study.</p></section>
 <footer><details id="method"><summary>Methods, file formats and limits</summary>
 <p>Shared links pin the v1 reader. Public snapshots contain all evidence entries, including those hidden by filters. Trial results are recalculated from counts. Other spreadsheets replay matching rows using group numbers. Shared findings are supplied by the sender. Verify the original source independently. A fingerprint detects file differences and cannot authenticate an author. A file-required link reruns the analysis locally with your matching copy. Keep the file extension unchanged.</p>
 <p>Blue blocks represent claims with reviewed source dependence. The glass collapse illustrates structural sensitivity. It cannot establish misconduct or invalidate a whole paper. Without a reviewed claim, pulling a paper changes no claim labels. The public citation index supplies a first page only. The local cases use saved evidence. Online identifier searches contact Europe PMC, OpenAlex and Crossref. Uploaded documents stay in browser memory.</p>

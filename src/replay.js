@@ -2,7 +2,7 @@ import {gzipSync} from 'fflate'
 import {parseTrials,influence} from './stats.js'
 import {inspectTable} from './table.js'
 
-export const base='https://jaselton.github.io/citation-jenga/replay-v1.html'
+export const base='https://jaselton.github.io/citation-jenga/replay-v1.1.html'
 const maxBytes=12000000,maxURL=800000
 const utf=new TextEncoder()
 const fail=()=>{throw Error('This replay is incomplete or invalid. Request the full original link.')}

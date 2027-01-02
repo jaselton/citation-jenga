@@ -1,5 +1,12 @@
 # Citation Jenga
 
+<a href="https://jaselton.github.io/citation-jenga/survival.html">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="citation-jenga-still.webp">
+    <img src="citation-jenga.webp" width="100%" alt="Citation Jenga. Pull the gold Joseph study from a glass tower and see which results change. Try the interactive demo.">
+  </picture>
+</a>
+
 **[Investigate a paper or spreadsheet](https://jaselton.github.io/citation-jenga/investigate.html)** · [Explore 43 tools](https://jaselton.github.io/citation-jenga/tools.html) · [Pull Jiang](https://jaselton.github.io/citation-jenga/)
 
 Paste a DOI or PubMed ID, or drop a file into the browser. The report shows what was checked, which results need a second look and which questions are still open. Pull yellow to see what changes.
